@@ -1,0 +1,25 @@
+# Réglages généraux du site IvoireFiable
+name: IvoireFiable
+tagline: "Pas le plus rapide, mais le plus fiable."
+description: "Guides vérifiés et comparatifs pour la diaspora ivoirienne : envoyer de l'argent, acheter un terrain, construire, faire ses démarches en Côte d'Ivoire depuis l'étranger."
+# Adresse publique du site, sans « / » final.
+# Tant que le domaine ivoirefiable.com n'est pas branché :
+site_url: "https://gerbilionking.github.io/ivoirefiable"
+# Chemin de base des liens ("" une fois le domaine branché, "/ivoirefiable" avant)
+base_path: "/ivoirefiable"
+# Domaine personnalisé (laisser vide tant que les DNS ne sont pas configurés)
+custom_domain: ""
+
+categories:
+  argent:
+    name: "Envoyer de l'argent"
+    intro: "Comparatifs et conseils pour envoyer de l'argent en Côte d'Ivoire au meilleur prix, sans mauvaise surprise."
+  foncier:
+    name: "Terrain & construction"
+    intro: "Acheter un terrain, vérifier les papiers, faire construire à distance : les étapes et les pièges à éviter."
+  demarches:
+    name: "Démarches administratives"
+    intro: "État civil, légalisation, documents officiels : comment faire depuis la France."
+  services:
+    name: "Services & prestataires"
+    intro: "Notaires, agences, artisans, livraison : comment choisir un prestataire fiable au pays."

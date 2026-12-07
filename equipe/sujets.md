@@ -1,0 +1,36 @@
+# Backlog des sujets — IvoireFiable
+
+Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (avec le nom du fichier).
+
+## Envoyer de l'argent (argent)
+- [x] Envoyer de l'argent en CI depuis la France : comment payer le moins cher → envoyer-argent-cote-ivoire-depuis-france
+- [ ] 🔴 Wave depuis la France : comment envoyer sur un compte Wave (services compatibles, limites)
+- [ ] 🔴 Orange Money Côte d'Ivoire : recevoir de l'argent de France, plafonds et frais de retrait
+- [ ] 🟠 Envoyer une grosse somme (terrain, construction) : virement bancaire, plafonds, justificatifs
+- [ ] 🟠 Arnaques au transfert d'argent : les 7 pièges les plus courants
+- [ ] 🟢 Ouvrir un compte bancaire en Côte d'Ivoire depuis la France
+
+## Terrain & construction (foncier)
+- [x] Acheter un terrain depuis l'étranger : l'ACD et les pièges → acheter-terrain-cote-ivoire-diaspora-acd
+- [ ] 🔴 Vérifier qu'un ACD est authentique : la procédure pas à pas
+- [ ] 🔴 Faire construire sa maison en CI depuis la France : étapes, budget, suivi de chantier
+- [ ] 🔴 Permis de construire en Côte d'Ivoire : documents, coût, délais
+- [ ] 🟠 ADU (attestation de droit d'usage) : ce que c'est, comment l'obtenir
+- [ ] 🟠 Rôle du notaire dans l'achat d'un terrain : frais et vérifications
+- [ ] 🟠 Prix des terrains par commune du Grand Abidjan (Bingerville, Songon, Anyama…) — sources fiables uniquement
+- [ ] 🟢 Lotissement approuvé : comment le vérifier
+
+## Démarches administratives (demarches)
+- [ ] 🔴 Obtenir un extrait d'acte de naissance ivoirien depuis la France
+- [ ] 🔴 Carte consulaire / passeport ivoirien à Paris : démarches et délais
+- [ ] 🟠 Légaliser un document ivoirien pour l'utiliser en France
+- [ ] 🟠 Certificat de nationalité ivoirienne depuis l'étranger
+- [ ] 🟠 Procuration : faire agir un proche en CI à votre place
+- [ ] 🟢 Rapatriement de corps France → Côte d'Ivoire : démarches et coûts
+
+## Services & prestataires (services)
+- [ ] 🔴 Comment choisir un maître d'œuvre / entrepreneur fiable à Abidjan
+- [ ] 🟠 Envoyer un colis en Côte d'Ivoire depuis la France : options et délais
+- [ ] 🟠 Assurance santé pour ses parents en Côte d'Ivoire
+- [ ] 🟠 Payer les factures (CIE, SODECI) de sa famille à distance
+- [ ] 🟢 Billets d'avion Paris–Abidjan : quand acheter, compagnies

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gerbilionking.github.io/ivoirefiable/sitemap.xml
