@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gerbilionking.github.io/ivoirefiable/sitemap.xml
+Sitemap: https://ivoirefiable.com/sitemap.xml

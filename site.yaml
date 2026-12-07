@@ -4,11 +4,11 @@ tagline: "Pas le plus rapide, mais le plus fiable."
 description: "Guides vérifiés et comparatifs pour la diaspora ivoirienne : envoyer de l'argent, acheter un terrain, construire, faire ses démarches en Côte d'Ivoire depuis l'étranger."
 # Adresse publique du site, sans « / » final.
 # Tant que le domaine ivoirefiable.com n'est pas branché :
-site_url: "https://gerbilionking.github.io/ivoirefiable"
+site_url: "https://ivoirefiable.com"
 # Chemin de base des liens ("" une fois le domaine branché, "/ivoirefiable" avant)
-base_path: "/ivoirefiable"
+base_path: ""
 # Domaine personnalisé (laisser vide tant que les DNS ne sont pas configurés)
-custom_domain: ""
+custom_domain: "ivoirefiable.com"
 
 categories:
   argent:
