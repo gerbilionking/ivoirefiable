@@ -12,20 +12,22 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 
 ## Terrain & construction (foncier)
 - [x] Acheter un terrain depuis l'étranger : l'ACD et les pièges → acheter-terrain-cote-ivoire-diaspora-acd
-- [ ] 🔴 Vérifier qu'un ACD est authentique : la procédure pas à pas
+- [x] Vérifier qu'un ACD est authentique : la procédure pas à pas → verifier-acd-authentique-cote-ivoire
 - [ ] 🔴 Faire construire sa maison en CI depuis la France : étapes, budget, suivi de chantier
 - [ ] 🔴 Permis de construire en Côte d'Ivoire : documents, coût, délais
 - [ ] 🟠 ADU (attestation de droit d'usage) : ce que c'est, comment l'obtenir
 - [ ] 🟠 Rôle du notaire dans l'achat d'un terrain : frais et vérifications
 - [ ] 🟠 Prix des terrains par commune du Grand Abidjan (Bingerville, Songon, Anyama…) — sources fiables uniquement
 - [ ] 🟢 Lotissement approuvé : comment le vérifier
+- [ ] 🟠 État foncier et titre foncier : comment les demander à la Conservation foncière depuis l'étranger
+- [ ] 🟠 Acheter via un notaire en CI : déroulé de la vente, mutation de l'ACD (PVAD) et frais
 
 ## Démarches administratives (demarches)
 - [ ] 🔴 Obtenir un extrait d'acte de naissance ivoirien depuis la France
 - [ ] 🔴 Carte consulaire / passeport ivoirien à Paris : démarches et délais
 - [ ] 🟠 Légaliser un document ivoirien pour l'utiliser en France
 - [ ] 🟠 Certificat de nationalité ivoirienne depuis l'étranger
-- [ ] 🟠 Procuration : faire agir un proche en CI à votre place
+- [ ] 🔴 Procuration : faire agir un proche en CI à votre place (indispensable pour les vérifications foncières à distance)
 - [ ] 🟢 Rapatriement de corps France → Côte d'Ivoire : démarches et coûts
 
 ## Services & prestataires (services)
