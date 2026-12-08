@@ -68,3 +68,14 @@ Ajouter 1 à 2 liens internes vers d'autres guides (`../slug-du-guide/`).
 5. Mettre à jour `equipe/sujets.md` (cocher le sujet, ajouter les nouvelles idées).
 6. Ajouter une entrée datée dans `equipe/journal.md` : ce qui a été publié, sources clés, prochaines priorités.
 7. Committer avec un message clair en français et pousser sur `main`.
+
+## Annuaire (fiches d'établissements)
+
+- Données : `data/etablissements.json`, importé depuis OpenStreetMap par `python3 scripts/import_osm.py`
+  (licence ODbL : l'attribution « © contributeurs OpenStreetMap » doit rester sur toutes les pages de l'annuaire).
+- Avis : `data/avis.json` — uniquement des avis réels envoyés par des visiteurs et modérés (`"approved": true`).
+  **Interdit** : inventer un avis, copier un avis Google/TripAdvisor/Facebook, écrire un avis au nom d'un client.
+- Les pages « catégorie × commune » ne sont indexées qu'à partir de 3 établissements ; les fiches trop pauvres
+  en informations sont en `noindex` jusqu'à ce qu'elles soient complétées.
+- Ne jamais écrire « le meilleur » sans critère vérifiable : le classement se fait par avis réels, puis par
+  complétude des informations.

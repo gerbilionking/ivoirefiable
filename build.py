@@ -16,6 +16,8 @@ from pathlib import Path
 import markdown
 import yaml
 
+from annuaire import build_annuaire
+
 ROOT = Path(__file__).parent
 CONTENT = ROOT / "content"
 OUT = ROOT / "docs"
@@ -59,7 +61,7 @@ def link(path):
 def page(title, description, body, canonical_path, extra_head=""):
     full_title = title if title == CFG["name"] else f"{title} | {CFG['name']}"
     canonical = f"{SITE_URL}/{canonical_path}"
-    nav = "".join(
+    nav = f'<a href="{link("annuaire/")}"><strong>Annuaire</strong></a>' + "".join(
         f'<a href="{link("categorie/" + k + "/")}">{esc(v["name"])}</a>'
         for k, v in CFG["categories"].items())
     return f"""<!DOCTYPE html>
@@ -171,6 +173,9 @@ def build():
             f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'))
         urls.append((f"{g['slug']}/", str(updated)))
 
+    # Annuaire
+    urls += build_annuaire({"page": page, "link": link, "write": write, "esc": esc, "cfg": CFG})
+
     # Pages fixes
     for p in pages:
         body = f'<article class="guide"><h1>{esc(p["title"])}</h1><div class="content">{p["html"]}</div></article>'
@@ -195,13 +200,21 @@ def build():
         f'<a class="cat-tile" href="{link("categorie/" + k + "/")}"><strong>{esc(v["name"])}</strong><span>{esc(v["intro"])}</span></a>'
         for k, v in CFG["categories"].items())
     latest = "".join(guide_card(g) for g in guides[:9])
+    annuaire_block = ""
+    if (OUT / "annuaire" / "index.html").exists():
+        annuaire_block = f"""<section class="annuaire-cta">
+  <h2>L'annuaire d'Abidjan</h2>
+  <p>Restaurants, pharmacies, cliniques, hôtels, banques, garages… Trouvez les bonnes adresses commune par commune, et partagez votre avis.</p>
+  <p><a class="btn" href="{link('annuaire/')}">Explorer l'annuaire →</a></p>
+</section>"""
     body = f"""<section class="hero">
   <h1>Vos projets en Côte d'Ivoire, <span>sans mauvaise surprise.</span></h1>
   <p>Des guides vérifiés et sourcés pour la diaspora : envoyer de l'argent, acheter un terrain, faire construire, choisir un prestataire de confiance au pays.</p>
   <p class="hero-motto">« {esc(CFG['tagline'])} »</p>
 </section>
+{annuaire_block}
 <section>
-  <h2>Nos rubriques</h2>
+  <h2>Nos guides pour la diaspora</h2>
   <div class="cat-grid">{cats}</div>
 </section>
 <section>
