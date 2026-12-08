@@ -23,9 +23,11 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟠 Acheter via un notaire en CI : déroulé de la vente, mutation de l'ACD (PVAD) et frais
 
 ## Démarches administratives (demarches)
-- [ ] 🔴 Obtenir un extrait d'acte de naissance ivoirien depuis la France
+- [x] Obtenir un extrait d'acte de naissance ivoirien depuis la France → extrait-acte-naissance-ivoirien-depuis-france
 - [ ] 🔴 Carte consulaire / passeport ivoirien à Paris : démarches et délais
 - [ ] 🟠 Légaliser un document ivoirien pour l'utiliser en France
+- [ ] 🟠 Transcrire la naissance de son enfant né en France à l'ambassade de Côte d'Ivoire (pièces, frais, carte consulaire)
+- [ ] 🟢 Plateforme ONECI d'actes d'état civil en ligne : à suivre, mettre à jour le guide acte de naissance dès l'ouverture au public
 - [ ] 🟠 Certificat de nationalité ivoirienne depuis l'étranger
 - [ ] 🔴 Procuration : faire agir un proche en CI à votre place (indispensable pour les vérifications foncières à distance)
 - [ ] 🟢 Rapatriement de corps France → Côte d'Ivoire : démarches et coûts

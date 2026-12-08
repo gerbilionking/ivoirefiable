@@ -15,3 +15,11 @@
 - Contrôle qualité : les fiches servicepublic.gouv.ci datent de 2016 → tarifs présentés comme « à confirmer sur place ». Non publié faute de source fiable : l'adresse du portail de vérification du QR code de l'ADU, le texte final de la loi de 2024 (n° 2024-351 non consultable), les tarifs actuels de l'ACD. Article AIP « fact-checking » inaccessible pendant la session.
 - Idées ajoutées : état foncier depuis l'étranger, achat via notaire (PVAD), procuration passée en 🔴.
 - Prochaines priorités : faire construire depuis la France, extrait d'acte de naissance depuis la France, procuration.
+
+## 2026-12-08 — Réunion n° 3 : extrait d'acte de naissance depuis la France
+- Chef : sujet choisi = « Obtenir un extrait d'acte de naissance ivoirien depuis la France » (🔴, cité dans les priorités des deux réunions précédentes ; démarche bien couverte par des sources officielles, contrairement au guide construction qui demande d'abord les guides permis de construire et maître d'œuvre).
+- Publié : `extrait-acte-naissance-ivoirien-depuis-france` (~1 400 mots) — deux cas (né en CI / né en France), copie intégrale vs extrait (qui peut les obtenir, loi 2018-862 modifiée en 2025), proche sur place, La Poste CI (documents.ci), transcription consulaire, dispense de légalisation en France (accord du 24 avril 1961).
+- Sources clés : FAQ ONECI, fiches servicepublic.gouv.ci (Poste CI ; MAE état civil consulaire), page actes consulaires de l'ambassade à Paris, tableau MEAE de légalisation (sept. 2026), texte commenté de la loi 2025-220 (Loidici), AIP (plateforme ONECI, oct. 2026).
+- Contrôle qualité : fiches servicepublic de 2016 et page ambassade de 2022 → tarifs présentés « à confirmer ». Incohérence de la page ambassade (« moins de 3 mois » / « moins de 3 ans ») signalée telle quelle. Non publié faute de source : tarifs actuels en mairie, acceptation d'une procuration par les mairies, procédure de rectification. Sites certificat-actes-etatcivil.oneci.ci et documents.ci inaccessibles pendant la session. Loi 2025-220 lue via un site privé (Loidici) : à confirmer au Journal officiel.
+- Idées ajoutées : transcription de naissance d'un enfant né en France ; suivi de la plateforme ONECI.
+- Prochaines priorités : procuration (🔴), faire construire depuis la France, carte consulaire / passeport à Paris.
