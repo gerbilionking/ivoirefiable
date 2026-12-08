@@ -29,7 +29,9 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟠 Transcrire la naissance de son enfant né en France à l'ambassade de Côte d'Ivoire (pièces, frais, carte consulaire)
 - [ ] 🟢 Plateforme ONECI d'actes d'état civil en ligne : à suivre, mettre à jour le guide acte de naissance dès l'ouverture au public
 - [ ] 🟠 Certificat de nationalité ivoirienne depuis l'étranger
-- [ ] 🔴 Procuration : faire agir un proche en CI à votre place (indispensable pour les vérifications foncières à distance)
+- [ ] 🟠 Légaliser un document français pour la Côte d'Ivoire (diplôme, casier judiciaire, signature en mairie) : pré-légalisation notariale + consulat ivoirien, tarifs
+- [ ] 🟢 Consulat général de CI à Paris : tarifs et pièces pour procuration et légalisation de signature (à obtenir directement auprès du consulat, puis compléter le guide procuration)
+- [x] Procuration : faire agir un proche en CI à votre place → procuration-cote-ivoire-depuis-france
 - [ ] 🟢 Rapatriement de corps France → Côte d'Ivoire : démarches et coûts
 
 ## Services & prestataires (services)
