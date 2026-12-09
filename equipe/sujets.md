@@ -14,11 +14,14 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [x] Acheter un terrain depuis l'étranger : l'ACD et les pièges → acheter-terrain-cote-ivoire-diaspora-acd
 - [x] Vérifier qu'un ACD est authentique : la procédure pas à pas → verifier-acd-authentique-cote-ivoire
 - [ ] 🔴 Faire construire sa maison en CI depuis la France : étapes, budget, suivi de chantier
-- [ ] 🔴 Permis de construire en Côte d'Ivoire : documents, coût, délais
+- [x] Permis de construire en Côte d'Ivoire : documents, coût, délais → permis-de-construire-cote-ivoire
 - [ ] 🟠 ADU (attestation de droit d'usage) : ce que c'est, comment l'obtenir
 - [ ] 🟠 Rôle du notaire dans l'achat d'un terrain : frais et vérifications
 - [ ] 🟠 Prix des terrains par commune du Grand Abidjan (Bingerville, Songon, Anyama…) — sources fiables uniquement
 - [ ] 🟢 Lotissement approuvé : comment le vérifier
+- [ ] 🟠 Permis de construire : obtenir auprès du GUPCCU la grille tarifaire actuelle, le délai réel, la liste officielle des pièces et l'existence d'un dépôt en ligne, puis mettre à jour le guide
+- [ ] 🟠 Certificat de conformité et déclaration préalable : ce qu'il faut faire en fin de chantier ou pour les petits travaux
+- [ ] 🟢 Choisir un architecte agréé (vérifier l'inscription à l'Ordre des architectes de CI, contrat, honoraires)
 - [ ] 🟠 État foncier et titre foncier : comment les demander à la Conservation foncière depuis l'étranger
 - [ ] 🟠 Acheter via un notaire en CI : déroulé de la vente, mutation de l'ACD (PVAD) et frais
 
