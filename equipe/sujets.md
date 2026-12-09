@@ -24,7 +24,7 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 
 ## Démarches administratives (demarches)
 - [x] Obtenir un extrait d'acte de naissance ivoirien depuis la France → extrait-acte-naissance-ivoirien-depuis-france
-- [ ] 🔴 Carte consulaire / passeport ivoirien à Paris : démarches et délais
+- [x] Carte consulaire / passeport ivoirien à Paris : démarches et délais → passeport-ivoirien-carte-consulaire-france
 - [ ] 🟠 Légaliser un document ivoirien pour l'utiliser en France
 - [ ] 🟠 Transcrire la naissance de son enfant né en France à l'ambassade de Côte d'Ivoire (pièces, frais, carte consulaire)
 - [ ] 🟢 Plateforme ONECI d'actes d'état civil en ligne : à suivre, mettre à jour le guide acte de naissance dès l'ouverture au public
@@ -32,6 +32,8 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟠 Légaliser un document français pour la Côte d'Ivoire (diplôme, casier judiciaire, signature en mairie) : pré-légalisation notariale + consulat ivoirien, tarifs
 - [ ] 🟢 Consulat général de CI à Paris : tarifs et pièces pour procuration et légalisation de signature (à obtenir directement auprès du consulat, puis compléter le guide procuration)
 - [x] Procuration : faire agir un proche en CI à votre place → procuration-cote-ivoire-depuis-france
+- [ ] 🟠 Carte consulaire et passeport : confirmer auprès du consulat de Paris le tarif actuel (100 € ou 115 €), le prix et la validité d'une première carte consulaire, puis mettre à jour le guide
+- [ ] 🟠 Renouveler son passeport ivoirien pendant un séjour en Côte d'Ivoire (agences SNEDAI, possible pour un résident en France ?)
 - [ ] 🟢 Rapatriement de corps France → Côte d'Ivoire : démarches et coûts
 
 ## Services & prestataires (services)
