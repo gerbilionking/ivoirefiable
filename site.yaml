@@ -26,4 +26,4 @@ categories:
 
 # Annuaire — réception des avis (URL « …/exec » du script Google Apps Script,
 # voir scripts/avis_apps_script.gs). Vide = formulaire d'avis masqué sur les fiches.
-avis_endpoint: ""
+avis_endpoint: "https://script.google.com/macros/s/AKfycbzpyJ8eenna1toimiYKLdUGYj5Q3b5tLlT1LfkzM0FpOglsHATNT-ZzQLM2l_0FpZU8uA/exec"

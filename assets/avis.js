@@ -1,11 +1,63 @@
-// Formulaire « Donner mon avis » des fiches de l'annuaire IvoireFiable.
-// Envoie l'avis au service de réception (Google Apps Script, voir scripts/avis_apps_script.gs).
+// Bloc avis des fiches de l'annuaire IvoireFiable :
+// - encadré « Notez votre expérience » : une étoile déplie le formulaire, note déjà cochée ;
+// - envoi du formulaire au service de réception (Google Apps Script, voir scripts/avis_apps_script.gs) ;
+// - tri des avis (plus récents / mieux notés / moins bien notés).
 // L'avis n'est publié qu'après validation manuelle (colonne « Approuvé » de la feuille).
 (function () {
-  var form = document.querySelector(".avis-form form");
+  // ---------- Tri des avis ----------
+  var list = document.querySelector(".avis-list");
+  document.querySelectorAll(".avis-sort button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      document.querySelectorAll(".avis-sort button").forEach(function (x) { x.classList.toggle("on", x === b); });
+      var cards = Array.prototype.slice.call(list.children);
+      var mode = b.dataset.sort;
+      cards.sort(function (a, c) {
+        var na = +a.dataset.note, nc = +c.dataset.note;
+        var ra = a.dataset.recu || "", rc = c.dataset.recu || "";
+        if (mode === "haut" && na !== nc) return nc - na;
+        if (mode === "bas" && na !== nc) return na - nc;
+        return rc < ra ? -1 : rc > ra ? 1 : 0;
+      });
+      cards.forEach(function (x) { list.appendChild(x); });
+    });
+  });
+
+  // ---------- Encadré d'appel + formulaire ----------
+  var box = document.querySelector(".avis-cta");
+  var form = box && box.querySelector("form");
   if (!form) return;
   var status = form.querySelector(".avis-status");
   var loadedAt = Date.now();
+  var stars = box.querySelectorAll(".cta-stars button");
+
+  // Sans JavaScript, le formulaire reste visible ; avec, il est replié derrière les étoiles.
+  box.classList.add("collapsed");
+  stars.forEach(function (s) { s.tabIndex = 0; });
+  box.querySelector(".cta-stars").removeAttribute("aria-hidden");
+
+  function open(note) {
+    box.classList.remove("collapsed");
+    if (note) {
+      var r = form.querySelector('input[name=note][value="' + note + '"]');
+      if (r) r.checked = true;
+    }
+    form.querySelector("textarea").focus();
+  }
+  stars.forEach(function (s) {
+    s.setAttribute("aria-label", s.dataset.note + " sur 5");
+    s.addEventListener("click", function () { open(s.dataset.note); });
+    s.addEventListener("mouseenter", function () {
+      stars.forEach(function (x) { x.classList.toggle("lit", +x.dataset.note <= +s.dataset.note); });
+    });
+  });
+  box.querySelector(".cta-stars").addEventListener("mouseleave", function () {
+    stars.forEach(function (x) { x.classList.remove("lit"); });
+  });
+  box.querySelector(".cta-open").addEventListener("click", function () { open(); });
+  if (location.hash === "#donner-avis") open();
+  document.querySelectorAll('a[href="#donner-avis"]').forEach(function (a) {
+    a.addEventListener("click", function () { setTimeout(function () { open(); }, 0); });
+  });
 
   form.addEventListener("submit", function (ev) {
     ev.preventDefault();

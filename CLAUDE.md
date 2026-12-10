@@ -80,7 +80,8 @@ Ajouter 1 à 2 liens internes vers d'autres guides (`../slug-du-guide/`).
 - Avis : formulaire directement sur chaque fiche → script Google Apps Script (`scripts/avis_apps_script.gs`)
   → feuille de modération où Medy coche « Approuvé ». Avant chaque build qui doit publier de nouveaux avis :
   `python3 scripts/import_avis.py` (lit `avis_endpoint` dans `site.yaml`). Si `avis_endpoint` est vide,
-  le formulaire est masqué.
+  le formulaire est masqué. **À chaque session d'équipe, lancer `import_avis.py` avant `build.py`.**
+  Contact pour les avis (mentions légales) : contact@ivoirefiable.com.
 - Google : chaque fiche a un simple lien « Voir sur Google Maps » (bouton tant que la fiche a moins de
   3 avis IvoireFiable, puis lien discret). **Interdit** de récupérer, stocker ou afficher des notes ou des
   avis Google (conditions de Google Maps Platform) : uniquement le lien.

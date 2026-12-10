@@ -114,8 +114,29 @@ h3 { font-size: 1.12rem; }
 .reviews strong { color: var(--orange-dark); }
 .osm-credit { margin-top: 40px; font-size: 0.8rem; color: var(--muted); }
 .annuaire-cta { background: linear-gradient(135deg, #fff4e6, #eaf7f0); border-radius: var(--radius); padding: 8px 24px 16px; margin: 24px 0; }
-/* Formulaire d'avis (fiches de l'annuaire) */
-.avis-form { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 20px 16px; margin: 24px 0; }
+/* Bloc avis des fiches de l'annuaire */
+.avis-summary { display: grid; grid-template-columns: auto 1fr; gap: 28px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 24px; margin: 12px 0 20px; }
+.avis-summary .avg { display: flex; flex-direction: column; align-items: center; padding-right: 24px; border-right: 1px solid var(--line); }
+.avis-summary .avg strong { font-size: 2.8rem; line-height: 1; }
+.avis-summary .avg span { font-size: 0.85rem; color: var(--muted); }
+.avis-summary .stars-big { color: var(--orange) !important; font-size: 1.3rem !important; letter-spacing: 2px; margin: 6px 0 4px; }
+.bar-row { display: grid; grid-template-columns: 2.2em 1fr 1.8em; gap: 10px; align-items: center; font-size: 0.85rem; color: var(--muted); margin: 3px 0; }
+.bar-row .bar { height: 8px; background: #f1ede6; border-radius: 99px; overflow: hidden; }
+.bar-row .bar i { display: block; height: 100%; background: var(--orange); border-radius: 99px; }
+.avis-bar { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; margin: 8px 0 12px; }
+.avis-bar h3 { margin: 0; }
+.avis-sort { font-size: 0.9rem; color: var(--muted); }
+.avis-sort button { border: 0; background: none; font: inherit; color: var(--ink); padding: 6px 12px; border-radius: 99px; cursor: pointer; }
+.avis-sort button.on { background: var(--ink); color: #fff; }
+.avis-cta { background: #fff4e8; border: 1px solid #f5c9a0; border-radius: var(--radius); padding: 18px 20px; margin: 16px 0 20px; text-align: center; }
+.avis-cta .cta-title { font-weight: 700; margin: 0 0 4px; }
+.avis-cta .cta-sub { font-size: 0.88rem; color: var(--muted); margin: 0 0 8px; }
+.cta-stars button { background: none; border: 0; font-size: 2.2rem; line-height: 1; color: #e3d8ca; cursor: pointer; padding: 2px 4px; }
+.cta-stars button.lit, .cta-stars button:focus-visible { color: var(--orange); }
+.avis-cta .cta-open { margin-top: 8px; }
+.avis-cta:not(.collapsed) .cta-stars, .avis-cta:not(.collapsed) .cta-sub, .avis-cta:not(.collapsed) .cta-open { display: none; }
+.avis-cta.collapsed .avis-form { display: none; }
+.avis-form { text-align: left; }
 .avis-form label { display: block; margin: 12px 0 4px; font-size: 0.93rem; color: var(--muted); }
 .avis-form input:not([type=radio]):not([type=checkbox]), .avis-form textarea { display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; font: inherit; color: var(--ink); background: #fffdf9; }
 .avis-form textarea { resize: vertical; }
@@ -131,3 +152,15 @@ h3 { font-size: 1.12rem; }
 .avis-form button { margin-top: 14px; }
 .avis-form button:disabled { opacity: 0.6; }
 .avis-status { font-weight: 600; color: var(--green-dark); min-height: 1.2em; }
+.avis-list { list-style: none; padding: 0; margin: 0; }
+.avis-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 20px; margin-bottom: 12px; }
+.avis-head { display: grid; grid-template-columns: auto 1fr auto; gap: 12px; align-items: center; }
+.avis-head .avatar { width: 42px; height: 42px; border-radius: 50%; color: #fff; display: grid; place-items: center; font-weight: 700; }
+.avis-head .who { display: flex; flex-direction: column; }
+.avis-head .who span { font-size: 0.85rem; color: var(--muted); }
+.avis-head .stars { color: var(--orange); letter-spacing: 1px; }
+.avis-card p { margin: 10px 0 0; }
+@media (max-width: 560px) {
+  .avis-summary { grid-template-columns: 1fr; gap: 14px; }
+  .avis-summary .avg { border-right: 0; padding-right: 0; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
+}

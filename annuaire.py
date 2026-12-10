@@ -193,9 +193,13 @@ def build_annuaire(ctx):
                        if own_reviews_enough else "")
         avis_btn = ('<a class="btn" href="#donner-avis">✍️ Donner mon avis</a>' if avis_endpoint
                     else '<span class="btn disabled">✍️ Avis bientôt disponibles</span>')
-        avis_form = "" if not avis_endpoint else f"""<section class="avis-form" id="donner-avis">
-  <h2>Donner mon avis</h2>
-  <form data-endpoint="{esc(avis_endpoint)}" data-id="{esc(it['id'])}" data-slug="{esc(it['slug'])}" data-nom="{esc(it['name'])}">
+        # --- Bloc avis (résumé + encadré d'appel + formulaire + cartes) ---
+        name_e = esc(it["name"])
+        avis_form = "" if not avis_endpoint else f"""<section class="avis-cta" id="donner-avis">
+  <p class="cta-title">Vous êtes allé chez {name_e} ? Notez votre expérience</p>
+  <p class="cta-sub">Touchez une étoile pour commencer : ça prend une minute et aide les autres à choisir.</p>
+  <div class="cta-stars" aria-hidden="true">{''.join(f'<button type="button" data-note="{n}" tabindex="-1">★</button>' for n in range(1, 6))}</div>
+  <form class="avis-form" data-endpoint="{esc(avis_endpoint)}" data-id="{esc(it['id'])}" data-slug="{esc(it['slug'])}" data-nom="{name_e}">
     <fieldset class="note"><legend>Votre note</legend>
       {''.join(f'<input type="radio" id="n{n}" name="note" value="{n}" required><label for="n{n}" title="{n}/5">★</label>' for n in range(5, 0, -1))}
     </fieldset>
@@ -208,15 +212,42 @@ def build_annuaire(ctx):
     <button class="btn" type="submit">Envoyer mon avis</button>
     <p class="avis-status" role="status"></p>
   </form>
+  <button type="button" class="btn cta-open">✍️ Écrire un avis</button>
 </section>"""
-        rev_html = ""
-        if it["reviews"]:
-            avg = sum(r["note"] for r in it["reviews"]) / len(it["reviews"])
-            rev_html = f'<h2>Avis des clients <span class="stars">★ {avg:.1f}/5 ({len(it["reviews"])} avis)</span></h2><ul class="reviews">' + "".join(
-                f'<li><strong>{"★" * int(r["note"])}{"☆" * (5 - int(r["note"]))}</strong> {esc(r.get("prenom", "Un client"))}, {esc(r.get("date", ""))}<p>{esc(r["texte"])}</p></li>'
-                for r in it["reviews"]) + "</ul>"
+        revs = it["reviews"]
+        if revs:
+            avg = sum(r["note"] for r in revs) / len(revs)
+            n = len(revs)
+            dist = {k: sum(1 for r in revs if int(r["note"]) == k) for k in range(1, 6)}
+            bars = "".join(
+                f'<div class="bar-row"><span>{k}★</span><span class="bar"><i style="width:{100 * dist[k] / n:.0f}%"></i></span><span>{dist[k]}</span></div>'
+                for k in range(5, 0, -1))
+            summary = f"""<div class="avis-summary">
+  <div class="avg"><strong>{avg:.1f}</strong><span class="stars-big">{"★" * round(avg)}{"☆" * (5 - round(avg))}</span><span>Basé sur {n} avis</span></div>
+  <div class="bars">{bars}</div>
+</div>"""
+            sorter = ("" if n < 2 else
+                      '<div class="avis-sort" role="group" aria-label="Trier les avis">Trier : '
+                      '<button type="button" data-sort="recent" class="on">Plus récents</button>'
+                      '<button type="button" data-sort="haut">Mieux notés</button>'
+                      '<button type="button" data-sort="bas">Moins bien notés</button></div>')
+            def review_card(r):
+                prenom = r.get("prenom") or "Un client"
+                hue = sum(map(ord, prenom)) % 360
+                note = int(r["note"])
+                return (f'<li class="avis-card" data-note="{note}" data-recu="{esc(r.get("recu", ""))}">'
+                        f'<div class="avis-head"><span class="avatar" style="background:hsl({hue} 45% 38%)">{esc(prenom[:1].upper())}</span>'
+                        f'<span class="who"><strong>{esc(prenom)}</strong><span>{esc(r.get("date", ""))}</span></span>'
+                        f'<span class="stars" aria-label="{note} sur 5">{"★" * note}{"☆" * (5 - note)}</span></div>'
+                        f'<p>{esc(r["texte"])}</p></li>')
+            ordered = sorted(revs, key=lambda r: r.get("recu", ""), reverse=True)
+            rev_html = (f'<h2>Avis des clients</h2>{summary}'
+                        f'<div class="avis-bar"><h3>{n} avis</h3>{sorter}</div>'
+                        f'{avis_form}<ul class="avis-list">{"".join(review_card(r) for r in ordered)}</ul>')
         else:
-            rev_html = f'<h2>Avis des clients</h2><p class="empty">Aucun avis pour le moment. Vous connaissez {esc(it["name"])} ? Soyez le premier à partager votre expérience.</p>'
+            rev_html = (f'<h2>Avis des clients</h2><p class="empty">Aucun avis pour le moment. Vous connaissez {name_e} ? '
+                        f'Soyez le premier à partager votre expérience.</p>{avis_form}')
+        avis_form = ""  # déjà placé dans le bloc avis
         same = [x for x in items if x["category"] == it["category"] and x["id"] != it["id"]]
         near = sorted(same, key=lambda x: dist_km(it, x))[:6]
         near_html = "".join(
@@ -256,7 +287,7 @@ def build_annuaire(ctx):
         write(f"lieu/{it['slug']}/index.html", page(
             f"{it['name']} – {sing} à {it['commune']}, Abidjan", desc, body, f"lieu/{it['slug']}/",
             robots + f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
-            + (f'<script src="{link("assets/avis.js")}" defer></script>' if avis_endpoint else "")))
+            + (f'<script src="{link("assets/avis.js")}" defer></script>' if (avis_endpoint or it["reviews"]) else "")))
         if indexable:
             urls.append((f"lieu/{it['slug']}/", imported))
 

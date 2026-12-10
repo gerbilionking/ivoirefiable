@@ -78,3 +78,9 @@
 - Google : simple lien « Voir sur Google Maps » sur chaque fiche (bouton sous 3 avis IvoireFiable, lien discret ensuite). Aucune note ni avis Google récupéré ou stocké.
 - À faire (Medy) : installer le script Apps Script et coller son URL dans `site.yaml` ; ajouter une adresse de contact aux mentions légales.
 - Prochaines priorités : compléter les fiches les plus recherchées (pharmacies, cliniques, banques) avec téléphones et horaires vérifiés ; QR codes « Notez-nous » pour les commerces.
+
+## 2026-12-10 — Avis de l'annuaire activés
+- Service de réception déployé (Google Apps Script lié à la feuille « IvoireFiable — avis » de Medy) ; URL dans `site.yaml` → `avis_endpoint`. Testé : lecture (liste vide) et refus d'un envoi invalide.
+- Fiches : nouveau bloc avis — résumé (note moyenne + répartition 5★ à 1★), tri (plus récents / mieux notés / moins bien notés), encadré « Vous êtes allé chez… ? » dont les étoiles ouvrent le formulaire avec la note pré-cochée, cartes d'avis avec initiale. Date affichée en mois (pas de « il y a X mois », qui vieillirait sur un site statique). Bouton « Utile » reporté.
+- Mentions légales : contact pour modifier ou supprimer un avis = contact@ivoirefiable.com (transfert à créer par Medy sur Namecheap).
+- Modération : Medy coche « Approuvé » dans la feuille ; lancer `python3 scripts/import_avis.py` puis `python3 build.py` pour publier.

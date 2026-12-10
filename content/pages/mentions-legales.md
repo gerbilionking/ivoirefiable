@@ -29,4 +29,4 @@ Quand vous laissez un avis sur une fiche de l'annuaire, nous recevons : votre no
 - **Où c'est conservé** : dans une feuille de calcul Google réservée à la modération (Google est donc sous-traitant pour ce stockage).
 - **Combien de temps** : tant que l'avis est en ligne ; un avis refusé est supprimé.
 
-Un avis peut être refusé s'il ne décrit pas une expérience réelle, s'il contient des propos injurieux, des données personnelles de tiers ou de la publicité. Vous pouvez demander à tout moment la modification ou la suppression de votre avis.
+Un avis peut être refusé s'il ne décrit pas une expérience réelle, s'il contient des propos injurieux, des données personnelles de tiers ou de la publicité. Vous pouvez demander à tout moment la modification ou la suppression de votre avis en écrivant à [contact@ivoirefiable.com](mailto:contact@ivoirefiable.com).

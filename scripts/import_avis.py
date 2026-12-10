@@ -54,6 +54,7 @@ def main():
             "prenom": str(x.get("prenom", "")).strip()[:40] or "Un client",
             "texte": str(x["texte"]).strip(),
             "date": ("visite en " + visite) if visite else mois_fr(x.get("recu", "")),
+            "recu": str(x.get("recu", ""))[:10],
             "approved": True,
         })
     OUT.write_text(json.dumps(avis, ensure_ascii=False, indent=1), encoding="utf-8")
