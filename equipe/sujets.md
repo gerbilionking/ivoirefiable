@@ -4,7 +4,10 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 
 ## Envoyer de l'argent (argent)
 - [x] Envoyer de l'argent en CI depuis la France : comment payer le moins cher → envoyer-argent-cote-ivoire-depuis-france
-- [ ] 🔴 Wave depuis la France : comment envoyer sur un compte Wave (services compatibles, limites)
+- [x] Wave depuis la France : comment envoyer sur un compte Wave (services compatibles, limites) → envoyer-argent-wave-depuis-france
+- [ ] 🟠 Mettre à jour le guide « envoyer de l'argent » : nouveaux plafonds BCEAO (instruction n° 020, nov. 2026), PI-SPI, et vérifier les services cités (LemFi, WorldRemit) sur leurs pages officielles
+- [ ] 🟢 Vérifier chaque trimestre la liste des services qui créditent Wave (Remitly, Taptap Send, LemFi) et mettre à jour le guide Wave
+- [ ] 🟠 PI-SPI : transférer entre Orange Money, MTN, Moov et Wave depuis novembre 2026 (frais, fonctionnement)
 - [ ] 🔴 Orange Money Côte d'Ivoire : recevoir de l'argent de France, plafonds et frais de retrait
 - [ ] 🟠 Envoyer une grosse somme (terrain, construction) : virement bancaire, plafonds, justificatifs
 - [ ] 🟠 Arnaques au transfert d'argent : les 7 pièges les plus courants
