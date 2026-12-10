@@ -114,3 +114,20 @@ h3 { font-size: 1.12rem; }
 .reviews strong { color: var(--orange-dark); }
 .osm-credit { margin-top: 40px; font-size: 0.8rem; color: var(--muted); }
 .annuaire-cta { background: linear-gradient(135deg, #fff4e6, #eaf7f0); border-radius: var(--radius); padding: 8px 24px 16px; margin: 24px 0; }
+/* Formulaire d'avis (fiches de l'annuaire) */
+.avis-form { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 20px 16px; margin: 24px 0; }
+.avis-form label { display: block; margin: 12px 0 4px; font-size: 0.93rem; color: var(--muted); }
+.avis-form input:not([type=radio]):not([type=checkbox]), .avis-form textarea { display: block; width: 100%; box-sizing: border-box; margin-top: 4px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; font: inherit; color: var(--ink); background: #fffdf9; }
+.avis-form textarea { resize: vertical; }
+.avis-form .note { border: 0; padding: 0; margin: 8px 0 0; display: inline-flex; flex-direction: row-reverse; }
+.avis-form .note legend { font-size: 0.93rem; color: var(--muted); margin-bottom: 4px; }
+.avis-form .note input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.avis-form .note label { font-size: 2rem; line-height: 1; color: #d9d4ca; cursor: pointer; margin: 0 2px 0 0; padding: 2px; }
+.avis-form .note input:checked ~ label, .avis-form .note label:hover, .avis-form .note label:hover ~ label { color: var(--orange); }
+.avis-form .note input:focus-visible + label { outline: 2px solid var(--green); border-radius: 6px; }
+.avis-form .consent { display: flex; gap: 8px; align-items: flex-start; font-size: 0.86rem; }
+.avis-form .consent input { margin-top: 3px; }
+.avis-form .hp { position: absolute; left: -9999px; }
+.avis-form button { margin-top: 14px; }
+.avis-form button:disabled { opacity: 0.6; }
+.avis-status { font-weight: 600; color: var(--green-dark); min-height: 1.2em; }

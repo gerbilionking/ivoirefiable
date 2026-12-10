@@ -23,3 +23,7 @@ categories:
   services:
     name: "Services & prestataires"
     intro: "Notaires, agences, artisans, livraison : comment choisir un prestataire fiable au pays."
+
+# Annuaire — réception des avis (URL « …/exec » du script Google Apps Script,
+# voir scripts/avis_apps_script.gs). Vide = formulaire d'avis masqué sur les fiches.
+avis_endpoint: ""

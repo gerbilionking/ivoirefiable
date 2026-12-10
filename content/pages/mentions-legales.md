@@ -18,4 +18,15 @@ Les informations publiées sur ce site sont fournies à titre informatif. Elles 
 
 ## Données personnelles
 
-Le site ne dépose pas de cookie publicitaire et ne collecte pas de données personnelles.
+Le site ne dépose pas de cookie publicitaire.
+
+### Avis de l'annuaire
+
+Quand vous laissez un avis sur une fiche de l'annuaire, nous recevons : votre note, votre texte, votre prénom, le mois de votre visite si vous l'indiquez, et votre adresse e-mail si vous choisissez de la donner.
+
+- **Ce qui est publié** : la note, le texte, le prénom et le mois de visite, après vérification manuelle.
+- **Ce qui n'est jamais publié** : votre adresse e-mail. Elle sert uniquement à vous contacter si nous avons une question sur votre avis.
+- **Où c'est conservé** : dans une feuille de calcul Google réservée à la modération (Google est donc sous-traitant pour ce stockage).
+- **Combien de temps** : tant que l'avis est en ligne ; un avis refusé est supprimé.
+
+Un avis peut être refusé s'il ne décrit pas une expérience réelle, s'il contient des propos injurieux, des données personnelles de tiers ou de la publicité. Vous pouvez demander à tout moment la modification ou la suppression de votre avis.

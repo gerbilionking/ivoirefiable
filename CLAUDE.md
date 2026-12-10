@@ -73,6 +73,19 @@ Ajouter 1 à 2 liens internes vers d'autres guides (`../slug-du-guide/`).
 
 - Données : `data/etablissements.json`, importé depuis OpenStreetMap par `python3 scripts/import_osm.py`
   (licence ODbL : l'attribution « © contributeurs OpenStreetMap » doit rester sur toutes les pages de l'annuaire).
+  Si l'API Overpass est indisponible : télécharger l'extrait `ivory_coast-latest.osm.pbf`
+  (download.openstreetmap.fr/extracts/africa/ ou download.geofabrik.de/africa/) puis
+  `python3 scripts/import_osm.py --pbf chemin/vers/fichier.osm.pbf` (nécessite `pip install osmium`).
+  Ne jamais committer le fichier .pbf.
+- Avis : formulaire directement sur chaque fiche → script Google Apps Script (`scripts/avis_apps_script.gs`)
+  → feuille de modération où Medy coche « Approuvé ». Avant chaque build qui doit publier de nouveaux avis :
+  `python3 scripts/import_avis.py` (lit `avis_endpoint` dans `site.yaml`). Si `avis_endpoint` est vide,
+  le formulaire est masqué.
+- Google : chaque fiche a un simple lien « Voir sur Google Maps » (bouton tant que la fiche a moins de
+  3 avis IvoireFiable, puis lien discret). **Interdit** de récupérer, stocker ou afficher des notes ou des
+  avis Google (conditions de Google Maps Platform) : uniquement le lien.
+- Une fiche dont le nom est porté par 5 établissements ou plus (« Coiffure dame », « Maquis »…) reste en
+  `noindex` tant qu'elle n'a pas d'avis.
 - Avis : `data/avis.json` — uniquement des avis réels envoyés par des visiteurs et modérés (`"approved": true`).
   **Interdit** : inventer un avis, copier un avis Google/TripAdvisor/Facebook, écrire un avis au nom d'un client.
 - Les pages « catégorie × commune » ne sont indexées qu'à partir de 3 établissements ; les fiches trop pauvres

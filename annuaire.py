@@ -102,15 +102,23 @@ def build_annuaire(ctx):
     for r in reviews:
         if r.get("approved"):
             by_id.setdefault(r["id"], []).append(r)
+    # Un nom porté par 5 établissements ou plus (« Coiffure dame », « Maquis »…) ne distingue pas
+    # la fiche : elle reste en noindex tant qu'elle n'a pas d'avis, pour éviter des centaines de
+    # pages indexées sous le même titre.
+    name_counts = {}
+    for it in items:
+        k = slugify(it["name"])
+        name_counts[k] = name_counts.get(k, 0) + 1
     for it in items:
         it["reviews"] = by_id.get(it["id"], [])
         it["score"] = info_score(it)
+        it["generic"] = name_counts[slugify(it["name"])] >= 5
     imported = data.get("imported", date.today().isoformat())
     d = date.fromisoformat(imported)
     mois = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
             "septembre", "octobre", "novembre", "décembre"]
     imported_fr = f"{d.day} {mois[d.month - 1]} {d.year}"
-    form_url = cfg.get("avis_form_url", "")
+    avis_endpoint = cfg.get("avis_endpoint", "")
     claim_url = cfg.get("fiche_form_url", "")
     attribution = ('<p class="osm-credit">Données d\'établissements : © '
                    '<a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">'
@@ -174,10 +182,33 @@ def build_annuaire(ctx):
         if t.get("payment:mobile_money") == "yes":
             rows.append(("Paiement", "Mobile money accepté"))
         table = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in rows)
-        maps = (f'<a class="btn ghost" href="https://www.openstreetmap.org/?mlat={it["lat"]}&mlon={it["lon"]}#map=18/{it["lat"]}/{it["lon"]}" target="_blank" rel="noopener">Voir sur la carte</a>'
-                f'<a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination={it["lat"]},{it["lon"]}" target="_blank" rel="noopener">Itinéraire</a>')
-        avis_btn = (f'<a class="btn" href="{esc(form_url.format(name=quote(it["name"]), id=it["id"]))}" target="_blank" rel="noopener">✍️ Donner mon avis</a>'
-                    if form_url else '<span class="btn disabled">✍️ Avis bientôt disponibles</span>')
+        # Lien simple vers Google Maps : aucune donnée Google n'est récupérée ni stockée.
+        # Tant que la fiche a moins de 3 avis IvoireFiable, c'est un bouton ; ensuite, un lien discret.
+        gmaps_url = "https://www.google.com/maps/search/?api=1&query=" + quote(f'{it["name"]}, {it["commune"]}, Abidjan')
+        own_reviews_enough = len(it["reviews"]) >= 3
+        maps = (f'<a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination={it["lat"]},{it["lon"]}" target="_blank" rel="noopener">Itinéraire</a>'
+                + ("" if own_reviews_enough else
+                   f'<a class="btn ghost" href="{esc(gmaps_url)}" target="_blank" rel="noopener nofollow">Voir sur Google Maps</a>'))
+        gmaps_small = (f'<p class="small">Voir aussi <a href="{esc(gmaps_url)}" target="_blank" rel="noopener nofollow">{esc(it["name"])} sur Google Maps</a>.</p>'
+                       if own_reviews_enough else "")
+        avis_btn = ('<a class="btn" href="#donner-avis">✍️ Donner mon avis</a>' if avis_endpoint
+                    else '<span class="btn disabled">✍️ Avis bientôt disponibles</span>')
+        avis_form = "" if not avis_endpoint else f"""<section class="avis-form" id="donner-avis">
+  <h2>Donner mon avis</h2>
+  <form data-endpoint="{esc(avis_endpoint)}" data-id="{esc(it['id'])}" data-slug="{esc(it['slug'])}" data-nom="{esc(it['name'])}">
+    <fieldset class="note"><legend>Votre note</legend>
+      {''.join(f'<input type="radio" id="n{n}" name="note" value="{n}" required><label for="n{n}" title="{n}/5">★</label>' for n in range(5, 0, -1))}
+    </fieldset>
+    <label>Votre avis <textarea name="texte" minlength="30" maxlength="2000" rows="5" required placeholder="Accueil, qualité, prix, délais… Racontez votre expérience réelle."></textarea></label>
+    <label>Votre prénom (affiché) <input name="prenom" maxlength="40" required></label>
+    <label>Quand y êtes-vous allé ? <input name="visite" type="month"></label>
+    <label>E-mail (facultatif, jamais publié) <input name="email" type="email" maxlength="120"></label>
+    <label class="hp" aria-hidden="true">Ne pas remplir <input name="site" tabindex="-1" autocomplete="off"></label>
+    <label class="consent"><input type="checkbox" name="consent" required><span>Je certifie que cet avis décrit une expérience réelle et j'accepte qu'il soit publié après vérification, avec mon prénom (voir les <a href="{link('mentions-legales/')}">mentions légales</a>).</span></label>
+    <button class="btn" type="submit">Envoyer mon avis</button>
+    <p class="avis-status" role="status"></p>
+  </form>
+</section>"""
         rev_html = ""
         if it["reviews"]:
             avg = sum(r["note"] for r in it["reviews"]) / len(it["reviews"])
@@ -207,7 +238,7 @@ def build_annuaire(ctx):
         if it["reviews"]:
             ld["aggregateRating"] = {"@type": "AggregateRating", "ratingValue": round(avg, 1),
                                      "reviewCount": len(it["reviews"])}
-        indexable = it["score"] >= 2
+        indexable = it["score"] >= 2 and (not it["generic"] or bool(it["reviews"]))
         robots = "" if indexable else '<meta name="robots" content="noindex, follow">'
         body = f"""<nav class="crumbs"><a href="{link('')}">Accueil</a> › <a href="{link('annuaire/')}">Annuaire</a> › <a href="{link('annuaire/' + it['category'] + '/')}">{esc(CATS[it['category']][0])}</a> › <a href="{link('annuaire/' + it['category'] + '/' + slugify(it['commune']) + '/')}">{esc(it['commune'])}</a></nav>
 <article class="fiche">
@@ -217,12 +248,15 @@ def build_annuaire(ctx):
   <table class="infos">{table}</table>
   <p class="small">Informations mises à jour le {imported_fr}. {claim}</p>
   {rev_html}
+  {avis_form}
+  {gmaps_small}
   {'<h2>À proximité</h2><ul class="lieux">' + near_html + '</ul>' if near_html else ''}
   {attribution}
 </article>"""
         write(f"lieu/{it['slug']}/index.html", page(
             f"{it['name']} – {sing} à {it['commune']}, Abidjan", desc, body, f"lieu/{it['slug']}/",
-            robots + f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'))
+            robots + f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>'
+            + (f'<script src="{link("assets/avis.js")}" defer></script>' if avis_endpoint else "")))
         if indexable:
             urls.append((f"lieu/{it['slug']}/", imported))
 
