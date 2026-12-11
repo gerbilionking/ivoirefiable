@@ -19,12 +19,15 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 ## Terrain & construction (foncier)
 - [x] Acheter un terrain depuis l'étranger : l'ACD et les pièges → acheter-terrain-cote-ivoire-diaspora-acd
 - [x] Vérifier qu'un ACD est authentique : la procédure pas à pas → verifier-acd-authentique-cote-ivoire
-- [ ] 🔴 Faire construire sa maison en CI depuis la France : étapes, budget, suivi de chantier
+- [x] Faire construire sa maison en CI depuis la France : étapes, contrat, suivi de chantier → faire-construire-maison-cote-ivoire-depuis-france (budget non publié faute de source fiable)
 - [x] Permis de construire en Côte d'Ivoire : documents, coût, délais → permis-de-construire-cote-ivoire
 - [ ] 🟠 ADU (attestation de droit d'usage) : ce que c'est, comment l'obtenir
 - [ ] 🟠 Rôle du notaire dans l'achat d'un terrain : frais et vérifications
 - [ ] 🟠 Prix des terrains par commune du Grand Abidjan (Bingerville, Songon, Anyama…) — sources fiables uniquement
 - [ ] 🟢 Lotissement approuvé : comment le vérifier
+- [ ] 🟠 Contrat de construction de maison individuelle (Code, art. 185 à 204) : modèle de clauses à exiger, garantie de livraison (art. 218) — chercher le décret d'application et savoir si banques/assureurs la proposent réellement
+- [ ] 🟠 Certificat de conformité : obtenir auprès du GUPCCU l'arrêté d'application (art. 73), les pièces et le coût
+- [ ] 🟢 Budget d'une maison : chercher une source fiable (indice officiel du coût de la construction, INS, ministère) avant tout chiffre au m²
 - [ ] 🟠 Contrôleur des constructions (ingénieur-conseil) et réception des travaux : rôle, rapports, attestation de bonne exécution (Code, art. 31 à 41 et 69 à 74)
 - [ ] 🟠 Permis de construire : obtenir auprès du GUPCCU la grille tarifaire actuelle, le délai réel, la liste officielle des pièces et l'existence d'un dépôt en ligne, puis mettre à jour le guide
 - [ ] 🟠 Certificat de conformité et déclaration préalable : ce qu'il faut faire en fin de chantier ou pour les petits travaux
