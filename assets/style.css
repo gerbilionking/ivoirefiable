@@ -164,3 +164,13 @@ h3 { font-size: 1.12rem; }
   .avis-summary { grid-template-columns: 1fr; gap: 14px; }
   .avis-summary .avg { border-right: 0; padding-right: 0; border-bottom: 1px solid var(--line); padding-bottom: 12px; }
 }
+/* Illustrations des catégories (scripts/illustrations.py) */
+.cat-banner { margin: 8px 0 4px; border-radius: var(--radius); overflow: hidden; line-height: 0; }
+.cat-banner img { width: 100%; height: 170px; object-fit: cover; display: block; }
+.lieu { display: grid !important; grid-template-columns: 44px 1fr; gap: 12px !important; align-items: center !important; }
+.lieu-body { display: flex; flex-wrap: wrap; gap: 2px 12px; align-items: baseline; min-width: 0; }
+.cat-icon { display: block; border-radius: 12px; flex: none; }
+.cat-tile.with-icon .cat-icon { margin-bottom: 8px; }
+@media (max-width: 560px) {
+  .cat-banner img { height: 120px; }
+}

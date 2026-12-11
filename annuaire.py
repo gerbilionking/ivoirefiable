@@ -126,6 +126,18 @@ def build_annuaire(ctx):
                    'Une erreur ? Signalez-la depuis la fiche.</p>')
     urls = []
 
+    def fr_num(n):
+        return f"{n:,}".replace(",", "\u202f")
+
+    # Illustrations originales par catégorie (scripts/illustrations.py) : décoratives, alt vide.
+    def icon(cat, size=44):
+        return (f'<img class="cat-icon" src="{link("assets/illustrations/" + cat + "-icon.svg")}" '
+                f'alt="" width="{size}" height="{size}" loading="lazy">')
+
+    def banner(cat):
+        return (f'<div class="cat-banner"><img src="{link("assets/illustrations/" + cat + ".svg")}" '
+                f'alt="" width="1200" height="300"></div>')
+
     def card(it):
         t = it["tags"]
         bits = []
@@ -142,8 +154,8 @@ def build_annuaire(ctx):
         if it["reviews"]:
             avg = sum(r["note"] for r in it["reviews"]) / len(it["reviews"])
             stars = f'<span class="stars">★ {avg:.1f}/5 · {len(it["reviews"])} avis</span>'
-        return (f'<li class="lieu"><a href="{link("lieu/" + it["slug"] + "/")}"><strong>{esc(it["name"])}</strong></a>'
-                f'{stars}<span class="lieu-meta">{" · ".join(bits) or esc(it["commune"])}</span></li>')
+        return (f'<li class="lieu">{icon(it["category"])}<div class="lieu-body"><a href="{link("lieu/" + it["slug"] + "/")}"><strong>{esc(it["name"])}</strong></a>'
+                f'{stars}<span class="lieu-meta">{" · ".join(bits) or esc(it["commune"])}</span></div></li>')
 
     def sort_key(it):
         avg = (sum(r["note"] for r in it["reviews"]) / len(it["reviews"])) if it["reviews"] else 0
@@ -251,8 +263,8 @@ def build_annuaire(ctx):
         same = [x for x in items if x["category"] == it["category"] and x["id"] != it["id"]]
         near = sorted(same, key=lambda x: dist_km(it, x))[:6]
         near_html = "".join(
-            f'<li class="lieu"><a href="{link("lieu/" + x["slug"] + "/")}"><strong>{esc(x["name"])}</strong></a>'
-            f'<span class="lieu-meta">{esc(x["commune"])} · à {dist_km(it, x):.1f} km</span></li>' for x in near)
+            f'<li class="lieu">{icon(x["category"])}<div class="lieu-body"><a href="{link("lieu/" + x["slug"] + "/")}"><strong>{esc(x["name"])}</strong></a>'
+            f'<span class="lieu-meta">{esc(x["commune"])} · à {dist_km(it, x):.1f} km</span></div></li>' for x in near)
         claim = (f'<a href="{esc(claim_url.format(name=quote(it["name"]), id=it["id"]))}" target="_blank" rel="noopener">Mettre à jour cette fiche</a>'
                  if claim_url else "")
         desc = f"{sing} à {it['commune']}, Abidjan" + (f" ({street})" if street else "") + \
@@ -273,6 +285,7 @@ def build_annuaire(ctx):
         robots = "" if indexable else '<meta name="robots" content="noindex, follow">'
         body = f"""<nav class="crumbs"><a href="{link('')}">Accueil</a> › <a href="{link('annuaire/')}">Annuaire</a> › <a href="{link('annuaire/' + it['category'] + '/')}">{esc(CATS[it['category']][0])}</a> › <a href="{link('annuaire/' + it['category'] + '/' + slugify(it['commune']) + '/')}">{esc(it['commune'])}</a></nav>
 <article class="fiche">
+  {banner(it['category'])}
   <p class="card-cat">{esc(sing)} · {esc(it['commune'])}</p>
   <h1>{esc(it['name'])}</h1>
   <div class="actions">{avis_btn}{maps}</div>
@@ -311,6 +324,7 @@ def build_annuaire(ctx):
                 f'<a href="{link("annuaire/" + c + "/" + slugify(com) + "/")}">{esc(CATS[c][0])}</a>'
                 for c in CATS if c != cat and any(i["category"] == c and i["commune"] == com for i in items))
             body = f"""<nav class="crumbs"><a href="{link('')}">Accueil</a> › <a href="{link('annuaire/')}">Annuaire</a> › <a href="{link('annuaire/' + cat + '/')}">{esc(plur)}</a> › {esc(com)}</nav>
+{banner(cat)}
 <h1>{esc(plur)} à {esc(com)} (Abidjan)</h1>
 <p class="lead">{len(sub)} adresse{'s' if len(sub) > 1 else ''} référencée{'s' if len(sub) > 1 else ''} à {esc(com)} : {with_phone} avec téléphone, {with_hours} avec horaires. Classement par avis clients, puis par informations disponibles.</p>
 <ul class="lieux">{''.join(card(i) for i in sub)}</ul>
@@ -323,6 +337,7 @@ def build_annuaire(ctx):
             if idx:
                 urls.append((path, imported))
         body = f"""<nav class="crumbs"><a href="{link('')}">Accueil</a> › <a href="{link('annuaire/')}">Annuaire</a> › {esc(plur)}</nav>
+{banner(cat)}
 <h1>{esc(plur)} à Abidjan</h1>
 <p class="lead">{esc(intro)} {len(cat_items)} adresses dans {len(com_links)} communes du Grand Abidjan.</p>
 <h2>Par commune</h2><ul class="communes">{''.join(com_links)}</ul>
@@ -353,12 +368,12 @@ def build_annuaire(ctx):
 
     # ---------- Hub ----------
     cat_tiles = "".join(
-        f'<a class="cat-tile" href="{link("annuaire/" + c + "/")}"><strong>{esc(p)}</strong><span>{n} adresses</span></a>'
+        f'<a class="cat-tile with-icon" href="{link("annuaire/" + c + "/")}">{icon(c, 52)}<strong>{esc(p)}</strong><span>{fr_num(n)} adresses</span></a>'
         for c, (p, s, i) in CATS.items() for n in [sum(1 for x in items if x["category"] == c)] if n)
     com_list = "".join(f'<li><a href="{link("annuaire/commune/" + slugify(c) + "/")}">{esc(c)}</a></li>' for c in communes)
     body = f"""<nav class="crumbs"><a href="{link('')}">Accueil</a> › Annuaire</nav>
 <h1>Annuaire d'Abidjan</h1>
-<p class="lead">{len(items)} restaurants, pharmacies, cliniques, hôtels et services dans {len(communes)} communes du Grand Abidjan, avec adresses, contacts et avis de vrais clients.</p>
+<p class="lead">{fr_num(len(items))} restaurants, pharmacies, cliniques, hôtels et services dans {len(communes)} communes du Grand Abidjan, avec adresses, contacts et avis de vrais clients.</p>
 <div class="cat-grid">{cat_tiles}</div>
 <h2>Par commune</h2><ul class="communes">{com_list}</ul>
 {attribution}"""
