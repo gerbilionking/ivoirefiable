@@ -174,3 +174,5 @@ h3 { font-size: 1.12rem; }
 @media (max-width: 560px) {
   .cat-banner img { height: 120px; }
 }
+.avis-card .signaler { display: inline-block; margin-top: 8px; font-size: 0.8rem; color: var(--muted); }
+.avis-card.nouveau { border-color: var(--green); box-shadow: 0 0 0 3px rgba(0,158,96,.12); }

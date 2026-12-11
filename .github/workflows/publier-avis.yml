@@ -1,0 +1,61 @@
+# Publie automatiquement les avis approuvés de l'annuaire.
+# Toutes les 10 minutes : récupère les avis approuvés (scripts/import_avis.py) ;
+# s'ils ont changé (nouvel avis, avis retiré), régénère le site et le pousse sur main.
+name: Publier les avis
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publier-avis
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Dépendances
+        run: pip install requests pyyaml markdown
+
+      - name: Récupérer les avis approuvés
+        id: avis
+        run: |
+          python3 scripts/import_avis.py
+          if git diff --quiet -- data/avis.json; then
+            echo "change=non" >> "$GITHUB_OUTPUT"
+            echo "Aucun changement dans les avis."
+          else
+            echo "change=oui" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Régénérer et publier le site
+        if: steps.avis.outputs.change == 'oui'
+        run: |
+          git config user.name "IvoireFiable (publication automatique)"
+          git config user.email "contact@ivoirefiable.com"
+          for essai in 1 2 3; do
+            python3 build.py
+            git add data/avis.json docs
+            git commit -q -m "Publication automatique des avis"
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Push refusé (quelqu'un a publié entre-temps) : on repart de la dernière version."
+            git fetch --depth=1 origin main
+            git reset -q --hard origin/main
+            python3 scripts/import_avis.py
+            if git diff --quiet -- data/avis.json; then exit 0; fi
+          done
+          exit 1

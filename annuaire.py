@@ -220,7 +220,7 @@ def build_annuaire(ctx):
     <label>Quand y êtes-vous allé ? <input name="visite" type="month"></label>
     <label>E-mail (facultatif, jamais publié) <input name="email" type="email" maxlength="120"></label>
     <label class="hp" aria-hidden="true">Ne pas remplir <input name="site" tabindex="-1" autocomplete="off"></label>
-    <label class="consent"><input type="checkbox" name="consent" required><span>Je certifie que cet avis décrit une expérience réelle et j'accepte qu'il soit publié après vérification, avec mon prénom (voir les <a href="{link('mentions-legales/')}">mentions légales</a>).</span></label>
+    <label class="consent"><input type="checkbox" name="consent" required><span>Je certifie que cet avis décrit une expérience réelle et j'accepte qu'il soit publié avec mon prénom. Les avis sont publiés sans vérification préalable puis contrôlés ; un avis contraire à nos règles peut être retiré (voir les <a href="{link('mentions-legales/')}">mentions légales</a>).</span></label>
     <button class="btn" type="submit">Envoyer mon avis</button>
     <p class="avis-status" role="status"></p>
   </form>
@@ -251,7 +251,11 @@ def build_annuaire(ctx):
                         f'<div class="avis-head"><span class="avatar" style="background:hsl({hue} 45% 38%)">{esc(prenom[:1].upper())}</span>'
                         f'<span class="who"><strong>{esc(prenom)}</strong><span>{esc(r.get("date", ""))}</span></span>'
                         f'<span class="stars" aria-label="{note} sur 5">{"★" * note}{"☆" * (5 - note)}</span></div>'
-                        f'<p>{esc(r["texte"])}</p></li>')
+                        f'<p>{esc(r["texte"])}</p>'
+                        f'<a class="signaler" rel="nofollow" href="mailto:contact@ivoirefiable.com?subject='
+                        + quote(f"Signalement d'un avis — {it['name']}") + '&body='
+                        + quote(f"Avis de {prenom} ({r.get('date', '')}) sur la fiche https://ivoirefiable.com/lieu/{it['slug']}/\n\nRaison du signalement : ")
+                        + '">Signaler</a></li>')
             ordered = sorted(revs, key=lambda r: r.get("recu", ""), reverse=True)
             rev_html = (f'<h2>Avis des clients</h2>{summary}'
                         f'<div class="avis-bar"><h3>{n} avis</h3>{sorter}</div>'

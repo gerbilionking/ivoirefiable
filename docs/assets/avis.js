@@ -22,6 +22,35 @@
     });
   });
 
+  // Affiche tout de suite l'avis publié sur la page de son auteur (avant la mise à jour du site).
+  function afficherAvis(a) {
+    var ul = document.querySelector(".avis-list");
+    if (!ul) {
+      ul = document.createElement("ul");
+      ul.className = "avis-list";
+      var box = document.querySelector(".avis-cta");
+      box.parentNode.insertBefore(ul, box.nextSibling);
+      var vide = document.querySelector(".fiche p.empty");
+      if (vide) vide.remove();
+    }
+    var li = document.createElement("li");
+    li.className = "avis-card nouveau";
+    var p = a.prenom || "Vous";
+    var head = document.createElement("div"); head.className = "avis-head";
+    var av = document.createElement("span"); av.className = "avatar"; av.textContent = p.charAt(0).toUpperCase();
+    av.style.background = "hsl(" + (p.split("").reduce(function (s, c) { return s + c.charCodeAt(0); }, 0) % 360) + " 45% 38%)";
+    var who = document.createElement("span"); who.className = "who";
+    var st = document.createElement("strong"); st.textContent = p;
+    var when = document.createElement("span"); when.textContent = "à l'instant";
+    who.appendChild(st); who.appendChild(when);
+    var stars = document.createElement("span"); stars.className = "stars";
+    stars.textContent = "★★★★★".slice(0, a.note) + "☆☆☆☆☆".slice(0, 5 - a.note);
+    head.appendChild(av); head.appendChild(who); head.appendChild(stars);
+    var txt = document.createElement("p"); txt.textContent = a.texte;
+    li.appendChild(head); li.appendChild(txt);
+    ul.insertBefore(li, ul.firstChild);
+  }
+
   // ---------- Encadré d'appel + formulaire ----------
   var box = document.querySelector(".avis-cta");
   var form = box && box.querySelector("form");
@@ -85,11 +114,27 @@
     var button = form.querySelector("button[type=submit]");
     button.disabled = true;
     status.textContent = "Envoi en cours…";
-    fetch(form.dataset.endpoint, { method: "POST", mode: "no-cors", body: body })
-      .then(function () {
-        form.reset();
-        form.querySelectorAll("input, textarea, button").forEach(function (el) { el.disabled = true; });
-        status.textContent = "Merci ! Votre avis a bien été reçu. Il sera publié après vérification, en général sous quelques jours.";
+    var envoi = { note: +data.get("note"), texte: texte, prenom: (data.get("prenom") || "").toString().trim() };
+
+    function fini(message) {
+      form.reset();
+      form.querySelectorAll("input, textarea, button").forEach(function (el) { el.disabled = true; });
+      status.textContent = message;
+    }
+    // Réponses du service : "publie", "verification" ou "refuse".
+    fetch(form.dataset.endpoint, { method: "POST", body: body })
+      .then(function (r) { return r.text(); })
+      .then(function (rep) {
+        rep = (rep || "").trim();
+        if (rep === "publie") {
+          afficherAvis(envoi);
+          fini("Merci ! Votre avis est publié. Il est visible ci-dessous et apparaîtra pour tous les visiteurs d'ici quelques minutes.");
+        } else if (rep === "verification") {
+          fini("Merci ! Votre avis a bien été reçu. Il sera relu par notre équipe avant publication, en général sous 24 heures.");
+        } else {
+          button.disabled = false;
+          status.textContent = "Votre avis n'a pas pu être enregistré. Vérifiez la note, le texte (30 caractères minimum), le prénom et la case à cocher.";
+        }
       })
       .catch(function () {
         button.disabled = false;

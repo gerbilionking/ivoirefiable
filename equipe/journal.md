@@ -99,3 +99,10 @@
 - Pourquoi : OpenStreetMap ne fournit quasiment aucune photo (1 fiche sur 14 038 avec une photo libre de droits) ; copier les photos Google/Facebook est interdit.
 - Petits nombres formatés à la française sur la page Annuaire (14 038).
 - Prochaine étape photos : permettre l'envoi de 1 à 3 photos avec les avis (stockage dans le Drive de Medy, modération avec l'avis), quand les premiers avis arriveront.
+
+## 2026-12-11 — Avis : publication immédiate, contrôle après coup
+- Premier avis réel publié (Kader, 4★, Chawarma à Cocody). Il n'apparaissait pas car aucune génération du site n'avait suivi son approbation.
+- Nouveau modèle (décision de Medy) : un avis qui passe les contrôles automatiques est approuvé d'office ; sinon il est retenu avec la raison dans « Notes de modération ». Contrôles : liens, téléphones, e-mails, insultes et accusations graves (voleur, escroc, arnaque…), majuscules, caractères répétés, texte identique, même e-mail sur plusieurs fiches en 24 h, plus de 3 avis sur une fiche en 24 h. Script Apps Script en version 3 (même URL).
+- Le visiteur voit son avis s'afficher immédiatement sur la page ; publication pour tous via la tâche GitHub `publier-avis.yml` (toutes les 10 minutes, régénère le site si les avis ont changé).
+- Lien « Signaler » sur chaque avis (e-mail à contact@ivoirefiable.com) ; mentions légales décrivant le mode de contrôle des avis.
+- Bug corrigé : Google Sheets transformait le mois de visite (« 2026-01 ») en date ; le mois est désormais enregistré en texte et relu correctement.

@@ -78,16 +78,22 @@ Ajouter 1 à 2 liens internes vers d'autres guides (`../slug-du-guide/`).
   `python3 scripts/import_osm.py --pbf chemin/vers/fichier.osm.pbf` (nécessite `pip install osmium`).
   Ne jamais committer le fichier .pbf.
 - Avis : formulaire directement sur chaque fiche → script Google Apps Script (`scripts/avis_apps_script.gs`)
-  → feuille de modération où Medy coche « Approuvé ». Avant chaque build qui doit publier de nouveaux avis :
-  `python3 scripts/import_avis.py` (lit `avis_endpoint` dans `site.yaml`). Si `avis_endpoint` est vide,
-  le formulaire est masqué. **À chaque session d'équipe, lancer `import_avis.py` avant `build.py`.**
-  Contact pour les avis (mentions légales) : contact@ivoirefiable.com.
+  → feuille « IvoireFiable — avis » de Medy. **Publication immédiate, contrôle après coup** : un avis qui
+  passe les contrôles automatiques (liens, téléphones, e-mails, insultes, accusations graves, majuscules,
+  doublons, rafales) est coché « Approuvé » d'office ; sinon il est retenu et Medy décide. Pour retirer un
+  avis : décocher « Approuvé ».
+  La tâche GitHub `.github/workflows/publier-avis.yml` lance `scripts/import_avis.py` toutes les 10 minutes
+  et régénère le site si les avis ont changé. Les sessions d'équipe lancent aussi `import_avis.py` avant
+  `build.py`, relisent les avis publiés depuis la dernière session et signalent dans le journal ceux qui
+  posent problème (Medy les décoche). Si `avis_endpoint` est vide, le formulaire est masqué.
+  Après toute modification du script Apps Script : redéployer une « Nouvelle version » du déploiement
+  existant (l'URL /exec ne change pas). Contact pour les avis : contact@ivoirefiable.com.
 - Google : chaque fiche a un simple lien « Voir sur Google Maps » (bouton tant que la fiche a moins de
   3 avis IvoireFiable, puis lien discret). **Interdit** de récupérer, stocker ou afficher des notes ou des
   avis Google (conditions de Google Maps Platform) : uniquement le lien.
 - Une fiche dont le nom est porté par 5 établissements ou plus (« Coiffure dame », « Maquis »…) reste en
   `noindex` tant qu'elle n'a pas d'avis.
-- Avis : `data/avis.json` — uniquement des avis réels envoyés par des visiteurs et modérés (`"approved": true`).
+- Avis : `data/avis.json` — uniquement des avis réels envoyés par des visiteurs (`"approved": true`), généré par `import_avis.py`.
   **Interdit** : inventer un avis, copier un avis Google/TripAdvisor/Facebook, écrire un avis au nom d'un client.
 - Les pages « catégorie × commune » ne sont indexées qu'à partir de 3 établissements ; les fiches trop pauvres
   en informations sont en `noindex` jusqu'à ce qu'elles soient complétées.
