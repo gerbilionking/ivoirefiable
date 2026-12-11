@@ -25,6 +25,7 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟠 Rôle du notaire dans l'achat d'un terrain : frais et vérifications
 - [ ] 🟠 Prix des terrains par commune du Grand Abidjan (Bingerville, Songon, Anyama…) — sources fiables uniquement
 - [ ] 🟢 Lotissement approuvé : comment le vérifier
+- [ ] 🟠 Contrôleur des constructions (ingénieur-conseil) et réception des travaux : rôle, rapports, attestation de bonne exécution (Code, art. 31 à 41 et 69 à 74)
 - [ ] 🟠 Permis de construire : obtenir auprès du GUPCCU la grille tarifaire actuelle, le délai réel, la liste officielle des pièces et l'existence d'un dépôt en ligne, puis mettre à jour le guide
 - [ ] 🟠 Certificat de conformité et déclaration préalable : ce qu'il faut faire en fin de chantier ou pour les petits travaux
 - [ ] 🟢 Choisir un architecte agréé (vérifier l'inscription à l'Ordre des architectes de CI, contrat, honoraires)
@@ -46,7 +47,9 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟢 Rapatriement de corps France → Côte d'Ivoire : démarches et coûts
 
 ## Services & prestataires (services)
-- [ ] 🔴 Comment choisir un maître d'œuvre / entrepreneur fiable à Abidjan
+- [x] Comment choisir un maître d'œuvre / entrepreneur fiable à Abidjan → choisir-architecte-entrepreneur-fiable-cote-ivoire
+- [ ] 🟠 Assurances construction après la loi n° 2026-385 : suivre le décret d'application (plafonds, catégories) et confirmer le texte au Journal officiel, puis mettre à jour le guide « choisir un architecte et un entrepreneur »
+- [ ] 🟢 Obtenir de l'Ordre des architectes le tableau en vigueur (2025-2026) et confirmer ses coordonnées (cnoa.ci / oarchitectes.ci)
 - [ ] 🟠 Envoyer un colis en Côte d'Ivoire depuis la France : options et délais
 - [ ] 🟠 Assurance santé pour ses parents en Côte d'Ivoire
 - [ ] 🟠 Payer les factures (CIE, SODECI) de sa famille à distance
