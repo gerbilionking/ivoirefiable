@@ -13,7 +13,10 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟠 PI-SPI : transférer entre Orange Money, MTN, Moov et Wave depuis novembre 2026 (frais, fonctionnement)
 - [x] Orange Money Côte d'Ivoire : recevoir de l'argent de France, plafonds et frais de retrait → orange-money-cote-ivoire-recevoir-argent-france
 - [ ] 🟠 Orange Money : obtenir le contenu du communiqué du 23 novembre 2026 (plafonds) et clarifier les plafonds du compte « Full » (1,5 M ou 4,5 M FCFA ?), puis mettre à jour le guide
-- [ ] 🟠 MTN MoMo et Moov Money : recevoir de l'argent de France (même format que les guides Wave et Orange Money)
+- [x] MTN MoMo et Moov Money : recevoir de l'argent de France → mtn-momo-moov-money-recevoir-argent-france
+- [ ] 🟠 MTN MoMo : obtenir la grille officielle actuelle des frais de retrait (promo 0 % annoncée jusqu'à fin 2025 : prolongée ou non ?) et la « fiche tarifaire » citée dans les conditions générales, puis mettre à jour le guide
+- [ ] 🟢 Moov Money : vérifier quels services européens créditent réellement Moov Money CI (Ria, autres) et lire le PDF « Tarifs de transactions » de Moov
+- [ ] 🟢 Vérifier si MTN et Moov ont mis à jour leurs conditions générales avec les plafonds BCEAO de novembre 2026 (4 M / 15 M FCFA)
 - [ ] 🟢 Orange Money Europe : plafonds d'envoi et frais de dépôt en France (page orangemoney.fr « plafonds et autres frais » non lue)
 - [ ] 🟠 Envoyer une grosse somme (terrain, construction) : virement bancaire, plafonds, justificatifs
 - [ ] 🟠 Arnaques au transfert d'argent : les 7 pièges les plus courants
