@@ -22,7 +22,10 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟢 Vérifier si MTN et Moov ont mis à jour leurs conditions générales avec les plafonds BCEAO de novembre 2026 (4 M / 15 M FCFA)
 - [ ] 🟢 Orange Money Europe : plafonds d'envoi et frais de dépôt en France (page orangemoney.fr « plafonds et autres frais » non lue)
 - [ ] 🟠 Envoyer une grosse somme (terrain, construction) : virement bancaire, plafonds, justificatifs
-- [ ] 🟠 Arnaques au transfert d'argent : les 7 pièges les plus courants
+- [x] Arnaques au transfert d'argent : les 7 pièges les plus courants → arnaques-transfert-argent-mobile-money-cote-ivoire
+- [ ] 🟠 PLCC : obtenir une source officielle à jour (ANSSI, ministère de l'Intérieur) pour ses coordonnées, l'existence d'une plainte en ligne et la marche à suivre depuis l'étranger, puis compléter le guide arnaques
+- [ ] 🟢 Procédures officielles de blocage de compte et de SIM chez Orange, MTN, Moov et Wave (numéros du service client officiel), et délai de contestation d'un paiement auprès d'une banque française
+- [ ] 🟢 Arnaques au terrain visant la diaspora (faux vendeurs, double vente) : cas documentés par la presse et la justice
 - [ ] 🟢 Ouvrir un compte bancaire en Côte d'Ivoire depuis la France
 
 ## Terrain & construction (foncier)
