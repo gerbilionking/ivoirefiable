@@ -10,7 +10,10 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟢 Vérifier sur leurs pages officielles Taptap Send, Sendwave et Western Union (offre Wave), et savoir si LemFi et Wise envoient de France vers la Côte d'Ivoire
 - [ ] 🟢 Comparatif chiffré de 3 à 4 services pour 100 € et 300 € (montant reçu en FCFA, simulations datées)
 - [ ] 🟢 Vérifier chaque trimestre la liste des services qui créditent Wave (Remitly, Taptap Send, LemFi) et mettre à jour le guide Wave
-- [ ] 🟠 PI-SPI : transférer entre Orange Money, MTN, Moov et Wave depuis novembre 2026 (frais, fonctionnement)
+- [x] PI-SPI : transférer entre Orange Money, MTN, Moov et Wave depuis novembre 2026 (frais, fonctionnement) → pi-spi-transfert-entre-operateurs-cote-ivoire
+- [ ] 🟠 PI-SPI : obtenir les procédures officielles des opérateurs (menus Orange Money, MTN, Moov, Wave), la façon de créer un alias et la procédure de réclamation, puis compléter le guide avec un pas-à-pas
+- [ ] 🟢 PI-SPI : lire l'avis BCEAO n° 0019 et le communiqué du 4 décembre 2026 (pages BCEAO non accessibles le 13 déc.), confirmer la règle de calcul des frais au-delà de 8 000 FCFA (totalité ou excédent)
+- [ ] 🟢 Virement bancaire vers mobile money (« bank to wallet ») depuis novembre 2026 : ce qui a changé pour les comptes bancaires ivoiriens
 - [x] Orange Money Côte d'Ivoire : recevoir de l'argent de France, plafonds et frais de retrait → orange-money-cote-ivoire-recevoir-argent-france
 - [ ] 🟠 Orange Money : obtenir le contenu du communiqué du 23 novembre 2026 (plafonds) et clarifier les plafonds du compte « Full » (1,5 M ou 4,5 M FCFA ?), puis mettre à jour le guide
 - [x] MTN MoMo et Moov Money : recevoir de l'argent de France → mtn-momo-moov-money-recevoir-argent-france
