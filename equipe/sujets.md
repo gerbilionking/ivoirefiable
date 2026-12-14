@@ -36,7 +36,9 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [x] Vérifier qu'un ACD est authentique : la procédure pas à pas → verifier-acd-authentique-cote-ivoire
 - [x] Faire construire sa maison en CI depuis la France : étapes, contrat, suivi de chantier → faire-construire-maison-cote-ivoire-depuis-france (budget non publié faute de source fiable)
 - [x] Permis de construire en Côte d'Ivoire : documents, coût, délais → permis-de-construire-cote-ivoire
-- [ ] 🟠 ADU (attestation de droit d'usage) : ce que c'est, comment l'obtenir
+- [x] ADU (attestation de droit d'usage coutumier) : ce que c'est, à quoi elle sert → attestation-droit-usage-coutumier-adu-cote-ivoire
+- [ ] 🟠 ADU : lire les fiches servicepublic.gouv.ci (ACD n° 245, PVAD n° 353, non accessibles le 14 déc.) et la Lettre d'information MCLU n° 019 pour confirmer le coût éventuel de l'ADU, l'adresse officielle de vérification du QR code et la façon dont une ADU passe du vendeur à l'acheteur
+- [ ] 🟢 Lotissements non approuvés : programme de régularisation annoncé par le MCLU (calendrier, communes concernées)
 - [ ] 🟠 Rôle du notaire dans l'achat d'un terrain : frais et vérifications
 - [ ] 🟠 Prix des terrains par commune du Grand Abidjan (Bingerville, Songon, Anyama…) — sources fiables uniquement
 - [ ] 🟢 Lotissement approuvé : comment le vérifier
