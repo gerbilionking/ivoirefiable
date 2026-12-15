@@ -39,7 +39,10 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [x] ADU (attestation de droit d'usage coutumier) : ce que c'est, à quoi elle sert → attestation-droit-usage-coutumier-adu-cote-ivoire
 - [ ] 🟠 ADU : lire les fiches servicepublic.gouv.ci (ACD n° 245, PVAD n° 353, non accessibles le 14 déc.) et la Lettre d'information MCLU n° 019 pour confirmer le coût éventuel de l'ADU, l'adresse officielle de vérification du QR code et la façon dont une ADU passe du vendeur à l'acheteur
 - [ ] 🟢 Lotissements non approuvés : programme de régularisation annoncé par le MCLU (calendrier, communes concernées)
-- [ ] 🟠 Rôle du notaire dans l'achat d'un terrain : frais et vérifications
+- [x] Rôle du notaire dans l'achat d'un terrain : frais et vérifications → notaire-achat-terrain-cote-ivoire-frais-role
+- [ ] 🟠 Frais de notaire : confirmer dans le Code général des impôts 2026 (art. 760, 762, publicité foncière ; dgi.gouv.ci et dgi.cgici.com non accessibles le 15 déc.) les taux de 4 %, 1,2 % et 3,4 %, puis mettre à jour le guide notaire
+- [ ] 🟢 Chambre des notaires de CI : coordonnées officielles et liste des notaires en exercice, pour expliquer comment vérifier un notaire
+- [ ] 🟠 Premier logement en CI : avantages fiscaux de l'annexe fiscale 2026 (crédit d'impôt de 5 %, plafond de 40 millions FCFA, exonérations) et conditions pour un Ivoirien de l'étranger
 - [ ] 🟠 Prix des terrains par commune du Grand Abidjan (Bingerville, Songon, Anyama…) — sources fiables uniquement
 - [ ] 🟢 Lotissement approuvé : comment le vérifier
 - [ ] 🟠 Contrat de construction de maison individuelle (Code, art. 185 à 204) : modèle de clauses à exiger, garantie de livraison (art. 218) — chercher le décret d'application et savoir si banques/assureurs la proposent réellement
@@ -50,7 +53,7 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟠 Certificat de conformité et déclaration préalable : ce qu'il faut faire en fin de chantier ou pour les petits travaux
 - [ ] 🟢 Choisir un architecte agréé (vérifier l'inscription à l'Ordre des architectes de CI, contrat, honoraires)
 - [ ] 🟠 État foncier et titre foncier : comment les demander à la Conservation foncière depuis l'étranger
-- [ ] 🟠 Acheter via un notaire en CI : déroulé de la vente, mutation de l'ACD (PVAD) et frais
+- [x] Acheter via un notaire en CI : déroulé de la vente, mutation de l'ACD et frais → traité dans notaire-achat-terrain-cote-ivoire-frais-role (PVAD : fiche de 2016 à actualiser)
 
 ## Démarches administratives (demarches)
 - [x] Obtenir un extrait d'acte de naissance ivoirien depuis la France → extrait-acte-naissance-ivoirien-depuis-france

@@ -49,7 +49,7 @@ Il est délivré par le ministre en charge de la Construction et de l'Urbanisme 
 1. **Exigez une copie de l'ACD** du vendeur, ou de l'ADU si le terrain est en cours de procédure.
 2. **Faites vérifier l'authenticité du document** auprès des services du ministère en charge de la Construction et de l'Urbanisme. Ne vous contentez jamais d'une photo envoyée sur WhatsApp.
 3. **Vérifiez que le terrain est dans un lotissement approuvé.** Le gouvernement rappelle que c'est la condition pour pouvoir obtenir un ACD par la suite.
-4. **Passez par un notaire** pour la vente. Il vérifie les titres et sécurise le paiement.
+4. **Passez par un notaire** pour la vente. Il vérifie les titres et sécurise le paiement. Voir notre guide [Notaire et achat de terrain : rôle et frais](../notaire-achat-terrain-cote-ivoire-frais-role/).
 5. **Faites voir le terrain sur place** par une personne de confiance (ou un géomètre), pour vérifier qu'il existe bien, qu'il correspond aux plans et qu'il n'est pas occupé.
 
 ## Combien coûte une demande d'ACD ?

@@ -176,3 +176,14 @@
 - Avis de l'annuaire : `import_avis.py` lancé, 1 avis publié (déjà relu) ; aucun nouvel avis.
 - Idées ajoutées : fiches officielles ADU/ACD/PVAD (coût, QR code, transfert) ; régularisation des lotissements non approuvés.
 - Prochaines priorités : PLCC : coordonnées officielles (🟠), rôle du notaire dans l'achat d'un terrain (🟠), contrôleur des constructions et réception (🟠, en mise à jour).
+
+## 2026-12-15 — Réunion n° 17 : notaire et achat de terrain (rôle, frais)
+- Chef : aucun 🔴 ni guide de plus de 3 mois. Choix du rôle du notaire (🟠, priorité de la réunion n° 16) : tous nos guides foncier conseillent un notaire, aucun n'expliquait ses frais. Le sujet voisin « acheter via un notaire » est fusionné.
+- SEO : requêtes cibles « frais de notaire Côte d'Ivoire », « frais de notaire terrain Abidjan », « notaire obligatoire terrain ACD », « certificat de mutation » ; slug `notaire-achat-terrain-cote-ivoire-frais-role` (catégorie foncier).
+- Publié : `notaire-achat-terrain-cote-ivoire-frais-role` — acte authentique et certificat de mutation, vérifications, tarif par tranches, droits, 4 exemples chiffrés, qui paie quoi, étapes depuis la France, pièges.
+- Sources clés : Code de l'urbanisme art. 223 (loi 2024-351) et décret ACD art. 8 via Loidici, décret n° 2013-279 (tarif des notaires), fiches Service public (certificat de mutation, PVAD, 2016), annexes fiscales 2025 et 2026, PME Magazine 2016, Capital Foncier et ISIS Immobilier (sites commerciaux, signalés ou attribués).
+- Contrôle qualité : 4 exemples recalculés par script. Taux de 4 %, 1,2 %, TVA 18 % et plus-value forfaitaire 3,4 % : sources professionnelles seulement, car le CGI 2026 et les PDF de la DGI n'étaient pas accessibles ; le guide le dit pour 4 % et 1,2 % et attribue les autres. Divergence : plus-value de 3 % (article de 2016) contre 3,4 % (sites de 2026) ; 3,4 % retenu car cohérent avec le passage de 15 à 17 % (annexe 2025). Le décret 2013-279 a été lu en partie dans le PDF, les articles sur les notaires sur Loidici. Non publié faute de source : coordonnées de la Chambre des notaires, existence d'un compte séquestre obligatoire, délai total d'une vente.
+- Corrections : guide « grosse somme » — retrait de « seuls les notaires peuvent faire les recherches à la Conservation foncière », contredit par la fiche officielle citée dans le guide « vérifier un ACD ». Liens vers le nouveau guide ajoutés dans « acheter un terrain » et « grosse somme ».
+- Avis de l'annuaire : `import_avis.py` lancé, 1 avis publié (déjà relu) ; aucun nouvel avis.
+- Idées ajoutées : taux du CGI à confirmer ; Chambre des notaires (coordonnées, liste) ; avantages fiscaux du premier logement.
+- Prochaines priorités : légaliser un document ivoirien pour la France (🟠), contrôleur des constructions et réception (🟠, en mise à jour), PLCC : coordonnées officielles (🟠).

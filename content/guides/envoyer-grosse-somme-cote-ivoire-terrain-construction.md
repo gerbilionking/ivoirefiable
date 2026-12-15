@@ -74,7 +74,7 @@ La banque peut **retarder** l'opération en attendant ces éléments. Elle peut 
 
 ## 3. Côté Côte d'Ivoire : payer le bon compte
 
-**Payez le destinataire final, sur un compte à son nom.** Pour un achat de terrain, le notaire vérifie les titres et l'identité du vendeur ; selon un notaire d'Abidjan interrogé par PME Magazine, seuls les notaires peuvent faire les recherches à la Conservation foncière et ils contrôlent notamment le titre, l'état foncier et le quitus fiscal. Demandez par écrit au notaire comment le prix doit être réglé et sur quel compte, plutôt que d'envoyer l'argent à un intermédiaire. Voir notre guide [acheter un terrain depuis l'étranger](../acheter-terrain-cote-ivoire-diaspora-acd/).
+**Payez le destinataire final, sur un compte à son nom.** Pour un achat de terrain, le notaire vérifie les titres et l'identité du vendeur ; selon un notaire d'Abidjan interrogé par PME Magazine, le contrôle porte notamment sur le titre, l'état foncier et le quitus fiscal (voir [le rôle et les frais du notaire](../notaire-achat-terrain-cote-ivoire-frais-role/)). Demandez par écrit au notaire comment le prix doit être réglé et sur quel compte, plutôt que d'envoyer l'argent à un intermédiaire. Voir notre guide [acheter un terrain depuis l'étranger](../acheter-terrain-cote-ivoire-diaspora-acd/).
 
 Pour un chantier, payez l'entreprise **sur son compte professionnel, contre facture**, étape par étape (voir [faire construire sa maison depuis la France](../faire-construire-maison-cote-ivoire-depuis-france/)).
 
