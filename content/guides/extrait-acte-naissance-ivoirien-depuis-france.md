@@ -96,7 +96,7 @@ L'ambassade affiche des droits de chancellerie de **20 €** ou **40 €** selon
 
 ## Utiliser l'acte ivoirien en France : pas de légalisation
 
-Bonne nouvelle : selon le tableau officiel du ministère français des Affaires étrangères (mis à jour le 15 septembre 2026), les **actes d'état civil ivoiriens sont dispensés de légalisation** en France, en application de l'accord franco-ivoirien du **24 avril 1961**. Pas d'apostille non plus : la Côte d'Ivoire ne passe pas par ce système avec la France. Si une administration française vous réclame malgré tout une légalisation, vous pouvez lui signaler ce tableau officiel.
+Bonne nouvelle : selon le tableau officiel du ministère français des Affaires étrangères (mis à jour le 15 septembre 2026), les **actes d'état civil ivoiriens sont dispensés de légalisation** en France, en application de l'accord franco-ivoirien du **24 avril 1961**. Pas d'apostille non plus : la Côte d'Ivoire ne passe pas par ce système avec la France. Si une administration française vous réclame malgré tout une légalisation, vous pouvez lui signaler ce tableau officiel. Pour les autres documents (casier, diplôme, jugement), la règle change : voyez [Légaliser un document ivoirien pour la France](../legaliser-document-ivoirien-pour-la-france/).
 
 ## Les pièges à éviter
 

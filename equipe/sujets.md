@@ -58,7 +58,10 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 ## Démarches administratives (demarches)
 - [x] Obtenir un extrait d'acte de naissance ivoirien depuis la France → extrait-acte-naissance-ivoirien-depuis-france
 - [x] Carte consulaire / passeport ivoirien à Paris : démarches et délais → passeport-ivoirien-carte-consulaire-france
-- [ ] 🟠 Légaliser un document ivoirien pour l'utiliser en France
+- [x] Légaliser un document ivoirien pour l'utiliser en France → legaliser-document-ivoirien-pour-la-france
+- [ ] 🟠 Légalisation consulaire française à Abidjan : lire ci.diplomatie.gouv.fr (tarif en FCFA, rendez-vous, dépôt par un proche ou par courrier ; non accessible le 15 déc.), puis compléter le guide légalisation
+- [ ] 🟠 Casier judiciaire ivoirien depuis la France (e-justice.ci) : pièces par profil, légalisation d'un document numérique, rôle de l'« attestation d'authentification »
+- [ ] 🟢 Diplôme ivoirien pour la France : premier guichet de légalisation, DECO, authentification du supérieur (fiches à jour à trouver)
 - [ ] 🟠 Transcrire la naissance de son enfant né en France à l'ambassade de Côte d'Ivoire (pièces, frais, carte consulaire)
 - [ ] 🟢 Plateforme ONECI d'actes d'état civil en ligne : à suivre, mettre à jour le guide acte de naissance dès l'ouverture au public
 - [ ] 🟠 Certificat de nationalité ivoirienne depuis l'étranger

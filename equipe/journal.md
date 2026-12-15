@@ -187,3 +187,14 @@
 - Avis de l'annuaire : `import_avis.py` lancé, 1 avis publié (déjà relu) ; aucun nouvel avis.
 - Idées ajoutées : taux du CGI à confirmer ; Chambre des notaires (coordonnées, liste) ; avantages fiscaux du premier logement.
 - Prochaines priorités : légaliser un document ivoirien pour la France (🟠), contrôleur des constructions et réception (🟠, en mise à jour), PLCC : coordonnées officielles (🟠).
+
+## 2026-12-15 — Réunion n° 18 : légaliser un document ivoirien pour la France
+- Chef : aucun 🔴 ni guide de plus de 3 mois. Choix de la 1re priorité de la réunion n° 17 (🟠) : la règle n'était traitée que pour l'acte de naissance, alors que casier, diplôme et certificat de nationalité suivent le régime inverse.
+- SEO : requêtes cibles « légaliser document ivoirien France », « légalisation casier judiciaire ivoirien », « légalisation diplôme ivoirien », « apostille Côte d'Ivoire » ; slug `legaliser-document-ivoirien-pour-la-france` (catégorie demarches).
+- Publié : `legaliser-document-ivoirien-pour-la-france` — tableau document par document, conditions de la dispense, étapes de la double légalisation, coûts, casier en ligne, pièges.
+- Sources clés : tableau du droit conventionnel (MEAE, 15 sept. 2026), page MEAE « document étranger à destination de la France » (28 juil. 2026), Justice.fr (30 oct. 2025), accord du 24 avril 1961 art. 21 et 36-41 (via Loidici), Service public CI (2016), e-justice.ci, Service-Public.gouv.fr (naturalisation, diplôme).
+- Contrôle qualité : conversions vérifiées (10 000 FCFA ≈ 15,2 € ; 3 000 FCFA ≈ 4,6 €). Limites signalées dans le guide : fiches ivoiriennes de 2016 ; site de l'ambassade de France en CI non consulté (tarif local, rendez-vous, dépôt par un proche à confirmer) ; premier guichet pour un diplôme non trouvé ; légalisation d'un casier numérique non documentée. Communiqué du ministère ivoirien lu seulement via L-FRII, dont les dates se contredisent (article du 10 déc. modifié le 12, communiqué « daté du 12 ») → le guide dit « décembre 2026 ». Non accessibles : décret n° 2024-87 (Légifrance), France Éducation international, ci.diplomatie.gouv.fr, formulaires e-justice.ci. Texte de l'accord de 1961 lu sur Loidici (coquilles de numérisation), article 21 confirmé par l'annexe 3 du tableau du ministère. Écartés : sites d'agences de légalisation et blogs.
+- Mise à jour : lien vers le nouveau guide ajouté dans « extrait d'acte de naissance ».
+- Avis de l'annuaire : `import_avis.py` lancé, 1 avis publié (déjà relu) ; aucun nouvel avis.
+- Idées ajoutées : légalisation consulaire française à Abidjan ; casier judiciaire depuis la France ; diplôme ivoirien pour la France.
+- Prochaines priorités : casier judiciaire ivoirien depuis la France (🟠), contrôleur des constructions et réception (🟠, en mise à jour), PLCC : coordonnées officielles (🟠).
