@@ -3,7 +3,7 @@ title: "Légaliser un document ivoirien pour la France : quand c'est obligatoire
 description: "Acte de naissance, jugement, casier, diplôme : quels documents ivoiriens faut-il légaliser pour la France ? Les dispenses, les étapes à Abidjan, le coût."
 category: demarches
 date: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-16
 sources:
   - title: "Ministère de l'Europe et des Affaires étrangères (France) – Tableau récapitulatif de l'état du droit conventionnel en matière de légalisation (mise à jour du 15 septembre 2026)"
     url: "https://www.diplomatie.gouv.fr/files/files/leg-tableau-recap-du-droit-conventionnel-11-09-26.pdf"
@@ -116,6 +116,8 @@ Côté délai, la réponse du consulat peut prendre jusqu'à **4 mois** ; sans r
 Le casier ivoirien se demande sur la plateforme officielle **e-justice.ci**, y compris **depuis l'étranger**. Le tarif commence à **2 500 FCFA, plus 500 FCFA de frais de service** (soit 3 000 FCFA, moins de 5 €). Le traitement annoncé est de **3 jours ouvrés**. Si vous êtes un Ivoirien né hors de Côte d'Ivoire, votre extrait de naissance doit être légalisé par une ambassade ou un consulat ivoirien.
 
 Un point reste flou : sur cette plateforme, le casier est délivré **uniquement en version numérique**. Or nous n'avons trouvé aucune page officielle expliquant comment faire légaliser un document numérique. La plateforme propose aussi une « attestation d'authentification » (à partir de 3 000 FCFA, plus 500 FCFA de frais), mais nous n'avons pas pu vérifier à quoi elle sert exactement. **Posez la question à e-Justice et à l'administration française avant de payer.**
+
+Pour les pièces à fournir selon votre lieu de naissance et les étapes de la demande, voyez notre guide [Casier judiciaire ivoirien depuis la France](../casier-judiciaire-ivoirien-depuis-france/).
 
 **En avez-vous vraiment besoin ?** Pour une naturalisation par décret, Service-Public.fr demande le casier étranger original **si vous vivez en France depuis moins de 10 ans**. La fiche rappelle que certains documents étrangers doivent être légalisés, sans dire lesquels : interrogez votre préfecture sur ce point.
 

@@ -60,7 +60,9 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [x] Carte consulaire / passeport ivoirien à Paris : démarches et délais → passeport-ivoirien-carte-consulaire-france
 - [x] Légaliser un document ivoirien pour l'utiliser en France → legaliser-document-ivoirien-pour-la-france
 - [ ] 🟠 Légalisation consulaire française à Abidjan : lire ci.diplomatie.gouv.fr (tarif en FCFA, rendez-vous, dépôt par un proche ou par courrier ; non accessible le 15 déc.), puis compléter le guide légalisation
-- [ ] 🟠 Casier judiciaire ivoirien depuis la France (e-justice.ci) : pièces par profil, légalisation d'un document numérique, rôle de l'« attestation d'authentification »
+- [x] Casier judiciaire ivoirien depuis la France (e-justice.ci) → casier-judiciaire-ivoirien-depuis-france
+- [ ] 🟠 Casier ivoirien numérique : obtenir une réponse écrite du consulat de France à Abidjan et d'une plateforme de naturalisation (document avec cachet électronique accepté ? légalisation possible ?), puis compléter les guides casier et légalisation
+- [ ] 🟢 e-justice.ci : vérifier si une carte bancaire française est acceptée (Paynah, Trésor Money) et la durée de validité actuelle du casier
 - [ ] 🟢 Diplôme ivoirien pour la France : premier guichet de légalisation, DECO, authentification du supérieur (fiches à jour à trouver)
 - [ ] 🟠 Transcrire la naissance de son enfant né en France à l'ambassade de Côte d'Ivoire (pièces, frais, carte consulaire)
 - [ ] 🟢 Plateforme ONECI d'actes d'état civil en ligne : à suivre, mettre à jour le guide acte de naissance dès l'ouverture au public

@@ -198,3 +198,14 @@
 - Avis de l'annuaire : `import_avis.py` lancé, 1 avis publié (déjà relu) ; aucun nouvel avis.
 - Idées ajoutées : légalisation consulaire française à Abidjan ; casier judiciaire depuis la France ; diplôme ivoirien pour la France.
 - Prochaines priorités : casier judiciaire ivoirien depuis la France (🟠), contrôleur des constructions et réception (🟠, en mise à jour), PLCC : coordonnées officielles (🟠).
+
+## 2026-12-16 — Réunion n° 19 : le casier judiciaire ivoirien depuis la France
+- Chef : aucun 🔴 ni guide de plus de 3 mois. Choix de la 1re priorité de la réunion n° 18 (🟠) : démarche désormais en ligne, utile à de nombreux dossiers en France, et suite directe du guide légalisation.
+- SEO : requêtes cibles « casier judiciaire ivoirien depuis la France », « casier judiciaire Côte d'Ivoire en ligne », « e-justice.ci casier judiciaire », « casier judiciaire ivoirien naturalisation » ; slug `casier-judiciaire-ivoirien-depuis-france` (catégorie demarches).
+- Publié : `casier-judiciaire-ivoirien-depuis-france` — contenu du bulletin n° 3, pièces et prix selon 6 profils, étapes en ligne, document numérique et légalisation, naturalisation, validité, pièges.
+- Sources clés : e-justice.ci (casier, FAQ, attestation d'authentification, conditions du 15 nov. 2026), Code de procédure pénale art. 754 à 764 (via Loidici), Fraternité Matin (39 tribunaux, 30 juin 2026), KOACI (28 avril 2026), tableau du MEAE (15 sept. 2026), Service-Public.gouv.fr (naturalisation).
+- Contrôle qualité : conversions vérifiées (3 000 FCFA ≈ 4,57 € ; 10 500 FCFA ≈ 16,01 €). Divergences signalées dans le guide : légalisation « supprimée » par le cachet électronique selon le ministère ivoirien, mais toujours prévue par le tableau français, plus récent ; demande pour un tiers admise par la plateforme, alors que l'art. 763 interdit la délivrance à un tiers ; validité de 3 mois seulement dans une fiche de 2016. Non vérifié, et dit dans le guide : paiement par carte française, légalisation d'un casier numérique. Page « attestation d'authentification » lue en partie. Non accessibles : suivi e-justice (trackings), listes de pièces des préfectures (Hauts-de-Seine, Hérault, Isère), 7info. Tableau du MEAE : repris de la lecture du 15 déc. (réunion n° 18), non relu. Écartés : blogs et sites de démarches (africactu, ablanian, casierjudiciaire.org).
+- Mise à jour : lien vers le nouveau guide ajouté dans « légaliser un document ivoirien ».
+- Avis de l'annuaire : `import_avis.py` lancé, 1 avis publié (déjà relu) ; aucun nouvel avis.
+- Idées ajoutées : acceptation du casier numérique en France ; paiement par carte française et validité du casier.
+- Prochaines priorités : certificat de nationalité ivoirienne depuis l'étranger (🟠, même plateforme), contrôleur des constructions et réception (🟠, en mise à jour), PLCC : coordonnées officielles (🟠).
