@@ -64,6 +64,8 @@ C'est la « carte d'immatriculation » qui prouve que vous êtes enregistré com
 
 **Renouvellement ou perte** : l'ambassade indique des droits de **10 €**. Pour un renouvellement, on se présente avec la carte expirée et un justificatif de domicile ; en cas de perte, il faut une déclaration de perte (main courante ou déclaration sur l'honneur délivrée par le consulat). Le tarif d'une **première** carte et sa durée de validité ne sont pas publiés sur les pages consultées : demandez-les au consulat.
 
+Pour le certificat de nationalité, voyez [Certificat de nationalité ivoirienne depuis la France](../certificat-nationalite-ivoirienne-depuis-france/).
+
 Il vous manque la copie intégrale d'acte de naissance ? Voyez notre guide [Obtenir un extrait d'acte de naissance ivoirien depuis la France](../extrait-acte-naissance-ivoirien-depuis-france/).
 
 ## Étape 2 : le passeport (première demande ou renouvellement)

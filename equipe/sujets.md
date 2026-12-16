@@ -66,7 +66,10 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟢 Diplôme ivoirien pour la France : premier guichet de légalisation, DECO, authentification du supérieur (fiches à jour à trouver)
 - [ ] 🟠 Transcrire la naissance de son enfant né en France à l'ambassade de Côte d'Ivoire (pièces, frais, carte consulaire)
 - [ ] 🟢 Plateforme ONECI d'actes d'état civil en ligne : à suivre, mettre à jour le guide acte de naissance dès l'ouverture au public
-- [ ] 🟠 Certificat de nationalité ivoirienne depuis l'étranger
+- [x] Certificat de nationalité ivoirienne depuis l'étranger → certificat-nationalite-ivoirienne-depuis-france
+- [ ] 🟠 Certificat de nationalité : obtenir d'e-justice.ci ou du ministère de la Justice le tribunal compétent pour une personne née ET résidant à l'étranger, le prix du duplicata et la procédure de l'attestation récognitive, puis compléter le guide
+- [ ] 🟠 Double nationalité franco-ivoirienne et article 48 : lire le Journal officiel, l'ordonnance du 22 avril 2025 et la doctrine (Cairn non accessible le 16 déc.), puis décider d'un guide dédié
+- [ ] 🟢 Première carte nationale d'identité ivoirienne pour un Ivoirien de France : où s'enrôler, pièces, prix (ONECI)
 - [ ] 🟠 Légaliser un document français pour la Côte d'Ivoire (diplôme, casier judiciaire, signature en mairie) : pré-légalisation notariale + consulat ivoirien, tarifs
 - [ ] 🟢 Consulat général de CI à Paris : tarifs et pièces pour procuration et légalisation de signature (à obtenir directement auprès du consulat, puis compléter le guide procuration)
 - [x] Procuration : faire agir un proche en CI à votre place → procuration-cote-ivoire-depuis-france

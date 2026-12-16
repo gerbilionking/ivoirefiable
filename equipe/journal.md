@@ -209,3 +209,14 @@
 - Avis de l'annuaire : `import_avis.py` lancé, 1 avis publié (déjà relu) ; aucun nouvel avis.
 - Idées ajoutées : acceptation du casier numérique en France ; paiement par carte française et validité du casier.
 - Prochaines priorités : certificat de nationalité ivoirienne depuis l'étranger (🟠, même plateforme), contrôleur des constructions et réception (🟠, en mise à jour), PLCC : coordonnées officielles (🟠).
+
+## 2026-12-16 — Réunion n° 20 : le certificat de nationalité ivoirienne depuis la France
+- Chef : aucun 🔴 ni guide de plus de 3 mois. Choix de la 1re priorité de la réunion n° 19 (🟠) : même plateforme que le casier, et un enjeu fort pour les enfants nés en France et les binationaux.
+- SEO : requêtes cibles « certificat de nationalité ivoirienne », « certificat de nationalité ivoirienne en ligne », « certificat de nationalité ivoirienne en France », « e-justice.ci certificat de nationalité » ; slug `certificat-nationalite-ivoirienne-depuis-france` (catégorie demarches).
+- Publié : `certificat-nationalite-ivoirienne-depuis-france` — utilité, pièces selon 7 situations, cas des personnes nées en France, étapes en ligne, tribunal, délai, délivrance unique, article 48, refus, pièges.
+- Sources clés : e-justice.ci (page certificat de nationalité), KOACI (circulaire du 19 mai 2025, décret du 18 juin 2025, communiqué du 3 nov. 2025), Code de la nationalité art. 7, 48, 97 à 100 (via Loidici), Lebanco (note ONECI d'août 2025), Yessouan (annonce d'avril 2026), ambassade de CI en France (2022).
+- Contrôle qualité : conversion vérifiée (3 000 FCFA ≈ 4,57 €). Limites signalées dans le guide : tribunal compétent pour une personne née et résidant hors de CI non trouvé ; tarif et délai de l'attestation récognitive non trouvés ; paiement par carte française non vérifié ; effet de l'article 48 discuté (renvoi vers un avocat). Circulaire et décret lus seulement via la presse ; code lu sur Loidici, pas au Journal officiel. La FAQ e-justice.ci (demandes depuis l'étranger, paiement non remboursable, contacts) est reprise de la lecture du même jour (réunion n° 19), non relue : accès à la page non autorisé pendant cette session. Non accessibles : gouv.ci (actualité 18773), 7info, Cairn, page « actes d'état civil » de l'ambassade. Écartés : blogs (guidepratiques.ci, erooamba), « n'importe quel tribunal » (témoignage contredit par le ministère), délai de 24 h de la fiche de 2016.
+- Mise à jour : lien vers le nouveau guide ajouté dans « passeport et carte consulaire ».
+- Avis de l'annuaire : `import_avis.py` lancé, 1 avis publié (déjà relu) ; aucun nouvel avis.
+- Idées ajoutées : questions à poser à e-justice.ci ; double nationalité et article 48 ; première CNI depuis la France.
+- Prochaines priorités : transcrire la naissance de son enfant né en France (🟠, suite directe), contrôleur des constructions et réception (🟠, en mise à jour), PLCC : coordonnées officielles (🟠).
