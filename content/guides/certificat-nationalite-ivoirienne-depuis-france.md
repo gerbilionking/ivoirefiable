@@ -3,7 +3,7 @@ title: "Certificat de nationalité ivoirienne depuis la France : pièces, prix e
 description: "Certificat de nationalité ivoirienne depuis la France : demande sur e-justice.ci, pièces selon votre cas, prix, enfant né en France et double nationalité."
 category: demarches
 date: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-17
 sources:
   - title: "e-Justice Côte d'Ivoire – Certificat de nationalité (profils, pièces et tarifs)"
     url: "https://e-justice.ci/requests/cni"
@@ -84,7 +84,7 @@ Le Code de la nationalité considère comme ivoirien l'enfant né à l'étranger
 
 Mais un acte de naissance délivré par une mairie française ne correspond pas à ce que prévoit la circulaire de 2025. Elle demande un extrait délivré par **l'ambassade ou le consulat de Côte d'Ivoire**, ou par le ministère ivoirien des Affaires étrangères. L'ordre à suivre est donc :
 
-1. **Faire transcrire la naissance** auprès des services consulaires ivoiriens en France. L'ambassade demande notamment la carte consulaire, une copie intégrale française de **moins de 3 mois** et les pièces des parents.
+1. **Faire transcrire la naissance** auprès des services consulaires ivoiriens en France. Pièces, prix et étapes : [Transcrire la naissance d'un enfant né en France](../transcription-naissance-enfant-ne-en-france-consulat-cote-ivoire/).
 2. **Obtenir l'acte ivoirien** issu de cette transcription.
 3. **Demander le certificat** sur e-justice.ci, au titre de la filiation.
 

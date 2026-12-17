@@ -220,3 +220,15 @@
 - Avis de l'annuaire : `import_avis.py` lancé, 1 avis publié (déjà relu) ; aucun nouvel avis.
 - Idées ajoutées : questions à poser à e-justice.ci ; double nationalité et article 48 ; première CNI depuis la France.
 - Prochaines priorités : transcrire la naissance de son enfant né en France (🟠, suite directe), contrôleur des constructions et réception (🟠, en mise à jour), PLCC : coordonnées officielles (🟠).
+
+## 2026-12-17 — Réunion n° 21 : transcrire la naissance d'un enfant né en France
+- Chef : aucun 🔴 ni guide de plus de 3 mois. Choix de la 1re priorité de la réunion n° 20 (🟠) : étape obligatoire avant le passeport, la carte d'identité et le certificat de nationalité d'un enfant né en France.
+- SEO : requêtes cibles « transcription acte de naissance consulat Côte d'Ivoire », « enfant né en France passeport ivoirien », « transcription naissance ambassade Côte d'Ivoire Paris » ; slug `transcription-naissance-enfant-ne-en-france-consulat-cote-ivoire` (catégorie demarches).
+- Publié : `transcription-naissance-enfant-ne-en-france-consulat-cote-ivoire` — utilité, acte français, pièces, prix, étapes, Paris ou Lyon, passeport urgent, copies, pièges.
+- Sources clés : portail du consulat général à Paris cgci-paris.com (fiches transcription, copie, passeport, carte consulaire, CNI, reconnaissance ; lues le 17 déc. avec un navigateur, car le site exige JavaScript), paris.diplomatie.gouv.ci (qui renvoie vers ce portail), loi n° 2025-220 art. 32 et 33 (via Loidici), Service-Public.gouv.fr (déclaration, copie intégrale).
+- Découverte utile : cgci-paris.com publie les pièces, prix et délais actuels de tous les actes consulaires. Il remplace en pratique les pages de 2022.
+- Contrôle qualité : divergence tranchée et signalée (10/20 € sur le portail, sur deux fiches concordantes, contre 20/40 € sur la page de 2022 de l'ambassade). Additions vérifiées (10 + 7 = 17 € ; 20 + 7 = 27 €). Limites dites dans le guide : titulaire de la carte consulaire demandée, pièce du parent non ivoirien, zone et tarifs de Lyon, utilité de transcrire une reconnaissance séparée, recevabilité du passeport avant la fin de la transcription. Article 7 du Code de la nationalité : repris de la lecture du 16 déc., non relu. Non accessibles : web.paris.diplomatie.gouv.ci, diasporacotedivoire.org, site du consulat de Lyon. Loi lue sur Loidici, pas au Journal officiel. Écartés : yeclo (presse, délai de 8 jours non confirmé), ambassade-afrique.fr (site de casinos).
+- Mises à jour : « extrait d'acte de naissance » (tarifs, adresse, lien), « passeport et carte consulaire » (115,50 € ; carte à 10 € ; autorisation parentale à 10 € ; 6 semaines), « certificat de nationalité » (lien).
+- Avis de l'annuaire : `import_avis.py` lancé, 1 avis publié (déjà relu) ; aucun nouvel avis.
+- Idées ajoutées : consulat de Lyon ; transcription d'un mariage ; CNI au consulat de Paris passée en 🟠 ; mise à jour du guide procuration.
+- Prochaines priorités : carte nationale d'identité ivoirienne au consulat de Paris (🟠, fiche officielle disponible), mise à jour du guide procuration (🟠, rapide), contrôleur des constructions et réception (🟠, en mise à jour).

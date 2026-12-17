@@ -3,8 +3,12 @@ title: "Passeport ivoirien et carte consulaire en France : les démarches, les p
 description: "Renouveler son passeport ivoirien ou faire sa carte consulaire à Paris ou Lyon : rendez-vous, paiement sur monpasseport.ci, pièces à fournir et pièges."
 category: demarches
 date: 2026-12-09
-updated: 2026-12-09
+updated: 2026-12-17
 sources:
+  - title: "Consulat général de Côte d'Ivoire à Paris – Passeport : frais, délai, pièces (portail consulté le 17 décembre 2026)"
+    url: "https://cgci-paris.com/actes/1c34d0de-38f7-4bc6-91cc-88000ff61f42"
+  - title: "Consulat général de Côte d'Ivoire à Paris – Carte consulaire (portail consulté le 17 décembre 2026)"
+    url: "https://cgci-paris.com/actes/4dbdd60a-9912-415f-8aae-dc59c8ba116b"
   - title: "Ambassade de Côte d'Ivoire en France – Dossier à constituer pour les actes consulaires (carte consulaire), page mise à jour le 18/03/2022"
     url: "https://france.diplomatie.gouv.ci/visa.php?num=5"
   - title: "Ambassade de Côte d'Ivoire en France – Passeport biométrique, page mise à jour le 18/03/2022"
@@ -31,7 +35,7 @@ Ce guide rassemble ce que publient les sites officiels de l'ambassade et des con
 
 - **Commencez par la carte consulaire** si vous ne l'avez pas : selon l'ambassade, elle est **obligatoire pour les Ivoiriens résidant en France** qui demandent des actes consulaires **et des passeports** au consulat.
 - **Le passeport se prépare en ligne** : pré-enrôlement, paiement et prise de rendez-vous passent par la plateforme officielle **monpasseport.ci**, citée à la fois par le portail Service public ivoirien et par le consulat de Lyon.
-- **Les droits de passeport** affichés en France sont de **115 €** pour un renouvellement (FAQ du consulat de Paris) ; une page plus ancienne de l'ambassade indique **100 €**. Fiez-vous au montant affiché au moment du paiement sur la plateforme.
+- **Le passeport coûte 115,50 €**, rendez-vous compris, selon le portail du consulat de Paris (décembre 2026). Les « 100 € » cités ailleurs correspondent aux frais de passeport seuls. Fiez-vous au montant affiché au moment du paiement sur la plateforme.
 - **Pas de rendez-vous, pas d'entrée** : le consulat général de Paris (19 rue de la Pépinière, 75008) n'est accessible que sur rendez-vous pris en ligne.
 - **Anticipez** : l'ambassade annonçait un délai de **30 à 45 jours** pour le passeport, et lors de l'ouverture du centre de Lyon, la SNEDAI parlait de **6 à 7 semaines**, les passeports étant fabriqués en Côte d'Ivoire.
 
@@ -43,13 +47,13 @@ Ce guide rassemble ce que publient les sites officiels de l'ambassade et des con
 | Consulat général à Lyon | 56 avenue Maréchal Foch, 69006 Lyon | Centre d'enrôlement des passeports biométriques ouvert en octobre 2020 ; mêmes horaires affichés |
 | Ambassade à Paris | 102 avenue Raymond Poincaré, Paris 16e | Sa page « passeport » (2022) donne la liste des pièces la plus détaillée |
 
-**Attention aux contradictions** : les pages officielles n'ont pas été mises à jour depuis 2022 et ne donnent pas toutes les mêmes téléphones, horaires ou lieux de dépôt. En décembre 2023, le consul général à Paris a dû rappeler publiquement que l'accès était **strictement réservé** aux personnes ayant un rendez-vous, après l'afflux d'usagers venus sans. Avant de vous déplacer, vérifiez sur le site du consulat dont vous dépendez où et quand déposer votre dossier.
+**Attention aux contradictions** : plusieurs pages officielles n'ont pas été mises à jour depuis 2022 et ne donnent pas toutes les mêmes téléphones, horaires ou lieux de dépôt. En décembre 2023, le consul général à Paris a dû rappeler publiquement que l'accès était **strictement réservé** aux personnes ayant un rendez-vous, après l'afflux d'usagers venus sans. Avant de vous déplacer, vérifiez sur le site du consulat dont vous dépendez où et quand déposer votre dossier.
 
 ## Étape 1 : la carte consulaire
 
 C'est la « carte d'immatriculation » qui prouve que vous êtes enregistré comme Ivoirien résidant en France. D'après l'ambassade, elle n'est pas exigée des personnes qui ne résident pas de façon permanente en France.
 
-**Comment ça se passe** (selon la page de l'ambassade) : vous remplissez en ligne le formulaire de demande et la fiche d'identification, vous envoyez votre dossier **par la poste**, puis le consulat vous contacte pour fixer un **rendez-vous d'enrôlement**.
+**Comment ça se passe** : le portail du consulat de Paris (cgci-paris.com) propose le formulaire, le paiement et la prise de rendez-vous en ligne. Une page plus ancienne de l'ambassade (2022) décrit un envoi préalable : vous remplissez en ligne le formulaire de demande et la fiche d'identification, vous envoyez votre dossier **par la poste**, puis le consulat vous contacte pour fixer un **rendez-vous d'enrôlement**.
 
 **Pièces pour un adulte** :
 
@@ -62,7 +66,7 @@ C'est la « carte d'immatriculation » qui prouve que vous êtes enregistré com
 
 **Pour un mineur** : acte de naissance de moins d'un an, justificatif de domicile, autorisation parentale avec la copie de la pièce d'identité du père ou de la mère, une photo.
 
-**Renouvellement ou perte** : l'ambassade indique des droits de **10 €**. Pour un renouvellement, on se présente avec la carte expirée et un justificatif de domicile ; en cas de perte, il faut une déclaration de perte (main courante ou déclaration sur l'honneur délivrée par le consulat). Le tarif d'une **première** carte et sa durée de validité ne sont pas publiés sur les pages consultées : demandez-les au consulat.
+**Renouvellement ou perte** : l'ambassade indique des droits de **10 €**. Pour un renouvellement, on se présente avec la carte expirée et un justificatif de domicile ; en cas de perte, il faut une déclaration de perte (main courante ou déclaration sur l'honneur délivrée par le consulat). Une **première** carte coûte aussi **10 €** au consulat de Paris, qui annonce une délivrance **sur place en 1 jour**. Sa durée de validité n'est pas publiée sur les pages consultées : demandez-la au consulat.
 
 Pour le certificat de nationalité, voyez [Certificat de nationalité ivoirienne depuis la France](../certificat-nationalite-ivoirienne-depuis-france/).
 
@@ -86,9 +90,9 @@ Pour un **renouvellement**, les listes de l'ambassade et du consulat de Lyon dem
 
 Pour une **première demande**, s'ajoutent une preuve de nationalité (CNI ou certificat de nationalité), un extrait d'acte de naissance et la pièce d'identité ivoirienne d'un parent. **Femmes mariées** (acte de mariage) et **personnes naturalisées** (décret, Journal officiel…) ont des pièces supplémentaires.
 
-**Pour un enfant mineur** : autorisation parentale (l'ambassade indique un droit de chancellerie de **15 €** pour la faire légaliser), copie de la pièce d'identité du parent, acte de naissance ; l'enfant doit être accompagné d'un adulte.
+**Pour un enfant mineur** : autorisation parentale (**10 €** au consulat de Paris), copie de la pièce d'identité du parent, acte de naissance ; l'enfant doit être accompagné d'un adulte. **S'il est né en France**, sa naissance doit d'abord être transcrite : voyez [Transcrire la naissance d'un enfant né en France](../transcription-naissance-enfant-ne-en-france-consulat-cote-ivoire/).
 
-Ces listes datent de 2022 et ne sont pas parfaitement identiques d'une page à l'autre : vérifiez celle qui s'affiche lors de votre pré-enrôlement.
+Les listes de l'ambassade et de Lyon datent de 2022 et ne sont pas parfaitement identiques d'une page à l'autre : vérifiez celle qui s'affiche lors de votre pré-enrôlement.
 
 ### 3. L'enrôlement au consulat
 
@@ -96,7 +100,7 @@ Le jour du rendez-vous, vous vous présentez en personne avec votre dossier ; on
 
 ### 4. Délai et retrait
 
-Le passeport est fabriqué en Côte d'Ivoire puis renvoyé en France : **30 à 45 jours** selon l'ambassade, **6 à 7 semaines** selon la SNEDAI en 2020. Le retrait se fait en personne.
+Le passeport est fabriqué en Côte d'Ivoire puis renvoyé en France : environ **6 semaines** selon le portail du consulat de Paris, sous réserve de la validation par la police (l'ambassade parlait de 30 à 45 jours en 2022). Le retrait se fait en personne.
 
 ## Les pièges à éviter
 
@@ -104,16 +108,16 @@ Le passeport est fabriqué en Côte d'Ivoire puis renvoyé en France : **30 à 4
 - **Payer sur un site inconnu.** Les sites officiels renvoient vers plusieurs adresses extérieures (paiement, rendez-vous). Passez toujours par les liens publiés sur le site officiel du consulat (domaine *diplomatie.gouv.ci*) ou par monpasseport.ci, et méfiez-vous des intermédiaires qui « vendent » des rendez-vous.
 - **Venir sans rendez-vous.** Vous serez refoulé à Paris.
 - **Un acte de naissance trop vieux.** Plusieurs listes exigent un acte de **moins d'un an** : commandez-le tôt.
-- **Se fier à un vieux tarif.** Les montants publiés (100 € ou 115 €) datent de 2022 ; le montant qui fait foi est celui affiché par la plateforme au moment de payer.
+- **Se fier à un vieux tarif.** Le consulat de Paris affiche 115,50 € en décembre 2026 ; le montant qui fait foi est celui affiché par la plateforme au moment de payer.
 
 Vous ne pouvez pas vous déplacer en Côte d'Ivoire pour une autre démarche ? Notre guide [Faire une procuration pour la Côte d'Ivoire depuis la France](../procuration-cote-ivoire-depuis-france/) explique comment faire agir un proche.
 
 ## En résumé
 
-- **Carte consulaire d'abord** (obligatoire pour les résidents en France qui font un passeport au consulat) : dossier en ligne puis par la poste, rendez-vous d'enrôlement ; 10 € pour un renouvellement ou une perte selon l'ambassade.
+- **Carte consulaire d'abord** (obligatoire pour les résidents en France qui font un passeport au consulat) : formulaire, paiement en ligne et rendez-vous ; **10 €** au consulat de Paris (première carte, renouvellement ou perte).
 - **Passeport** : pré-enrôlement, paiement et rendez-vous sur **monpasseport.ci**, puis enrôlement en personne à Paris ou Lyon.
-- **Droits de passeport** : 115 € (FAQ du consulat de Paris) ou 100 € (page de l'ambassade, 2022) ; à confirmer au paiement.
+- **Passeport** : **115,50 €** avec le rendez-vous (portail du consulat de Paris, décembre 2026) ; à confirmer au paiement.
 - **Délai** : comptez 1 à 2 mois ; lancez la démarche jusqu'à six mois avant l'expiration.
 - **Rendez-vous obligatoire** au consulat de Paris.
 
-*Ce guide est informatif. Les pages officielles consultées datent de 2022 et se contredisent sur certains points (tarif, lieux, horaires) : vérifiez toujours les pièces, tarifs et délais sur le site du consulat dont vous dépendez ou sur monpasseport.ci avant de payer ou de vous déplacer.*
+*Ce guide est informatif. Plusieurs pages officielles consultées datent de 2022 et se contredisent sur certains points (tarif, lieux, horaires) : vérifiez toujours les pièces, tarifs et délais sur le site du consulat dont vous dépendez ou sur monpasseport.ci avant de payer ou de vous déplacer.*

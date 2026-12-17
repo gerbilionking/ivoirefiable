@@ -3,7 +3,7 @@ title: "Comment obtenir un extrait d'acte de naissance ivoirien depuis la France
 description: "Né en Côte d'Ivoire ou en France de parents ivoiriens : à qui demander votre acte de naissance, qui peut le retirer pour vous, coûts et pièges."
 category: demarches
 date: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-17
 sources:
   - title: "Loidici – Loi n° 2025-220 du 28 mars 2025 modifiant la loi n° 2018-862 relative à l'état civil (texte commenté, mai 2026)"
     url: "https://loidici.biz/?p=76346"
@@ -21,6 +21,10 @@ sources:
     url: "https://servicepublic.gouv.ci/accueil/detaildemarcheparticulier/1/412/1"
   - title: "Ambassade de Côte d'Ivoire en France – Dossier à constituer pour les actes consulaires"
     url: "https://france.diplomatie.gouv.ci/visa.php?num=5"
+  - title: "Consulat général de Côte d'Ivoire à Paris – Transcription d'actes de naissance (consulté le 17 décembre 2026)"
+    url: "https://cgci-paris.com/actes/e87a4619-4cce-47bb-9c27-52dcfb6c4654"
+  - title: "Consulat général de Côte d'Ivoire à Paris – Demande de copie d'acte transcrit"
+    url: "https://cgci-paris.com/actes/c3f08506-e62b-4c02-b843-da42cde3f471"
   - title: "Ministère de l'Europe et des Affaires étrangères (France) – Tableau récapitulatif de l'état du droit conventionnel en matière de légalisation (mise à jour du 15 septembre 2026)"
     url: "https://www.diplomatie.gouv.fr/files/files/leg-tableau-recap-du-droit-conventionnel-11-09-26.pdf"
 ---
@@ -44,7 +48,7 @@ La loi ivoirienne distingue deux documents (loi n° 2018-862 sur l'état civil, 
 
 Conséquence pratique : **un cousin ou un ami** peut retirer un extrait simple, mais pas, en principe, une copie intégrale avec la filiation. Or beaucoup de démarches (mariage, nationalité, carte d'identité) exigent justement la filiation. Si vous envoyez quelqu'un, privilégiez **votre père, votre mère, un enfant majeur ou votre conjoint**, ou demandez d'abord au centre d'état civil ce qu'il accepte d'une autre personne.
 
-Vérifiez aussi la **date** exigée par l'administration qui vous demande l'acte. Deux exemples tirés des sources officielles : l'ONECI demande, pour une première carte d'identité, un extrait ou une copie intégrale de **moins de 2 ans** ; l'ambassade à Paris demande, pour une transcription, une copie intégrale de **moins de 3 mois**.
+Vérifiez aussi la **date** exigée par l'administration qui vous demande l'acte. Deux exemples tirés des sources officielles : l'ONECI demande, pour une première carte d'identité, un extrait ou une copie intégrale de **moins de 2 ans** ; le consulat à Paris demande, pour une transcription, une copie intégrale de **moins de 3 mois**.
 
 ## Cas n° 1 : vous êtes né en Côte d'Ivoire
 
@@ -84,15 +88,15 @@ Mais, au moment de notre vérification (décembre 2026), la FAQ de l'ONECI répo
 
 Votre acte de naissance d'origine est un acte **français**, délivré par la mairie de votre lieu de naissance. Pour la Côte d'Ivoire, la loi prévoit que les actes des Ivoiriens dressés à l'étranger soient **transcrits sur les registres consulaires**. Les doubles de ces registres sont envoyés chaque année au **ministère des Affaires étrangères**, qui peut en délivrer copies et extraits.
 
-**Si votre naissance n'a jamais été transcrite**, c'est la première chose à faire. L'ambassade de Côte d'Ivoire à Paris demande notamment :
+**Si votre naissance n'a jamais été transcrite**, c'est la première chose à faire. Le consulat général de Côte d'Ivoire à Paris demande notamment :
 
 - la **carte consulaire** (obligatoire pour les Ivoiriens résidant en France) ;
 - une **copie intégrale** de l'acte de naissance français de **moins de 3 mois** ;
-- les **pièces d'identité des parents** (CNI, certificat de nationalité, attestation ONECI ou passeport) et l'acte de naissance du parent ivoirien.
+- les **pièces d'identité des parents** (CNI, certificat de nationalité de moins de 2 ans ou passeport), avec l'acte de naissance du parent qui présente un passeport.
 
-L'ambassade affiche des droits de chancellerie de **20 €** ou **40 €** selon l'ancienneté de l'acte (sa page, mise à jour en 2022, parle de « moins de 3 ans » et « plus de 3 ans »). Elle se trouve au 102, avenue Raymond-Poincaré, à Paris ; un consulat existe aussi à Lyon. **Appelez avant de vous déplacer** pour confirmer les pièces et le montant.
+Le portail du consulat affiche des droits de chancellerie de **10 €** pour un enfant né depuis moins de 3 ans et de **20 €** au-delà (une page de l'ambassade datée de 2022 indique encore 20 et 40 €). Le consulat se trouve au 19, rue de la Pépinière, à Paris, et reçoit **sur rendez-vous** ; un consulat existe aussi à Lyon. Toutes les étapes sont dans notre guide [Transcrire la naissance d'un enfant né en France](../transcription-naissance-enfant-ne-en-france-consulat-cote-ivoire/).
 
-**Si votre naissance est déjà transcrite**, vous pouvez demander une copie à l'ambassade, ou au **ministère des Affaires étrangères à Abidjan** (sous-direction de l'État civil consulaire). La fiche officielle de ce service indique un **timbre fiscal de 500 FCFA** par copie et un délai d'**une semaine** ; elle date toutefois de 2016.
+**Si votre naissance est déjà transcrite**, vous pouvez demander une copie au consulat (**20 €** à Paris), ou au **ministère des Affaires étrangères à Abidjan** (sous-direction de l'État civil consulaire). La fiche officielle de ce service indique un **timbre fiscal de 500 FCFA** par copie et un délai d'**une semaine** ; elle date toutefois de 2016.
 
 ## Utiliser l'acte ivoirien en France : pas de légalisation
 

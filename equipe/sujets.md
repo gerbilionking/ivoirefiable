@@ -64,16 +64,18 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟠 Casier ivoirien numérique : obtenir une réponse écrite du consulat de France à Abidjan et d'une plateforme de naturalisation (document avec cachet électronique accepté ? légalisation possible ?), puis compléter les guides casier et légalisation
 - [ ] 🟢 e-justice.ci : vérifier si une carte bancaire française est acceptée (Paynah, Trésor Money) et la durée de validité actuelle du casier
 - [ ] 🟢 Diplôme ivoirien pour la France : premier guichet de légalisation, DECO, authentification du supérieur (fiches à jour à trouver)
-- [ ] 🟠 Transcrire la naissance de son enfant né en France à l'ambassade de Côte d'Ivoire (pièces, frais, carte consulaire)
+- [x] Transcrire la naissance de son enfant né en France au consulat de Côte d'Ivoire → transcription-naissance-enfant-ne-en-france-consulat-cote-ivoire
+- [ ] 🟠 Consulat de Lyon : liste officielle des départements couverts, pièces et tarifs de la transcription de naissance ; pièce acceptée pour un parent non ivoirien (Paris et Lyon), puis compléter le guide transcription
+- [ ] 🟢 Transcrire son mariage célébré en France au consulat de Côte d'Ivoire (40 € à Paris ; exequatur et retranscription cités par le portail : à éclaircir)
 - [ ] 🟢 Plateforme ONECI d'actes d'état civil en ligne : à suivre, mettre à jour le guide acte de naissance dès l'ouverture au public
 - [x] Certificat de nationalité ivoirienne depuis l'étranger → certificat-nationalite-ivoirienne-depuis-france
 - [ ] 🟠 Certificat de nationalité : obtenir d'e-justice.ci ou du ministère de la Justice le tribunal compétent pour une personne née ET résidant à l'étranger, le prix du duplicata et la procédure de l'attestation récognitive, puis compléter le guide
 - [ ] 🟠 Double nationalité franco-ivoirienne et article 48 : lire le Journal officiel, l'ordonnance du 22 avril 2025 et la doctrine (Cairn non accessible le 16 déc.), puis décider d'un guide dédié
-- [ ] 🟢 Première carte nationale d'identité ivoirienne pour un Ivoirien de France : où s'enrôler, pièces, prix (ONECI)
+- [ ] 🟠 Carte nationale d'identité ivoirienne au consulat de Paris : pièces, 20 000 FCFA, 45 jours, rendez-vous sur rnpp.ci (fiche complète sur cgci-paris.com)
 - [ ] 🟠 Légaliser un document français pour la Côte d'Ivoire (diplôme, casier judiciaire, signature en mairie) : pré-légalisation notariale + consulat ivoirien, tarifs
-- [ ] 🟢 Consulat général de CI à Paris : tarifs et pièces pour procuration et légalisation de signature (à obtenir directement auprès du consulat, puis compléter le guide procuration)
+- [ ] 🟠 Mettre à jour le guide procuration avec le portail cgci-paris.com (procuration : 15 € pour un Ivoirien, 30 € sinon, 3 jours ; acte à légaliser : 20 €, 1 jour ; lire les fiches pour les pièces)
 - [x] Procuration : faire agir un proche en CI à votre place → procuration-cote-ivoire-depuis-france
-- [ ] 🟠 Carte consulaire et passeport : confirmer auprès du consulat de Paris le tarif actuel (100 € ou 115 €), le prix et la validité d'une première carte consulaire, puis mettre à jour le guide
+- [x] Carte consulaire et passeport : tarifs actuels (115,50 € et 10 €) → passeport-ivoirien-carte-consulaire-france (mis à jour le 2026-12-17 ; durée de validité de la carte consulaire toujours à trouver)
 - [ ] 🟠 Renouveler son passeport ivoirien pendant un séjour en Côte d'Ivoire (agences SNEDAI, possible pour un résident en France ?)
 - [ ] 🟢 Rapatriement de corps France → Côte d'Ivoire : démarches et coûts
 
