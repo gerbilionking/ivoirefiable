@@ -56,7 +56,7 @@ L'acte français garde sa valeur : la loi ivoirienne sur l'état civil reconnaî
 Concrètement, la transcription sert à demander :
 
 - **Le passeport ivoirien.** Le consulat de Paris la déclare **obligatoire** avant le rendez-vous d'enrôlement.
-- **La carte nationale d'identité.** Une personne née hors de Côte d'Ivoire doit fournir un acte délivré par le consulat, l'ambassade ou le ministère ivoirien des Affaires étrangères.
+- **La carte nationale d'identité.** Une personne née hors de Côte d'Ivoire doit fournir un acte délivré par le consulat, l'ambassade ou le ministère ivoirien des Affaires étrangères. Voyez [Carte d'identité ivoirienne depuis la France](../carte-identite-ivoirienne-cni-depuis-france/).
 - **Le certificat de nationalité.** La marche à suivre est dans notre guide [Certificat de nationalité ivoirienne depuis la France](../certificat-nationalite-ivoirienne-depuis-france/).
 
 **Elle ne « donne » pas la nationalité.** Selon le Code de la nationalité (article 7), l'enfant né à l'étranger d'un parent ivoirien est ivoirien par filiation. Pour un enfant né hors mariage, cette filiation doit être **légalement établie**. La transcription enregistre la naissance ; elle ne remplace pas un certificat de nationalité.

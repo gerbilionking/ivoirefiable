@@ -71,7 +71,10 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [x] Certificat de nationalité ivoirienne depuis l'étranger → certificat-nationalite-ivoirienne-depuis-france
 - [ ] 🟠 Certificat de nationalité : obtenir d'e-justice.ci ou du ministère de la Justice le tribunal compétent pour une personne née ET résidant à l'étranger, le prix du duplicata et la procédure de l'attestation récognitive, puis compléter le guide
 - [ ] 🟠 Double nationalité franco-ivoirienne et article 48 : lire le Journal officiel, l'ordonnance du 22 avril 2025 et la doctrine (Cairn non accessible le 16 déc.), puis décider d'un guide dédié
-- [ ] 🟠 Carte nationale d'identité ivoirienne au consulat de Paris : pièces, 20 000 FCFA, 45 jours, rendez-vous sur rnpp.ci (fiche complète sur cgci-paris.com)
+- [x] Carte nationale d'identité ivoirienne (CNI) depuis la France → carte-identite-ivoirienne-cni-depuis-france
+- [ ] 🟠 CNI : obtenir du consulat de Lyon (pièces, prix, délai, rendez-vous) et du consulat de Paris (mineurs : parent présent, autorisation ; pré-enrôlement obligatoire ou non) les informations manquantes, puis compléter le guide CNI
+- [ ] 🟢 NNI (numéro national d'identification) : à quoi il sert, comment le retrouver depuis la France (2 500 FCFA selon la FAQ de l'ONECI)
+- [ ] 🟢 Retirer en Côte d'Ivoire la CNI d'un proche résidant à l'étranger (procuration.oneci.ci) : procuration faite en France acceptée ?
 - [ ] 🟠 Légaliser un document français pour la Côte d'Ivoire (diplôme, casier judiciaire, signature en mairie) : pré-légalisation notariale + consulat ivoirien, tarifs
 - [ ] 🟠 Mettre à jour le guide procuration avec le portail cgci-paris.com (procuration : 15 € pour un Ivoirien, 30 € sinon, 3 jours ; acte à légaliser : 20 €, 1 jour ; lire les fiches pour les pièces)
 - [x] Procuration : faire agir un proche en CI à votre place → procuration-cote-ivoire-depuis-france

@@ -232,3 +232,14 @@
 - Avis de l'annuaire : `import_avis.py` lancé, 1 avis publié (déjà relu) ; aucun nouvel avis.
 - Idées ajoutées : consulat de Lyon ; transcription d'un mariage ; CNI au consulat de Paris passée en 🟠 ; mise à jour du guide procuration.
 - Prochaines priorités : carte nationale d'identité ivoirienne au consulat de Paris (🟠, fiche officielle disponible), mise à jour du guide procuration (🟠, rapide), contrôleur des constructions et réception (🟠, en mise à jour).
+
+## 2026-12-17 — Réunion n° 22 : la carte d'identité ivoirienne (CNI) depuis la France
+- Chef : aucun 🔴 ni guide de plus de 3 mois. Choix de la 1re priorité de la réunion n° 21 (🟠) : fiche officielle disponible, et suite logique des guides transcription et certificat de nationalité.
+- SEO : requêtes cibles « carte d'identité ivoirienne en France », « CNI ivoirienne consulat Paris », « renouveler carte d'identité ivoirienne depuis la France », « prix CNI diaspora » ; slug `carte-identite-ivoirienne-cni-depuis-france` (catégorie demarches).
+- Publié : `carte-identite-ivoirienne-cni-depuis-france` — lieux, âge et validité, prix, pièces selon le cas, étapes, retrait (y compris par un proche au pays), pièges, points non confirmés.
+- Sources clés : fiche CNI du consulat général à Paris (cgci-paris.com, lue le 17 déc. avec un navigateur), ONECI (pièces diaspora, services en ligne, FAQ, retrait spécial), rnpp.ci et Sycapay (timbre), Abidjan.net/AIP et KOACI (centres de Paris et Lyon, mars 2026), KOACI 2019 (validité de 10 ans).
+- Contrôle qualité : additions vérifiées (20 000 + 3 000 = 23 000 FCFA ; 30,48 + 4,57 = 35,05 €). Divergence signalée : timbre à 5 000 FCFA sur la page générale de l'ONECI, 20 000 FCFA au consulat de Paris et à l'ambassade au Canada (2023). Limites dites dans le guide : fiche de Lyon et pièces propres aux mineurs non trouvées, paiement par carte française non testé, procuration faite en France pour un retrait au pays non confirmée. Loi n° 2019-566 lue seulement via la presse. Tarif du certificat (e-justice.ci) et note ONECI (Lebanco) repris des lectures du 16 déc., non relus. Non accessible : express54.oneci.ci (rendez-vous et pré-enrôlement à l'international). Écartés : délai d'acte « 6 mois au plus » affiché par Sycapay (contredit par l'ONECI et le consulat), fiches servicepublic.gouv.ci de 2016, nombre total de centres à l'étranger (11, 13 pays ou 14 selon les sources).
+- Mises à jour : lien vers le nouveau guide ajouté dans « passeport et carte consulaire », « transcription de naissance » et « certificat de nationalité ».
+- Avis de l'annuaire : `import_avis.py` lancé, 1 avis publié (déjà relu) ; aucun nouvel avis.
+- Idées ajoutées : compléments Lyon et mineurs ; NNI ; retrait d'une CNI par un proche.
+- Prochaines priorités : mise à jour du guide procuration avec le portail cgci-paris.com (🟠, rapide), contrôleur des constructions et réception (🟠, en mise à jour), légaliser un document français pour la Côte d'Ivoire (🟠).

@@ -58,7 +58,7 @@ C'est l'acte par lequel un magistrat atteste que vous êtes ivoirien. Il cite la
 Avant de payer, vérifiez qu'il est indispensable :
 
 - **Carte consulaire en France** : l'ambassade accepte la carte d'identité, l'attestation ONECI, un passeport valide **ou** le certificat. Une seule de ces preuves suffit.
-- **Carte nationale d'identité** : l'ONECI, l'office qui la délivre, demande un certificat de **moins de deux ans**. Selon une note d'août 2025 rapportée par Lebanco, seul celui obtenu **en ligne sur e-justice.ci** est accepté ; un ancien certificat papier ne suffit plus. Un document non daté de l'ONECI cite aussi la copie de la carte d'identité d'un parent comme justificatif : vérifiez ce qui est exigé avant de payer.
+- **Carte nationale d'identité** : l'ONECI, l'office qui la délivre, demande un certificat de **moins de deux ans**. Selon une note d'août 2025 rapportée par Lebanco, seul celui obtenu **en ligne sur e-justice.ci** est accepté ; un ancien certificat papier ne suffit plus. Un document non daté de l'ONECI cite aussi la copie de la carte d'identité d'un parent comme justificatif : vérifiez ce qui est exigé avant de payer. Toute la démarche : [Carte d'identité ivoirienne depuis la France](../carte-identite-ivoirienne-cni-depuis-france/).
 
 Pour le passeport et la carte consulaire, voyez notre guide [Passeport ivoirien et carte consulaire en France](../passeport-ivoirien-carte-consulaire-france/).
 
