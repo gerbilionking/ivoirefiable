@@ -135,5 +135,6 @@ Pour les pièces à fournir selon votre lieu de naissance et les étapes de la d
 - **Casier, diplôme, certificat de nationalité** : double légalisation, d'abord ivoirienne, puis consulaire française, **en Côte d'Ivoire**.
 - Comptez **60 €** pour la partie française (30 € pour un Français inscrit au registre), à confirmer, et jusqu'à 4 mois de réponse.
 - **Demandez d'abord par écrit** à l'administration française ce qu'elle exige : vous éviterez peut-être toute la démarche.
+- Dans l'autre sens (diplôme ou casier français pour la Côte d'Ivoire), voir [Légaliser un document français pour la Côte d'Ivoire](../legaliser-document-francais-pour-cote-ivoire/).
 
 *Ce guide est informatif et ne remplace pas un conseil juridique. Les règles, tarifs et guichets peuvent changer : vérifiez-les auprès de l'administration qui demande le document et des services officiels avant de vous déplacer ou de payer.*

@@ -75,7 +75,9 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟠 CNI : obtenir du consulat de Lyon (pièces, prix, délai, rendez-vous) et du consulat de Paris (mineurs : parent présent, autorisation ; pré-enrôlement obligatoire ou non) les informations manquantes, puis compléter le guide CNI
 - [ ] 🟢 NNI (numéro national d'identification) : à quoi il sert, comment le retrouver depuis la France (2 500 FCFA selon la FAQ de l'ONECI)
 - [ ] 🟢 Retirer en Côte d'Ivoire la CNI d'un proche résidant à l'étranger (procuration.oneci.ci) : procuration faite en France acceptée ?
-- [ ] 🟠 Légaliser un document français pour la Côte d'Ivoire (diplôme, casier judiciaire, signature en mairie) : pré-légalisation notariale + consulat ivoirien, tarifs
+- [x] Légaliser un document français pour la Côte d'Ivoire (diplôme, casier judiciaire, signature en mairie) → legaliser-document-francais-pour-cote-ivoire
+- [ ] 🟠 Légalisation au consulat de CI à Paris : faire confirmer que la légalisation électronique des notaires est acceptée (et sous quelle forme), la fiche applicable à un non-Ivoirien, et la zone et les tarifs du consulat de Lyon, puis compléter le guide
+- [ ] 🟢 Lire le livret des pré-requis des notaires (notaires.fr, non accessible le 18 déc.) : diplôme, bulletin n° 3 reçu en ligne, copie certifiée conforme par une mairie
 - [x] Mettre à jour le guide procuration avec le portail cgci-paris.com → procuration-cote-ivoire-depuis-france (mis à jour le 2026-12-18 : 15 €/30 €, 3 jours, pièces, cas terrain et succession)
 - [ ] 🟢 Procuration : savoir quelle fiche de légalisation (acte sous seing privé 15 € ou acte à légaliser 20 €) le consulat de Paris applique à une procuration signée en mairie, et si la carte consulaire est exigée dans tous les cas
 - [ ] 🟠 Succession en Côte d'Ivoire depuis la France : acte d'hérédité (où, pièces, coût), procuration pour un héritier sur place

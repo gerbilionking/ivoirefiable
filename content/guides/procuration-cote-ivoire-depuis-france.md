@@ -72,7 +72,7 @@ C'est la voie la moins chère côté France. Vous rédigez la procuration vous-m
 
 Tarifs de la pré-légalisation indiqués par Service-Public.fr pour un particulier (hors taxes, par acte) : **10 €** en délai normal de 3 jours ouvrés (5 € à partir du 4e acte), **20 €** en délai rapide de 24 heures (10 € à partir du 4e acte), plus des frais de réexpédition plafonnés à 5 € si vous n'avez pas joint d'enveloppe suffisamment affranchie.
 
-Pour la seconde étape, le portail du consulat de Paris affiche deux tarifs de légalisation : **15 €** pour la signature d'un « acte sous seing privé » (délai annoncé : 1 à 30 jours) et **20 €** pour un « acte à légaliser » (1 jour), cette dernière fiche précisant que le document doit d'abord avoir été authentifié par le ministère compétent. Le portail ne dit pas laquelle s'applique à une procuration signée en mairie : posez la question au consulat avant de payer. Pour un Ivoirien, l'option 3 ci-dessous est souvent plus directe.
+Pour la seconde étape, le portail du consulat de Paris affiche deux tarifs de légalisation : **15 €** pour la signature d'un « acte sous seing privé » (délai annoncé : 1 à 30 jours) et **20 €** pour un « acte à légaliser » (1 jour), cette dernière fiche précisant que le document doit d'abord avoir été authentifié par le ministère compétent. Le portail ne dit pas laquelle s'applique à une procuration signée en mairie : posez la question au consulat avant de payer. Pour un Ivoirien, l'option 3 ci-dessous est souvent plus directe. Le circuit complet est détaillé dans notre guide [Légaliser un document français pour la Côte d'Ivoire](../legaliser-document-francais-pour-cote-ivoire/).
 
 ## Option 2 : la procuration notariée (la plus solide)
 
