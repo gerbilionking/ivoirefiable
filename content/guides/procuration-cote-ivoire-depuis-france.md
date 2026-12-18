@@ -1,9 +1,9 @@
 ---
 title: "Procuration pour la Côte d'Ivoire depuis la France : comment faire agir un proche à votre place"
-description: "Mairie, notaire ou consulat ivoirien : quelle procuration signer en France pour qu'un proche agisse en Côte d'Ivoire, et quand faut-il la légaliser ?"
+description: "Mairie, notaire ou consulat ivoirien (15 €, 3 jours) : quelle procuration signer en France pour qu'un proche agisse en Côte d'Ivoire, et à quel prix ?"
 category: demarches
 date: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-18
 sources:
   - title: "Ministère de l'Europe et des Affaires étrangères (France) – Tableau récapitulatif de l'état du droit conventionnel en matière de légalisation (mise à jour du 15 septembre 2026)"
     url: "https://www.diplomatie.gouv.fr/files/files/leg-tableau-recap-du-droit-conventionnel-11-09-26.pdf"
@@ -13,8 +13,14 @@ sources:
     url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1400"
   - title: "Sénat – Projet de loi autorisant la ratification des accords franco-ivoiriens du 24 avril 1961 (dont l'accord de coopération en matière de justice)"
     url: "https://conferenceconsensuslogement.senat.fr/leg/1960-1961/i1960_1961_0222.pdf"
-  - title: "Consulat général de Côte d'Ivoire à Paris – Services de l'état civil"
-    url: "https://paris.diplomatie.gouv.ci/services_consulat.php?lang=&num=1"
+  - title: "Consulat général de Côte d'Ivoire à Paris – Procuration (ressortissants ivoiriens), portail consulté le 18 décembre 2026"
+    url: "https://cgci-paris.com/actes/eebc50b9-bca8-418c-b853-f3986e2dd191"
+  - title: "Consulat général de Côte d'Ivoire à Paris – Procuration (non-ivoiriens), portail consulté le 18 décembre 2026"
+    url: "https://cgci-paris.com/actes/4b5fdf65-a8ad-42c6-b68a-34d0913b9272"
+  - title: "Consulat général de Côte d'Ivoire à Paris – Légalisation de signature d'un acte sous seing privé, portail consulté le 18 décembre 2026"
+    url: "https://cgci-paris.com/actes/69a14bbd-c052-40b3-a9d5-b6494ebea411"
+  - title: "Consulat général de Côte d'Ivoire à Paris – Acte à légaliser, portail consulté le 18 décembre 2026"
+    url: "https://cgci-paris.com/actes/15f9b4af-17a2-4e4d-91fe-800417b28c2a"
   - title: "Service public de Côte d'Ivoire – Établissement d'une procuration"
     url: "https://servicepublic.gouv.ci/accueil/detaildemarcheparticulier/1/504/61"
   - title: "Service public de Côte d'Ivoire – Légaliser une signature via la Poste CI"
@@ -33,7 +39,7 @@ Encore faut-il que ce papier, signé en France, soit **accepté** une fois arriv
 
 - **Pour une démarche simple** (retirer un document, déposer un dossier) : une procuration rédigée par vous, avec votre **signature légalisée en mairie**, peut suffire, mais selon le tableau officiel français elle doit ensuite être **légalisée** pour servir en Côte d'Ivoire.
 - **Pour une affaire importante** (terrain, vente, acte chez un notaire) : privilégiez une **procuration notariée**. D'après ce même tableau, les **actes notariés** circulent entre la France et la Côte d'Ivoire **sans légalisation**, grâce à l'accord franco-ivoirien de coopération en matière de justice du 24 avril 1961.
-- **Autre option** : le **consulat général de Côte d'Ivoire à Paris**, qui liste la « procuration » et la « légalisation de signature » parmi ses services.
+- **Si vous êtes ivoirien** : le **consulat général de Côte d'Ivoire à Paris** établit une procuration pour **15 €**, en **3 jours** (30 € pour un mandant non ivoirien), sur rendez-vous.
 - **Avant de signer quoi que ce soit**, demandez à l'administration ou au notaire ivoirien qui recevra la procuration **quelle forme il exige**.
 
 ## Ce que dit la règle de légalisation France – Côte d'Ivoire
@@ -64,7 +70,9 @@ C'est la voie la moins chère côté France. Vous rédigez la procuration vous-m
 
 **L'étape suivante, indispensable pour la Côte d'Ivoire :** faire **légaliser** ce document. Pour les pays sans apostille, Service-Public.fr décrit une double étape : une **pré-légalisation par le notariat** (l'un des 15 centres d'apostille et de légalisation des notaires, ou la démarche en ligne), puis la **légalisation par l'ambassade ou le consulat du pays de destination** en France.
 
-Tarifs de la pré-légalisation indiqués par Service-Public.fr (hors taxes, par acte) : **10 €** en délai normal de 3 jours ouvrés (5 € à partir du 4e acte), **20 €** en délai rapide de 24 heures (10 € à partir du 4e acte), plus jusqu'à 5 € de frais d'envoi. Le tarif de la seconde étape au consulat ivoirien n'est pas publié sur les pages que nous avons consultées : demandez-le au consulat.
+Tarifs de la pré-légalisation indiqués par Service-Public.fr pour un particulier (hors taxes, par acte) : **10 €** en délai normal de 3 jours ouvrés (5 € à partir du 4e acte), **20 €** en délai rapide de 24 heures (10 € à partir du 4e acte), plus des frais de réexpédition plafonnés à 5 € si vous n'avez pas joint d'enveloppe suffisamment affranchie.
+
+Pour la seconde étape, le portail du consulat de Paris affiche deux tarifs de légalisation : **15 €** pour la signature d'un « acte sous seing privé » (délai annoncé : 1 à 30 jours) et **20 €** pour un « acte à légaliser » (1 jour), cette dernière fiche précisant que le document doit d'abord avoir été authentifié par le ministère compétent. Le portail ne dit pas laquelle s'applique à une procuration signée en mairie : posez la question au consulat avant de payer. Pour un Ivoirien, l'option 3 ci-dessous est souvent plus directe.
 
 ## Option 2 : la procuration notariée (la plus solide)
 
@@ -74,11 +82,35 @@ Pourquoi c'est la bonne option pour le foncier : en Côte d'Ivoire, l'acte de ve
 
 **Coût :** les honoraires du notaire français pour une procuration ne sont pas fixés par un tarif que nous avons pu vérifier. Demandez un devis avant le rendez-vous.
 
-## Option 3 : passer par le consulat de Côte d'Ivoire à Paris
+## Option 3 : la procuration au consulat de Côte d'Ivoire à Paris
 
-L'organigramme du **consulat général de Côte d'Ivoire à Paris** (19 rue de la Pépinière, 75008) mentionne parmi ses services la **« procuration »** et la **« légalisation de signature »**. En revanche, le site ne détaille ni les pièces, ni les tarifs, ni les délais, et sa dernière mise à jour affichée date de 2022. Les rendez-vous se prennent par un lien ou un QR code indiqué sur le site.
+Le consulat général de Côte d'Ivoire à Paris (19 rue de la Pépinière, 75008) publie désormais sur son portail **cgci-paris.com** une fiche « procuration » avec les pièces, le prix et le délai. Les anciennes pages du site de l'ambassade, mises à jour pour la dernière fois en 2022, ne donnaient pas ces détails.
 
-Notre conseil : contactez le consulat (par courriel ou téléphone, coordonnées sur son site) pour connaître les pièces à fournir (carte consulaire, pièce d'identité du mandataire…) et le tarif, avant de vous déplacer.
+| | Mandant ivoirien | Mandant non ivoirien |
+|---|---|---|
+| Droits de chancellerie | **15 €** | **30 €** |
+| Délai de traitement annoncé | 3 jours | 3 jours |
+| Envoi du document en France (facultatif) | 7 € | 7 € |
+| Lettre de procuration | à apporter | à faire légaliser **avant** : en mairie **et** chez un notaire pour un Français ; au consulat de son pays pour un autre étranger |
+
+**Pièces demandées à un Ivoirien** (fiche consultée le 18 décembre 2026) :
+
+- le formulaire de demande d'actes consulaires, à télécharger sur le portail ;
+- la lettre de procuration (ou « de constitution ») ;
+- la **carte consulaire** ;
+- la carte nationale d'identité ou le passeport en cours de validité du mandant, et une copie de la pièce d'identité du mandataire ;
+- un **titre de séjour** en cours de validité, ou la preuve d'une démarche en préfecture pour l'obtenir ;
+- un justificatif de domicile (facture d'électricité, de téléphone ou quittance de loyer) ; si vous êtes hébergé, une attestation d'hébergement légalisée et la copie de la pièce d'identité de votre hébergeur ;
+- le reçu du paiement en ligne des 15 €, sur la plateforme **ci-embassyepay.org**.
+
+**Deux cas particuliers** signalés par le consulat :
+
+- **Terrain** : pour une procuration liée à un terrain, il faut fournir les éléments qui prouvent que vous êtes **pleinement propriétaire** du bien. Préparez donc votre ACD, votre titre foncier ou vos actes d'achat.
+- **Succession** : il faut présenter l'**acte d'hérédité** et l'**acte de décès**.
+
+**Comment s'y prendre :** téléchargez le formulaire, payez en ligne, puis prenez rendez-vous grâce au bouton « Prendre RDV » de la fiche (il ouvre un service de file d'attente en ligne). Le jour venu, venez avec l'original de chaque pièce. Si vous ne voulez pas revenir chercher la procuration, le portail propose un envoi en France pour 7 €.
+
+Ce que le portail **ne dit pas** : si la carte consulaire est exigée dans tous les cas (elle coûte 10 € et se délivre sur place, voir notre guide [Passeport ivoirien et carte consulaire en France](../passeport-ivoirien-carte-consulaire-france/)), et si un notaire ou une administration ivoirienne accepte cette procuration pour tous les actes. Demandez-le au destinataire, surtout pour une vente de terrain.
 
 ## Et si vous êtes de passage en Côte d'Ivoire ?
 
@@ -101,6 +133,7 @@ Quelle que soit la forme choisie, le contenu compte autant que les tampons :
 
 - **Croire que la mairie suffit.** La signature légalisée en mairie doit encore être légalisée pour la Côte d'Ivoire, selon le tableau officiel français.
 - **Signer un pouvoir trop large** « pour gagner du temps ». Le mandataire pourrait l'utiliser pour d'autres actes que ceux prévus.
+- **Arriver au consulat sans les preuves de propriété.** Pour une procuration sur un terrain, le consulat les demande.
 - **Rédiger sans demander l'avis du destinataire.** Renseignez-vous d'abord sur la forme qu'attend le guichet ou le notaire ivoirien qui recevra la procuration.
 - **Utiliser un modèle trouvé en ligne sans l'adapter.** Faites-le relire par le notaire si l'enjeu est important.
 
@@ -108,7 +141,7 @@ Quelle que soit la forme choisie, le contenu compte autant que les tampons :
 
 - Démarche simple : procuration avec signature légalisée en mairie (gratuit), **puis** légalisation (pré-légalisation par le notariat, puis consulat ivoirien).
 - Terrain ou acte important : **procuration notariée**, dispensée de légalisation grâce à l'accord franco-ivoirien du 24 avril 1961.
-- Le consulat ivoirien à Paris propose aussi procuration et légalisation de signature : appelez avant pour les pièces et le tarif.
+- Ivoirien en France : la procuration au consulat de Paris coûte 15 € (30 € pour un non-Ivoirien) et prend 3 jours ; carte consulaire, titre de séjour et justificatif de domicile sont demandés, et pour un terrain, la preuve que vous en êtes propriétaire.
 - Une procuration précise, limitée dans le temps et dans son objet vous protège.
 - Pour faire retirer un acte d'état civil par un proche, voyez aussi notre guide [Obtenir un extrait d'acte de naissance ivoirien depuis la France](../extrait-acte-naissance-ivoirien-depuis-france/).
 

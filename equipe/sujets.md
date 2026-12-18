@@ -76,7 +76,10 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟢 NNI (numéro national d'identification) : à quoi il sert, comment le retrouver depuis la France (2 500 FCFA selon la FAQ de l'ONECI)
 - [ ] 🟢 Retirer en Côte d'Ivoire la CNI d'un proche résidant à l'étranger (procuration.oneci.ci) : procuration faite en France acceptée ?
 - [ ] 🟠 Légaliser un document français pour la Côte d'Ivoire (diplôme, casier judiciaire, signature en mairie) : pré-légalisation notariale + consulat ivoirien, tarifs
-- [ ] 🟠 Mettre à jour le guide procuration avec le portail cgci-paris.com (procuration : 15 € pour un Ivoirien, 30 € sinon, 3 jours ; acte à légaliser : 20 €, 1 jour ; lire les fiches pour les pièces)
+- [x] Mettre à jour le guide procuration avec le portail cgci-paris.com → procuration-cote-ivoire-depuis-france (mis à jour le 2026-12-18 : 15 €/30 €, 3 jours, pièces, cas terrain et succession)
+- [ ] 🟢 Procuration : savoir quelle fiche de légalisation (acte sous seing privé 15 € ou acte à légaliser 20 €) le consulat de Paris applique à une procuration signée en mairie, et si la carte consulaire est exigée dans tous les cas
+- [ ] 🟠 Succession en Côte d'Ivoire depuis la France : acte d'hérédité (où, pièces, coût), procuration pour un héritier sur place
+- [ ] 🟢 Attestation sur l'honneur, certificat de vie, certificat de célibat au consulat de Paris : guide « autres actes consulaires » (tarifs publiés sur cgci-paris.com)
 - [x] Procuration : faire agir un proche en CI à votre place → procuration-cote-ivoire-depuis-france
 - [x] Carte consulaire et passeport : tarifs actuels (115,50 € et 10 €) → passeport-ivoirien-carte-consulaire-france (mis à jour le 2026-12-17 ; durée de validité de la carte consulaire toujours à trouver)
 - [ ] 🟠 Renouveler son passeport ivoirien pendant un séjour en Côte d'Ivoire (agences SNEDAI, possible pour un résident en France ?)
