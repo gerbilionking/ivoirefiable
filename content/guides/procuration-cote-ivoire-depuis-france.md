@@ -106,7 +106,7 @@ Le consulat général de Côte d'Ivoire à Paris (19 rue de la Pépinière, 7500
 **Deux cas particuliers** signalés par le consulat :
 
 - **Terrain** : pour une procuration liée à un terrain, il faut fournir les éléments qui prouvent que vous êtes **pleinement propriétaire** du bien. Préparez donc votre ACD, votre titre foncier ou vos actes d'achat.
-- **Succession** : il faut présenter l'**acte d'hérédité** et l'**acte de décès**.
+- **Succession** : il faut présenter l'**acte d'hérédité** et l'**acte de décès**. Voir notre guide [succession en Côte d'Ivoire depuis la France](../succession-cote-ivoire-depuis-france-acte-heredite/).
 
 **Comment s'y prendre :** téléchargez le formulaire, payez en ligne, puis prenez rendez-vous grâce au bouton « Prendre RDV » de la fiche (il ouvre un service de file d'attente en ligne). Le jour venu, venez avec l'original de chaque pièce. Si vous ne voulez pas revenir chercher la procuration, le portail propose un envoi en France pour 7 €.
 

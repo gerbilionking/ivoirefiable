@@ -80,7 +80,10 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟢 Lire le livret des pré-requis des notaires (notaires.fr, non accessible le 18 déc.) : diplôme, bulletin n° 3 reçu en ligne, copie certifiée conforme par une mairie
 - [x] Mettre à jour le guide procuration avec le portail cgci-paris.com → procuration-cote-ivoire-depuis-france (mis à jour le 2026-12-18 : 15 €/30 €, 3 jours, pièces, cas terrain et succession)
 - [ ] 🟢 Procuration : savoir quelle fiche de légalisation (acte sous seing privé 15 € ou acte à légaliser 20 €) le consulat de Paris applique à une procuration signée en mairie, et si la carte consulaire est exigée dans tous les cas
-- [ ] 🟠 Succession en Côte d'Ivoire depuis la France : acte d'hérédité (où, pièces, coût), procuration pour un héritier sur place
+- [x] Succession en Côte d'Ivoire depuis la France : acte d'hérédité (où, pièces, coût), procuration pour un héritier sur place → succession-cote-ivoire-depuis-france-acte-heredite
+- [ ] 🟠 Succession : obtenir du Service Hérédité (Abidjan-Plateau) le tribunal compétent quand le défunt vivait et est décédé en France, et si un passeport ou une carte consulaire remplace la CNI pour un héritier ou un témoin, puis compléter le guide
+- [ ] 🟠 Succession avec un bien en Côte d'Ivoire d'un défunt résidant en France : règle ivoirienne de conflit de lois (immeubles), fiscalité (droits de succession en CI, CGI) — sources officielles à trouver
+- [ ] 🟢 Mutation d'un ACD ou d'un titre foncier après un décès : pièces et frais au Guichet unique du foncier
 - [ ] 🟢 Attestation sur l'honneur, certificat de vie, certificat de célibat au consulat de Paris : guide « autres actes consulaires » (tarifs publiés sur cgci-paris.com)
 - [x] Procuration : faire agir un proche en CI à votre place → procuration-cote-ivoire-depuis-france
 - [x] Carte consulaire et passeport : tarifs actuels (115,50 € et 10 €) → passeport-ivoirien-carte-consulaire-france (mis à jour le 2026-12-17 ; durée de validité de la carte consulaire toujours à trouver)
