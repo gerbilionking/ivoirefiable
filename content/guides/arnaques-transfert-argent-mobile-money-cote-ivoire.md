@@ -3,7 +3,7 @@ title: "Arnaques au transfert d'argent et au mobile money en Côte d'Ivoire : le
 description: "Faux cadeaux, faux service client, « dépôt par erreur », carte SIM détournée, faux QR codes : les arnaques signalées et que faire si vous êtes victime."
 category: argent
 date: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-19
 sources:
   - title: "KOACI – La PLCC a enregistré 12 100 affaires en 2024 pour un préjudice de près de 7 milliards FCFA (27 mai 2025)"
     url: "https://www.koaci.com/article/2025/05/27/cote-divoire/societe/cote-divoire-cybercriminalite-la-plcc-a-enregistre-12100-affaires-en-2024-pour-un-prejudice-de-pres-de-7-milliards-fcfa_187200.html"
@@ -35,6 +35,20 @@ sources:
     url: "https://www.justice.fr/fiche/porter-plainte-escroquerie-sentiments-thesee-service-ligne"
   - title: "Western Union – Centre de ressources sur les fraudes"
     url: "https://www.westernunion.com/global/fr/fraud-awareness/fraud-resources.html"
+  - title: "KOACI – Il crée un compte dénommé PLCC pour arnaquer les victimes invitées à porter plainte (5 février 2022)"
+    url: "https://www.koaci.com/article/2022/02/05/cote-divoire/societe/cote-divoire-il-cree-un-compte-denomme-plcc-pour-arnaquer-les-victimes-invitees-a-porter-plainte_157432.html"
+  - title: "CIO Mag – De faux agents de lutte contre la cybercriminalité sévissent (8 décembre 2014)"
+    url: "https://cio-mag.com/cote-divoire-de-faux-agents-de-lutte-contre-la-cybercriminalite-sevissent/"
+  - title: "Abidjan.net – L'ANSSI lance officiellement ses activités (11 février 2025)"
+    url: "https://news.abidjan.net/articles/739279/cyber-securite-lanssi-lance-officiellement-ses-activites-en-ligne-avec-une-nouvelle-identite-visuelle-de-ses-supports-numeriques"
+  - title: "Digital Mag – Décryptage : l'ANSSI, le gardien de l'écosystème du numérique (11 mars 2026)"
+    url: "https://digitalmag.ci/decryptage-lanssi-le-gardien-de-lecosysteme-du-numerique-en-cote-divoire/"
+  - title: "Fraternité Matin – Cybercriminalité : 12 100 dossiers traités pour un préjudice de 7 milliards de FCFA (22 mai 2025)"
+    url: "https://www.fratmat.info/article/2634113/societe/cybercriminalite-en-cote-divoire-12-100-dossiers-traites-pour-un-prejudice-de-7-milliards-de-fcfa"
+  - title: "KOACI – Faux héritages : une escroquerie bien rodée, préjudice de plus de 74 millions FCFA (14 décembre 2026)"
+    url: "https://www.koaci.com/article/2026/12/14/cote-divoire/societe/cote-divoire-faux-heritages-une-escroquerie-bien-rodee-fait-une-victime-le-prejudice-estime-a-plus-de-74-millions-fcfa_203649.html"
+  - title: "France Diplomatie – Côte d'Ivoire, contacts utiles (mis à jour le 15 septembre 2026)"
+    url: "https://www.diplomatie.gouv.fr/fr/information-par-pays/cote-d-ivoire/conseils-aux-voyageurs-contacts-utiles"
 ---
 
 Envoyer de l'argent au pays est devenu simple : quelques clics depuis la France, et la famille reçoit sur Orange Money, MTN MoMo, Moov Money ou Wave. Les escrocs l'ont bien compris. En 2024, la Plateforme de lutte contre la cybercriminalité (PLCC) a enregistré **12 100 affaires** en Côte d'Ivoire, pour un préjudice de près de **7 milliards de FCFA** (environ 10,6 millions d'euros). L'escroquerie sur internet arrive en tête des préjudices.
@@ -112,9 +126,19 @@ Les grosses sommes attirent aussi les escrocs : pour un terrain, ne payez jamais
 | **Perceval** (service-public.fr) | Signaler une fraude à la carte bancaire quand vous avez toujours la carte |
 | **THESEE** (plainte en ligne) | Escroquerie aux sentiments : relation uniquement en ligne et demande d'argent précise ; connexion par FranceConnect |
 | **Commissariat, gendarmerie ou procureur** (France) | Plainte pour escroquerie dans tous les autres cas |
-| **PLCC** (Côte d'Ivoire) | Plainte pour cybercriminalité ; dépôt de plainte gratuit selon un article de 2022 |
+| **PLCC** (Côte d'Ivoire) | Plainte pour cybercriminalité, sur place à Abidjan, gratuite (voir ci-dessous) |
 
-En Côte d'Ivoire, dans plusieurs des affaires citées, les victimes ont saisi la PLCC, rattachée à l'ANSSI. Nous n'avons pas trouvé de source officielle à jour donnant son adresse, son numéro ou une possibilité de plainte en ligne depuis l'étranger : **ne vous fiez pas aux « numéros de la PLCC » qui circulent sur les réseaux sociaux**. Un proche sur place peut se renseigner au commissariat le plus proche.
+### Porter plainte en Côte d'Ivoire auprès de la PLCC
+
+**Qui est la PLCC ?** La Plateforme de lutte contre la cybercriminalité est une unité de la police nationale créée en 2011. Depuis le lancement de l'Agence nationale de la sécurité des systèmes d'information (ANSSI) en février 2025, ses activités sont regroupées au sein de cette agence, créée selon la presse par le décret n° 2024-958 du 30 octobre 2024. En 2024, elle a traité 12 100 dossiers, dont 2 326 escroqueries sur internet, et 338 personnes ont été interpellées.
+
+**Comment déposer plainte.** D'après les communiqués de la PLCC relayés par la presse (2014 et 2022), les plaintes se déposent **en personne, dans ses locaux d'Abidjan, à Cocody (quartier Danga)**, en apportant **tous les éléments de preuve** (ceux de l'étape 2). Le dépôt de plainte et les services de la PLCC sont **gratuits**. Ces informations datent d'avant le rattachement à l'ANSSI : faites-les confirmer avant de vous déplacer.
+
+**Et depuis la France ?** Nous n'avons trouvé **aucun canal officiel de plainte en ligne ou par e-mail** de la PLCC à jour. Dans une affaire rendue publique en décembre 2026 (faux héritage, plus de 74 millions de FCFA de préjudice), la victime, qui vivait à l'étranger, s'est rendue en Côte d'Ivoire et a porté plainte à la PLCC accompagnée d'un représentant diplomatique. En pratique :
+- portez d'abord plainte **en France** (tableau ci-dessus) : c'est la démarche officielle accessible depuis chez vous ;
+- si un proche est sur place, il peut se renseigner auprès de la police. La page « contacts utiles » de France Diplomatie (mise à jour le 15 septembre 2026) donne notamment la **Préfecture de police d'Abidjan (commissariat central) : +225 27 20 21 00 22** et la **Direction générale de la police : +225 27 20 22 08 22**.
+
+**Attention aux fausses PLCC.** En 2022, un jeune homme a été arrêté pour avoir créé un faux compte Facebook au nom de la PLCC : il contactait les victimes qui voulaient porter plainte et leur soutirait de l'argent. Dès 2014, la PLCC signalait aussi de faux agents qui arrêtaient des personnes soupçonnées de cybercriminalité pour leur extorquer de l'argent. La règle est simple : **la PLCC ne fait pas payer ses services**. Toute personne qui vous demande des frais pour « ouvrir le dossier », « récupérer votre argent » ou « libérer un héritage » est très probablement un escroc, même si elle se présente comme policier, agent ou avocat. Et **ne vous fiez pas aux numéros de la PLCC qui circulent sur les réseaux sociaux** : nous n'en publions aucun tant qu'aucune source officielle à jour ne le confirme.
 
 En France, l'escroquerie est punie de 5 ans d'emprisonnement et 375 000 € d'amende (Service-Public.fr).
 
@@ -123,7 +147,7 @@ En France, l'escroquerie est punie de 5 ans d'emprisonnement et 375 000 € d'am
 - Presque toutes les arnaques visent la même chose : **votre code secret**. Ne le donnez jamais, à personne, sur aucun formulaire.
 - Pas de lien cliqué, pas d'application installée depuis un message, pas d'argent envoyé à un inconnu rencontré en ligne.
 - Demande d'argent d'un proche sur WhatsApp : **vérifiez par un appel vocal** avant d'envoyer.
-- En cas de problème : **bloquer d'abord** (opérateur, banque), **preuves ensuite**, **plainte** (Info Escroqueries, THESEE, police en France ; PLCC en Côte d'Ivoire).
+- En cas de problème : **bloquer d'abord** (opérateur, banque), **preuves ensuite**, **plainte** (Info Escroqueries, THESEE, police en France ; PLCC en Côte d'Ivoire, sur place et gratuitement). Personne ne doit vous faire payer pour « récupérer » votre argent.
 
 Pour envoyer de l'argent par des circuits fiables, voir notre guide [envoyer de l'argent en Côte d'Ivoire depuis la France](../envoyer-argent-cote-ivoire-depuis-france/).
 

@@ -26,7 +26,10 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟢 Obtenir de la douane (Infos Douane Service) ou d'une fiche officielle la réponse nette : un virement bancaire vers un pays hors UE est-il concerné par la déclaration de 10 000 € ?
 - [ ] 🟢 Notaire en CI : comment le prix d'un terrain est réglé (compte du notaire, séquestre ?) — source officielle (Chambre des notaires) à trouver
 - [x] Arnaques au transfert d'argent : les 7 pièges les plus courants → arnaques-transfert-argent-mobile-money-cote-ivoire
-- [ ] 🟠 PLCC : obtenir une source officielle à jour (ANSSI, ministère de l'Intérieur) pour ses coordonnées, l'existence d'une plainte en ligne et la marche à suivre depuis l'étranger, puis compléter le guide arnaques
+- [x] PLCC : rattachement à l'ANSSI, plainte sur place et gratuite, cas d'une victime vivant à l'étranger, fausses PLCC → guide arnaques mis à jour le 2026-12-19 (aucune source officielle à jour pour l'adresse, le téléphone ou une plainte en ligne)
+- [ ] 🟠 PLCC / ANSSI : trouver le site officiel de l'ANSSI ou de la DITT (ditt.ci non accessible le 19 déc.) ou la page Facebook officielle de la PLCC, pour confirmer l'adresse actuelle, un numéro et l'existence d'une plainte à distance ; vérifier le décret n° 2024-958 au Journal officiel
+- [ ] 🟢 Arnaques « à la récupération » et faux héritages visant les victimes à l'étranger (faux avocats, faux policiers qui demandent des frais) : guide dédié si les cas documentés suffisent
+- [ ] 🟢 Consulat de France à Abidjan / consulat de Côte d'Ivoire à Paris : aide prévue pour une victime d'escroquerie qui veut porter plainte en Côte d'Ivoire (source officielle à trouver)
 - [ ] 🟢 Procédures officielles de blocage de compte et de SIM chez Orange, MTN, Moov et Wave (numéros du service client officiel), et délai de contestation d'un paiement auprès d'une banque française
 - [ ] 🟢 Arnaques au terrain visant la diaspora (faux vendeurs, double vente) : cas documentés par la presse et la justice
 - [ ] 🟢 Ouvrir un compte bancaire en Côte d'Ivoire depuis la France
