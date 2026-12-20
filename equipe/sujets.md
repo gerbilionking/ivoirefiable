@@ -99,5 +99,8 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟢 Obtenir de l'Ordre des architectes le tableau en vigueur (2025-2026) et confirmer ses coordonnées (cnoa.ci / oarchitectes.ci)
 - [ ] 🟠 Envoyer un colis en Côte d'Ivoire depuis la France : options et délais
 - [ ] 🟠 Assurance santé pour ses parents en Côte d'Ivoire
-- [ ] 🟠 Payer les factures (CIE, SODECI) de sa famille à distance
+- [x] Payer les factures (CIE, SODECI) de sa famille à distance → payer-facture-cie-sodeci-depuis-france
+- [ ] 🟠 CIE/SODECI : lire les pages SODECI Wave, CIE MTN et la liste complète des modes de paiement (non accessibles le 20 déc.), la grille de frais Moov (PDF « Tarifs de transactions ») et confirmer les frais Orange Money (montants du tableau Orange Business non explicites ; raccourci #144*4# contre #144# option 3), puis compléter le guide
+- [ ] 🟢 Compteur prépayé CIE : achat de recharge à distance (Wave, autres canaux), code à saisir, frais — source officielle récente à trouver
+- [ ] 🟢 Paiement des factures CIE/SODECI par carte bancaire étrangère ou par une fintech de la diaspora (Nafolo, autres) : vérifier sur pages officielles
 - [ ] 🟢 Billets d'avion Paris–Abidjan : quand acheter, compagnies
