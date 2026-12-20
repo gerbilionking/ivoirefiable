@@ -97,7 +97,10 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [x] Comment choisir un maître d'œuvre / entrepreneur fiable à Abidjan → choisir-architecte-entrepreneur-fiable-cote-ivoire
 - [ ] 🟠 Assurances construction après la loi n° 2026-385 : suivre le décret d'application (plafonds, catégories) et confirmer le texte au Journal officiel, puis mettre à jour le guide « choisir un architecte et un entrepreneur »
 - [ ] 🟢 Obtenir de l'Ordre des architectes le tableau en vigueur (2025-2026) et confirmer ses coordonnées (cnoa.ci / oarchitectes.ci)
-- [ ] 🟠 Envoyer un colis en Côte d'Ivoire depuis la France : options et délais
+- [x] Envoyer un colis en Côte d'Ivoire depuis la France : prix Colissimo, douane, objets interdits → envoyer-colis-cote-ivoire-depuis-france
+- [ ] 🟠 Colis : trouver le texte réglementaire ivoirien fixant le seuil de franchise des « cadeaux personnels » (Code des douanes, art. 307 i et t) et la procédure de retrait d'un colis à La Poste de Côte d'Ivoire (frais de présentation, pièces), puis compléter le guide colis
+- [ ] 🟢 Liste ARTCI des opérateurs postaux habilités : trouver la version officielle sur artci.ci (non lue le 20 déc.) et expliquer comment vérifier un transitaire
+- [ ] 🟢 Bagages en avion Paris–Abidjan : franchise bagage et excédent des compagnies (pages officielles), comparé au Colissimo
 - [ ] 🟠 Assurance santé pour ses parents en Côte d'Ivoire
 - [x] Payer les factures (CIE, SODECI) de sa famille à distance → payer-facture-cie-sodeci-depuis-france
 - [ ] 🟠 CIE/SODECI : lire les pages SODECI Wave, CIE MTN et la liste complète des modes de paiement (non accessibles le 20 déc.), la grille de frais Moov (PDF « Tarifs de transactions ») et confirmer les frais Orange Money (montants du tableau Orange Business non explicites ; raccourci #144*4# contre #144# option 3), puis compléter le guide
