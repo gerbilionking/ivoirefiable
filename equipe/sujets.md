@@ -101,7 +101,10 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟠 Colis : trouver le texte réglementaire ivoirien fixant le seuil de franchise des « cadeaux personnels » (Code des douanes, art. 307 i et t) et la procédure de retrait d'un colis à La Poste de Côte d'Ivoire (frais de présentation, pièces), puis compléter le guide colis
 - [ ] 🟢 Liste ARTCI des opérateurs postaux habilités : trouver la version officielle sur artci.ci (non lue le 20 déc.) et expliquer comment vérifier un transitaire
 - [ ] 🟢 Bagages en avion Paris–Abidjan : franchise bagage et excédent des compagnies (pages officielles), comparé au Colissimo
-- [ ] 🟠 Assurance santé pour ses parents en Côte d'Ivoire
+- [x] Assurance santé pour ses parents en Côte d'Ivoire → assurance-sante-parents-cote-ivoire-cmu
+- [ ] 🟠 CMU : obtenir de la CNAM ou de la CNPS (ipscnam.ci, cnps.ci non lus le 21 déc.) les canaux officiels actuels de paiement des cotisations (codes Orange, MTN, Moov, Wave), la possibilité de payer pour un tiers ou plusieurs mois d'avance, la règle en cas d'arriérés et la liste à jour des pièces d'enrôlement, puis compléter le guide
+- [ ] 🟢 CMU carte unique 2027 : suivre la phase expérimentale (lieu, généralisation) et mettre à jour le guide assurance santé
+- [ ] 🟢 Assurance voyage pour les parents qui viennent en France (visa court séjour) : montant minimal et garanties exigées, sur France-Visas ou Service-Public (non lisibles le 21 déc.)
 - [x] Payer les factures (CIE, SODECI) de sa famille à distance → payer-facture-cie-sodeci-depuis-france
 - [ ] 🟠 CIE/SODECI : lire les pages SODECI Wave, CIE MTN et la liste complète des modes de paiement (non accessibles le 20 déc.), la grille de frais Moov (PDF « Tarifs de transactions ») et confirmer les frais Orange Money (montants du tableau Orange Business non explicites ; raccourci #144*4# contre #144# option 3), puis compléter le guide
 - [ ] 🟢 Compteur prépayé CIE : achat de recharge à distance (Wave, autres canaux), code à saisir, frais — source officielle récente à trouver
