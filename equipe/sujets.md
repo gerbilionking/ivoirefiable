@@ -90,7 +90,9 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟢 Attestation sur l'honneur, certificat de vie, certificat de célibat au consulat de Paris : guide « autres actes consulaires » (tarifs publiés sur cgci-paris.com)
 - [x] Procuration : faire agir un proche en CI à votre place → procuration-cote-ivoire-depuis-france
 - [x] Carte consulaire et passeport : tarifs actuels (115,50 € et 10 €) → passeport-ivoirien-carte-consulaire-france (mis à jour le 2026-12-17 ; durée de validité de la carte consulaire toujours à trouver)
-- [ ] 🟠 Renouveler son passeport ivoirien pendant un séjour en Côte d'Ivoire (agences SNEDAI, possible pour un résident en France ?)
+- [x] Renouveler son passeport ivoirien pendant un séjour en Côte d'Ivoire → renouveler-passeport-ivoirien-en-cote-ivoire
+- [ ] 🟠 Passeport en Côte d'Ivoire : faire confirmer par l'InfoLine SNEDAI (+225 27 22 51 08 08) ou lire monpasseport.ci (non accessible le 21 déc.) qu'un Ivoirien résidant en France peut déposer à Abidjan, les agences actuelles (hors Abidjan ?), les moyens de paiement en ligne et une éventuelle procédure d'urgence, puis compléter le guide
+- [ ] 🟢 Retour en France : titre de séjour qui expire pendant les vacances au pays, ou passeport renouvelé (numéro différent de celui du titre) — démarches officielles (Service-Public.fr, consulat de France à Abidjan)
 - [ ] 🟢 Rapatriement de corps France → Côte d'Ivoire : démarches et coûts
 
 ## Services & prestataires (services)
