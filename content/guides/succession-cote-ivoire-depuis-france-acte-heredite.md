@@ -27,6 +27,8 @@ sources:
 
 Un père, une mère, un oncle vient de décéder à Abidjan ou à Bouaké, et vous vivez en France. Très vite, on vous parle d'« acte d'hérédité », de partage de la maison familiale, de compte bancaire bloqué. Ce guide explique, à partir de la loi ivoirienne et des fiches officielles, **qui hérite**, **quel papier prouve que vous êtes héritier** et **comment agir sans faire l'aller-retour à chaque étape**.
 
+Si le défunt est décédé en France et doit être inhumé au pays, les démarches de transport sont dans notre guide [rapatrier le corps d'un proche vers la Côte d'Ivoire](../rapatriement-corps-france-cote-ivoire/).
+
 > **Ce guide est informatif.** Il ne remplace pas l'avis d'un notaire ou d'un avocat. Une succession touche souvent un terrain ou une maison : faites-vous accompagner avant de signer quoi que ce soit.
 
 ## La réponse courte

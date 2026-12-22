@@ -56,6 +56,7 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟠 Certificat de conformité et déclaration préalable : ce qu'il faut faire en fin de chantier ou pour les petits travaux
 - [ ] 🟢 Choisir un architecte agréé (vérifier l'inscription à l'Ordre des architectes de CI, contrat, honoraires)
 - [ ] 🟠 État foncier et titre foncier : comment les demander à la Conservation foncière depuis l'étranger
+- [ ] 🟢 Foncier : lire sigfu.gouv.ci et idufci.construction.gouv.ci (non accessibles le 22 déc.) pour savoir quels suivis et consultations sont ouverts au public ; ajouter au guide « vérifier un ACD » la mise en garde du ministère (oct. 2026) : frais du Guichet unique du foncier payés uniquement à la caisse, contre reçu
 - [x] Acheter via un notaire en CI : déroulé de la vente, mutation de l'ACD et frais → traité dans notaire-achat-terrain-cote-ivoire-frais-role (PVAD : fiche de 2016 à actualiser)
 
 ## Démarches administratives (demarches)
@@ -96,7 +97,9 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟠 Retour en France : lire la fiche F21032 et la page du consulat de France à Abidjan sur le visa de retour (passage par VFS ou non, coût, délai réel), et obtenir une réponse nationale (ministère de l'Intérieur / ANEF) sur l'attestation de prolongation d'instruction hors Schengen (fiche F12189 de 2024 contre réponse de la préfecture de l'Essonne de mars 2026), puis compléter le guide
 - [ ] 🟢 Titre de séjour et nouveau passeport (numéro différent) : faut-il déclarer le changement sur l'ANEF ? Source officielle à trouver
 - [ ] 🟢 Visa court séjour pour un parent qui vient de Côte d'Ivoire voir sa famille en France (VFS Abidjan, pièces, attestation d'accueil, délais)
-- [ ] 🟢 Rapatriement de corps France → Côte d'Ivoire : démarches et coûts
+- [x] Rapatriement de corps France → Côte d'Ivoire : démarches et coûts → rapatriement-corps-france-cote-ivoire
+- [ ] 🟠 Rapatriement de corps : faire confirmer par le consulat général de Paris (et celui de Lyon) la liste actuelle des pièces de l'autorisation de transfert de corps, le tarif (10 € sur une page de 2022), le délai et la solution quand le défunt n'a pas de pièce d'identité ivoirienne valide ; savoir si la Côte d'Ivoire applique l'accord de Berlin ou de Strasbourg (laissez-passer mortuaire)
+- [ ] 🟢 Rapatriement : existe-t-il une aide publique ivoirienne (ministère chargé de la diaspora, consulat) ou des assurances rapatriement proposées aux Ivoiriens de France ? Sources officielles à trouver
 
 ## Services & prestataires (services)
 - [x] Comment choisir un maître d'œuvre / entrepreneur fiable à Abidjan → choisir-architecte-entrepreneur-fiable-cote-ivoire
