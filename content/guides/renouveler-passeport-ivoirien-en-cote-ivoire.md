@@ -99,7 +99,7 @@ C'est le point le plus important pour la diaspora. Pour revenir en France après
 
 - **Prévoyez une marge.** Ne fixez pas le rendez-vous la veille du vol retour : les 72 heures ne commencent qu'après la validation par la police. Visez les premiers jours du séjour.
 - **Ne vous mettez pas en difficulté avec un passeport déjà expiré.** Si votre passeport expire pendant le séjour, vous devrez en obtenir un nouveau avant le vol retour : partez avec toutes les pièces et un rendez-vous déjà pris.
-- **Gardez votre titre de séjour français à l'abri.** S'il est perdu ou volé en Côte d'Ivoire, Service-Public.fr prévoit de déclarer la perte aux autorités locales et au consulat de France, puis de demander un **visa de retour** au service des visas du consulat, qui interroge d'abord la préfecture. Le duplicata se demande ensuite en ligne (ANEF), une fois rentré en France.
+- **Gardez votre titre de séjour français à l'abri.** S'il est perdu ou volé en Côte d'Ivoire, Service-Public.fr prévoit de déclarer la perte aux autorités locales et au consulat de France, puis de demander un **visa de retour** au service des visas du consulat, qui interroge d'abord la préfecture. Le duplicata se demande ensuite en ligne (ANEF), une fois rentré en France. Tous les cas (titre expiré, récépissé, perte) sont détaillés dans notre guide [titre de séjour expiré ou perdu pendant les vacances](../titre-sejour-expire-retour-france-depuis-cote-ivoire/).
 - **Passeport perdu au pays** : la liste de renouvellement demande un **procès-verbal de perte**. Faites-le établir avant de vous présenter en agence.
 
 ## Les pièges à éviter

@@ -92,7 +92,10 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [x] Carte consulaire et passeport : tarifs actuels (115,50 € et 10 €) → passeport-ivoirien-carte-consulaire-france (mis à jour le 2026-12-17 ; durée de validité de la carte consulaire toujours à trouver)
 - [x] Renouveler son passeport ivoirien pendant un séjour en Côte d'Ivoire → renouveler-passeport-ivoirien-en-cote-ivoire
 - [ ] 🟠 Passeport en Côte d'Ivoire : faire confirmer par l'InfoLine SNEDAI (+225 27 22 51 08 08) ou lire monpasseport.ci (non accessible le 21 déc.) qu'un Ivoirien résidant en France peut déposer à Abidjan, les agences actuelles (hors Abidjan ?), les moyens de paiement en ligne et une éventuelle procédure d'urgence, puis compléter le guide
-- [ ] 🟢 Retour en France : titre de séjour qui expire pendant les vacances au pays, ou passeport renouvelé (numéro différent de celui du titre) — démarches officielles (Service-Public.fr, consulat de France à Abidjan)
+- [x] Retour en France : titre de séjour expiré ou perdu pendant les vacances au pays → titre-sejour-expire-retour-france-depuis-cote-ivoire (passeport renouvelé : aucune règle officielle trouvée)
+- [ ] 🟠 Retour en France : lire la fiche F21032 et la page du consulat de France à Abidjan sur le visa de retour (passage par VFS ou non, coût, délai réel), et obtenir une réponse nationale (ministère de l'Intérieur / ANEF) sur l'attestation de prolongation d'instruction hors Schengen (fiche F12189 de 2024 contre réponse de la préfecture de l'Essonne de mars 2026), puis compléter le guide
+- [ ] 🟢 Titre de séjour et nouveau passeport (numéro différent) : faut-il déclarer le changement sur l'ANEF ? Source officielle à trouver
+- [ ] 🟢 Visa court séjour pour un parent qui vient de Côte d'Ivoire voir sa famille en France (VFS Abidjan, pièces, attestation d'accueil, délais)
 - [ ] 🟢 Rapatriement de corps France → Côte d'Ivoire : démarches et coûts
 
 ## Services & prestataires (services)
