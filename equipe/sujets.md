@@ -110,7 +110,10 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟢 Liste ARTCI des opérateurs postaux habilités : trouver la version officielle sur artci.ci (non lue le 20 déc.) et expliquer comment vérifier un transitaire
 - [ ] 🟢 Bagages en avion Paris–Abidjan : franchise bagage et excédent des compagnies (pages officielles), comparé au Colissimo
 - [x] Assurance santé pour ses parents en Côte d'Ivoire → assurance-sante-parents-cote-ivoire-cmu
-- [ ] 🟠 CMU : obtenir de la CNAM ou de la CNPS (ipscnam.ci, cnps.ci non lus le 21 déc.) les canaux officiels actuels de paiement des cotisations (codes Orange, MTN, Moov, Wave), la possibilité de payer pour un tiers ou plusieurs mois d'avance, la règle en cas d'arriérés et la liste à jour des pièces d'enrôlement, puis compléter le guide
+- [x] CMU : canaux officiels de paiement (codes #9160#, *155*3*8*2#, Wave, La Poste, banque), 12 mois d'avance, MyCMU, pièces d'enrôlement DGCMU → mise à jour de assurance-sante-parents-cote-ivoire-cmu (23 déc. 2026)
+- [ ] 🟠 CMU : arriérés depuis la fin de la gratuité (1er janv. 2026) : ce qu'il faut régler pour retrouver ses droits (article AIP du 8 nov. 2026 lu seulement en résumé ; article gouv.ci de clôture de la caravane non lisible) ; lire ecmu.ipscnam.ci et ipscnam.ci/devenir-assure/
+- [ ] 🟢 CMU : peut-on payer la cotisation d'un parent directement depuis une application en France (Wave, Orange Money Europe, banque) ? Frais des opérateurs sur #9160# ; banques partenaires (Banque Populaire, BSIC) : à confirmer
+- [ ] 🟢 CNPS travailleurs indépendants (retraite) : codes Wave, MTN *133*166#, Orange #144*453# affichés sur cnps.ci — guide « cotiser à la CNPS pour un parent commerçant » si les règles sont sourçables
 - [ ] 🟢 CMU carte unique 2027 : suivre la phase expérimentale (lieu, généralisation) et mettre à jour le guide assurance santé
 - [ ] 🟢 Assurance voyage pour les parents qui viennent en France (visa court séjour) : montant minimal et garanties exigées, sur France-Visas ou Service-Public (non lisibles le 21 déc.)
 - [x] Payer les factures (CIE, SODECI) de sa famille à distance → payer-facture-cie-sodeci-depuis-france

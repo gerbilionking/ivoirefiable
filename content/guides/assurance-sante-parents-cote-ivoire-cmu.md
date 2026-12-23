@@ -1,10 +1,20 @@
 ---
 title: "Assurance santé pour ses parents en Côte d'Ivoire : CMU, complémentaire et séjours en France"
-description: "Couvrir la santé de vos parents restés au pays depuis la France : CMU à 1 000 FCFA par mois, ce qui est remboursé, complémentaire et visites en France."
+description: "Santé de vos parents au pays : CMU à 1 000 FCFA par mois, codes officiels pour payer (Orange, MTN, Moov, Wave), remboursements et visites en France."
 category: services
 date: 2026-12-21
-updated: 2026-12-21
+updated: 2026-12-23
 sources:
+  - title: "DGCMU (ministère) – Bénéficier de la CMU : canaux et codes de paiement, Wave, numéro de sécurité sociale (page modifiée le 7 juin 2026, lue le 23 décembre 2026)"
+    url: "https://dg-cmu.ci/beneficier-de-la-cmu/"
+  - title: "DGCMU – Foire aux questions : codes de paiement, 12 mois d'avance, application MyCMU, pièces d'enrôlement (page modifiée le 3 octobre 2025)"
+    url: "https://dg-cmu.ci/faq/"
+  - title: "CNAM – Comment bénéficier de la CMU (page d'accueil, modifiée le 3 septembre 2026)"
+    url: "https://ipscnam.ci/"
+  - title: "CNAM – Espace assurés : centre d'appel 800 00 900"
+    url: "https://ipscnam.ci/assures/"
+  - title: "CNAM – Présentation « cas de la CMU en Côte d'Ivoire », ID4Africa 2026 (données au 6 mai 2026)"
+    url: "https://id4africa.com/2026/files/T5-1-S3-3-CNAM-Cote-d_Ivoire-FINAL.pdf"
   - title: "Service Public Côte d'Ivoire – CMU : le paiement des cotisations (fiche mise à jour le 8 novembre 2016, lue le 21 décembre 2026)"
     url: "https://servicepublic.gouv.ci/accueil/detaildemarcheparticulier/1/189/14"
   - title: "Service Public Côte d'Ivoire – Prestations délivrées par la CMU : panier de soins, ticket modérateur, parcours de soins (fiche de 2016)"
@@ -95,11 +105,35 @@ Selon la CNAM (KOACI, 11 décembre 2026), une **carte unique** et un nouveau cir
 
 ## 4. Étape par étape : mettre vos parents en règle depuis la France
 
-1. **Vérifier l'enrôlement.** Demandez à vos parents s'ils ont une carte CMU (personnelle et non transférable). Sinon, l'enrôlement est **gratuit** et se fait dans les centres d'enrôlement de la CNAM. Les fiches officielles de 2016 demandent notamment un **extrait d'acte de naissance** (ou jugement supplétif), une **CNI ou un document qui en tient lieu** (passeport, attestation d'identité) et, pour une personne mariée, l'**acte de mariage** : faites confirmer la liste à jour par la CNAM.
-2. **Connaître leur situation de cotisation.** Prélevée à la source (salarié, fonctionnaire, retraité CGRAE) ou à payer soi-même ? En cas de doute, appelez le centre d'appel de la CNAM (**800 00 900**, numéro indiqué sur les fiches Service Public) ou la CNPS (**27 20 25 21 00** ou **05 54 57 57 57**, selon le Cleiss).
-3. **Payer la cotisation.** Le paiement est possible « de façon électronique via mobile money » ou par chèque (AIP, janvier 2023), auprès de la CNPS ou des intermédiaires prévus. Nous n'avons pas trouvé de page officielle récente qui donne les codes de paiement de chaque opérateur : **demandez la procédure exacte à la CNAM ou à la CNPS**, puis envoyez la somme sur le portefeuille mobile de vos parents (ou d'un proche de confiance) qui réglera avec leur numéro. Pour choisir le service de transfert le moins cher, voir [envoyer de l'argent en Côte d'Ivoire depuis la France](../envoyer-argent-cote-ivoire-depuis-france/).
+1. **Vérifier l'enrôlement.** Demandez à vos parents s'ils ont une carte CMU (personnelle et non transférable). Sinon, l'enrôlement est **gratuit**, tout comme le retrait de la carte, et se fait dans les centres d'enrôlement. Selon la DGCMU, il faut **une pièce parmi** : CNI, passeport, attestation d'identité, permis de conduire ou extrait d'acte de naissance (à défaut, une déclaration sur l'honneur devant deux témoins majeurs). Pour un salarié ou un retraité, ajoutez un document officiel portant son **matricule de la fonction publique ou de la CNPS** ; pour le conjoint, l'**acte de mariage**. On peut vérifier si une carte est prête sur **macartecmu.ci**.
+2. **Connaître leur situation de cotisation.** Prélevée à la source (salarié, fonctionnaire, retraité CGRAE) ou à payer soi-même ? En cas de doute, appelez le centre d'appel de la CNAM (**800 00 900**) ou la CNPS (**27 20 25 21 00** ou **05 54 57 57 57**, selon le Cleiss).
+3. **Payer la cotisation** avec le **numéro de sécurité sociale à 13 chiffres** inscrit sur la carte CMU de chaque parent (voir le tableau ci-dessous). Envoyez la somme sur le portefeuille mobile de vos parents ou d'un proche de confiance, qui paiera avec ce numéro. Pour choisir le service de transfert le moins cher, voir [envoyer de l'argent en Côte d'Ivoire depuis la France](../envoyer-argent-cote-ivoire-depuis-france/).
 4. **Garder les preuves** : SMS ou reçu de chaque paiement, photo de la carte CMU.
 5. **Prévoir le reste à charge** : une petite réserve sur un portefeuille mobile pour les 30 % (ou plus dans le privé), ou une complémentaire.
+
+### Les canaux officiels de paiement
+
+La page « Bénéficier de la CMU » de la Direction générale de la CMU (DGCMU, ministère chargé de la protection sociale), mise à jour en juin 2026, indique qu'on peut payer « à la banque, la poste ou par Mobile Money » :
+
+| Canal | Comment payer (selon la DGCMU) |
+|---|---|
+| **Orange Money** | Composer **#9160#** |
+| **MTN MoMo** | Composer **#9160#** |
+| **Moov Money** | Composer **\*155\*3\*8\*2#** |
+| **Wave** (application) | Menu « Paiements » → chercher « CMU » → motif « Cotisation CNAM » → choisir le nombre de mois (de 1 à 9) → « Payer » |
+| **La Poste de Côte d'Ivoire** | Au guichet |
+| **Banque** | La FAQ cite la Banque Populaire ; la page « Bénéficier » affiche aussi le logo de la BSIC |
+
+Ce qu'il faut savoir :
+
+- **Le numéro de sécurité sociale est indispensable** : c'est le « compte cotisant » de l'assuré (CNAM). Chaque personne a le sien : pour deux parents, il faut deux paiements, chacun avec le bon numéro. Notez-les soigneusement (photo de la carte).
+- **Payer d'avance est possible** : la FAQ de la DGCMU indique qu'on peut cotiser **jusqu'à 12 mois à l'avance, en une fois** ; dans l'application Wave, le choix va **de 1 à 9 mois**. Payer une année d'un coup évite les oublis.
+- **Vérifier que le paiement est bien arrivé** : la DGCMU renvoie à l'application **MyCMU** (Play Store), où l'assuré consulte son compte. La CNAM propose aussi un historique des cotisations sur son espace en ligne (ecmu.ipscnam.ci), que nous n'avons pas pu ouvrir.
+- **Le délai de carence** est d'**un mois à compter de la première cotisation** (DGCMU et CNAM) : les soins ne sont pris en charge qu'ensuite.
+- **Frais** : les pages officielles ne disent rien des frais éventuels prélevés par l'opérateur ; regardez le montant total affiché avant de valider.
+- **Numéros d'assistance** : centre d'appel de la CNAM **800 00 900** (appel gratuit, page « Assurés ») ; DGCMU **+225 27 20 22 05 23** et **ligne verte 143**.
+
+**Arriérés.** Si vos parents ont cessé de payer depuis la fin de la gratuité (1er janvier 2026), aucune page officielle lue ne précise ce qu'il faut régler pour retrouver ses droits : appelez le 800 00 900 avant de payer, et demandez combien de mois sont dus.
 
 **Combien pour deux parents ?** 2 × 12 000 = **24 000 FCFA par an**, soit environ **37 €** (24 000 ÷ 655,957 = 36,59 €), hors frais de transfert.
 
@@ -125,15 +159,15 @@ Avant de souscrire pour vos parents, demandez par écrit : le **nom de l'assureu
 ## Pièges et conseils de prudence
 
 - **Ne laissez pas les cotisations s'accumuler** : un parent non à jour risque de ne pas être pris en charge le jour où il en a besoin.
-- **Méfiez-vous des intermédiaires** sur WhatsApp ou Facebook qui proposent de « payer la CMU » ou une « assurance santé famille » : payez via la CNPS, un opérateur mobile ou un organisme dont vous avez vérifié l'agrément. Voir notre guide sur les [arnaques au transfert et au mobile money](../arnaques-transfert-argent-mobile-money-cote-ivoire/).
+- **Méfiez-vous des intermédiaires** sur WhatsApp ou Facebook qui proposent de « payer la CMU » ou une « assurance santé famille » : payez vous-même par les canaux officiels listés plus haut (codes #9160#, \*155\*3\*8\*2#, Wave, La Poste), avec le numéro de sécurité sociale de votre parent. N'envoyez jamais d'argent à un particulier qui promet de « mettre à jour la carte ». Voir notre guide sur les [arnaques au transfert et au mobile money](../arnaques-transfert-argent-mobile-money-cote-ivoire/).
 - **Ne prêtez pas la carte** : elle est personnelle et les droits sont de plus en plus vérifiés par biométrie.
 - **Privé ou public ?** Avant une hospitalisation dans une clinique, demandez un devis et le montant remboursé par la CMU : l'écart peut être important.
-- Les informations officielles en ligne (fiches de 2016, articles de presse) sont partielles : **pour toute décision, confirmez auprès de la CNAM (800 00 900) ou de la CNPS**.
+- Les informations officielles en ligne sont partielles (pages DGCMU et CNAM, fiches de 2016, presse) : **pour toute décision, confirmez auprès de la CNAM (800 00 900) ou de la CNPS**.
 
 ## En résumé
 
 1. La **CMU** coûte **1 000 FCFA par mois et par personne** ; elle est obligatoire et la gratuité de 2025 est terminée.
 2. Elle rembourse **70 %** dans le public ; dans le privé, le reste à charge est plus élevé.
-3. Vérifiez la **carte** et le **paiement** des cotisations de vos parents ; comptez environ **37 € par an** pour deux.
+3. Vérifiez la **carte** de vos parents et payez avec leur **numéro de sécurité sociale** : **#9160#** (Orange, MTN), **\*155\*3\*8\*2#** (Moov), Wave, La Poste ; jusqu'à 12 mois d'avance. Comptez environ **37 € par an** pour deux.
 4. Une **complémentaire** peut couvrir le reste : exigez le nom de l'assureur et les garanties par écrit.
 5. Pour une **visite en France**, une **assurance santé souscrite avant le départ** est indispensable : la Sécurité sociale française ne prend rien en charge.
