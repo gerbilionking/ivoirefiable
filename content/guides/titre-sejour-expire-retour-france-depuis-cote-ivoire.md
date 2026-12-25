@@ -3,8 +3,14 @@ title: "Titre de séjour expiré ou perdu pendant les vacances en Côte d'Ivoire
 description: "Titre de séjour expiré au pays, récépissé, attestation de prolongation, carte perdue ou volée : quels papiers pour rentrer en France et le visa de retour."
 category: demarches
 date: 2026-12-22
-updated: 2026-12-22
+updated: 2026-12-25
 sources:
+  - title: "Ministère de l'Intérieur – Les documents de séjour provisoires délivrés dans l'ANEF (lu le 25 décembre 2026)"
+    url: "https://www.immigration.interieur.gouv.fr/limmigration-en-france/ladministration-numerique-pour-etrangers-en-france/documents-de-sejour-provisoires-delivres-dans-lanef"
+  - title: "Assemblée nationale – Question écrite n° 5744 et réponse du ministère de l'Intérieur (JO du 24 juin 2025)"
+    url: "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE5744.pdf"
+  - title: "Assemblée nationale – Question écrite n° 17118 (JO du 21 juillet 2026, sans réponse à la date de lecture)"
+    url: "https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE17118.pdf"
   - title: "Service-Public.fr – Comment un étranger peut revenir en France après être sorti de l'espace Schengen ? (F12189, vérifié le 10 avril 2024)"
     url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F12189"
   - title: "Service-Public.fr – Que doit faire un étranger en cas de perte de sa carte de séjour ? (F21032, vérifié le 1er juillet 2026)"
@@ -43,7 +49,7 @@ D'après la fiche Service-Public.fr F12189 (vérifiée le 10 avril 2024) :
 |---|---|---|
 | Titre de séjour en cours de validité | Oui | Passeport valide |
 | Récépissé de **renouvellement** | Oui | Titre de séjour périmé + passeport valide |
-| Attestation de prolongation d'instruction (demande de **renouvellement**) | Oui, selon la fiche (voir la mise en garde ci-dessous) | Titre périmé (ou visa long séjour « dispense temporaire de carte de séjour ») + passeport valide |
+| Attestation de prolongation d'instruction (demande de **renouvellement**) | Oui, selon la fiche et le ministère de l'Intérieur (voir ci-dessous) | Titre périmé (ou visa long séjour « dispense temporaire de carte de séjour ») + passeport valide |
 | Attestation de prolongation d'instruction (**première** demande) | Non | — |
 | Attestation de décision favorable | Oui | Passeport valide |
 | Autorisation provisoire de séjour (APS) | Oui | Passeport valide |
@@ -51,7 +57,16 @@ D'après la fiche Service-Public.fr F12189 (vérifiée le 10 avril 2024) :
 | Attestation de dépôt de demande | Non | Visa de retour à demander au consulat |
 | Titre de séjour périmé seul | Non | — |
 
-**Mise en garde sur l'attestation de prolongation d'instruction.** En mars 2026, la préfecture de l'Essonne a répondu à un usager, sur la plateforme officielle Services Publics+, que cette attestation « n'autorise pas les sorties de l'espace Schengen », et lui a conseillé de demander une autorisation de sortie temporaire. La réponse concernait un renouvellement de carte de résident et un seul dossier, mais elle contredit la fiche nationale, qui date de 2024. **Si vous n'avez que cette attestation, écrivez à votre préfecture avant de partir** et gardez la réponse avec vous.
+**L'attestation de prolongation d'instruction : ce que dit le ministère.** Sur sa page consacrée aux documents provisoires de l'ANEF (lue le 25 décembre 2026), le ministère de l'Intérieur distingue clairement les cas :
+
+- attestation de prolongation d'instruction délivrée pour un **renouvellement** : elle « autorise le franchissement des frontières de l'espace Schengen », mais seulement **accompagnée du titre précédent, même expiré** ;
+- attestation de prolongation d'instruction pour une **première demande** (ou une demande de protection internationale) : elle ne l'autorise pas ;
+- attestation de **décision favorable** : elle autorise le franchissement des frontières (pour un renouvellement, avec le titre ou le visa précédent) ;
+- **confirmation de dépôt** de la demande (pré-demande ou renouvellement) : elle ne l'autorise pas, et ne prouve pas que votre séjour est régulier.
+
+La même page précise que ces attestations ANEF ont les mêmes effets que les anciens récépissés papier. Le ministère indique par ailleurs, dans une réponse publiée au Journal officiel le 24 juin 2025, que l'attestation de prolongation d'instruction est valable **trois mois, renouvelable**. **Vérifiez donc sa date de fin** : elle doit couvrir votre date de retour.
+
+**Restez prudent malgré tout.** En mars 2026, la préfecture de l'Essonne a répondu à un usager, sur la plateforme officielle Services Publics+, que cette attestation « n'autorise pas les sorties de l'espace Schengen ». Et en juillet 2026, un député a interrogé le ministre de l'Intérieur sur les difficultés de voyage liées à ces attestations (question écrite n° 17118, sans réponse publiée quand nous l'avons lue). La règle nationale est celle du ministère, mais si votre attestation est la seule pièce qui couvre votre retour, **imprimez-la avec votre titre périmé**, emportez une copie de la page du ministère, et en cas de doute écrivez à votre préfecture avant de partir.
 
 Pour la carte de résident de 10 ans, Service-Public.fr précise aussi que l'attestation de dépôt remise en ligne « n'est pas un document provisoire de séjour » : elle ne permet pas, à elle seule, de voyager.
 
@@ -74,9 +89,16 @@ Si votre carte de séjour disparaît pendant le séjour, voici la marche prévue
 
 1. **Déclarez la perte ou le vol** aux autorités ivoiriennes (police) et gardez l'original de la déclaration.
 2. **Signalez-la au consulat de France** et demandez un **visa de retour** au service des visas. Le consulat interroge d'abord votre préfecture en France avant de décider.
-3. **Une fois rentré**, demandez un **duplicata** de votre titre en ligne (ANEF).
+3. **Une fois rentré**, demandez « dès votre retour » un **duplicata** de votre titre en ligne (ANEF).
 
-**Où déposer à Abidjan ?** Les demandes de visa sont instruites par le **consulat général de France à Abidjan**, et reçues par le prestataire **VFS Global Abidjan** (Centre commercial HLM, 1er étage, rue des Carrossiers, Zone 3 ; tél. +225 25 20 00 48 70), sur rendez-vous, selon France-Visas. Le service de VFS est facturé **19 000 FCFA** par dossier (environ 29 €). La page France-Visas évoque le cas des étrangers résidant en France qui ont perdu leur titre, mais la partie que nous avons lue ne détaille pas la procédure : confirmez auprès du consulat ou de VFS que le visa de retour passe bien par ce centre.
+**Le duplicata est payant**, en timbres fiscaux : il coûte le même prix que le renouvellement du titre pour le même motif. Service-Public.fr (F21032, vérifiée le 1er juillet 2026) cite le plus souvent **350 €** (par exemple carte de résident, carte « vie privée et familiale ») ou **150 €** pour certains titres (étudiant, regroupement familial, travailleur saisonnier…), et **50 €** dans quelques cas ; il est gratuit pour certaines personnes (victimes de violences conjugales ou de traite, certains réfugiés et apatrides). Le duplicata garde **les mêmes dates de validité** que la carte perdue, et sa demande **annule définitivement** l'ancienne carte, même si vous la retrouvez ensuite.
+
+**Où déposer à Abidjan ?** La page France-Visas consacrée à la Côte d'Ivoire (relue le 25 décembre 2026) indique que les étrangers résidant en France qui ont perdu leur titre de séjour, ou se le sont fait voler, en Côte d'Ivoire « sont également concernés » par sa procédure : le dossier se dépose chez le prestataire **VFS Global Abidjan**, sous l'autorité du **consulat général de France**, qui est le seul à décider. Le consulat ne reçoit pas les dossiers directement, et le rendez-vous se prend uniquement sur le site de VFS (en général sous 2 jours ouvrables, selon la page).
+
+- Adresse : Centre commercial HLM, 1er étage, rue des Carrossiers, Zone 3, Abidjan ; tél. +225 25 20 00 48 70 ; dépôt sur rendez-vous du lundi au vendredi.
+- Frais de service VFS : **19 000 FCFA** par dossier (environ 29 €), non remboursables. Des frais de visa peuvent s'y ajouter : France-Visas renvoie à une grille que nous n'avons pas pu lire, et la page ne dit pas si le visa de retour est gratuit.
+- L'adresse e-mail d'assistance de VFS (info.frci@vfshelpline.com) ne sert pas à prendre rendez-vous.
+- La page ne donne ni liste de pièces ni délai propres au visa de retour ; attention aussi aux jours fériés de fin d'année, où le centre est fermé.
 
 **Pièces habituellement demandées**, selon une fiche vérifiée par La Cimade en mai 2026 : formulaire Cerfa n° 14571 signé, deux photos d'identité, passeport original et copies, déclaration de perte ou de vol (original et copie), lettre expliquant la demande avec votre adresse en France, et un justificatif de votre résidence habituelle en France. La même fiche annonce une réponse **dans un délai de deux mois**.
 
@@ -101,9 +123,9 @@ Beaucoup refont leur passeport au pays ou au consulat (voir [passeport et carte 
 ## En résumé
 
 - Pour rentrer : **passeport valide + titre de séjour valide**.
-- Titre expiré : rentrez seulement avec le **récépissé de renouvellement** (ou l'attestation de prolongation pour un renouvellement, à faire confirmer par votre préfecture), **plus** le titre périmé et le passeport.
+- Titre expiré : rentrez seulement avec le **récépissé** ou l'**attestation de prolongation d'instruction** d'un **renouvellement** (encore valable à la date du retour), **plus** le titre périmé et le passeport.
 - Récépissé de première demande ou attestation de dépôt : **pas de retour sans visa** ; visa préfectoral exceptionnel (6 €) à demander avant le départ.
-- Carte perdue au pays : déclaration de perte, **visa de retour** au consulat de France à Abidjan (réponse annoncée sous deux mois), puis duplicata sur l'ANEF.
+- Carte perdue au pays : déclaration de perte, **visa de retour** déposé chez VFS Global Abidjan pour le consulat de France (réponse annoncée sous deux mois par La Cimade), puis duplicata payant sur l'ANEF (souvent 150 € ou 350 €).
 - Le plus sûr : **déposer son renouvellement à temps** et partir avec les bons originaux.
 
 *Ce guide est informatif et ne remplace pas un conseil juridique. Les règles de séjour changent souvent et certaines fiches officielles sont en cours de mise à jour : vérifiez toujours votre situation auprès de votre préfecture ou du consulat de France avant de voyager.*
