@@ -45,7 +45,7 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [x] Rôle du notaire dans l'achat d'un terrain : frais et vérifications → notaire-achat-terrain-cote-ivoire-frais-role
 - [ ] 🟠 Frais de notaire : confirmer dans le Code général des impôts 2026 (art. 760, 762, publicité foncière ; dgi.gouv.ci et dgi.cgici.com non accessibles le 15 déc.) les taux de 4 %, 1,2 % et 3,4 %, puis mettre à jour le guide notaire
 - [ ] 🟢 Chambre des notaires de CI : coordonnées officielles et liste des notaires en exercice, pour expliquer comment vérifier un notaire
-- [ ] 🟠 Premier logement en CI : avantages fiscaux de l'annexe fiscale 2026 (crédit d'impôt de 5 %, plafond de 40 millions FCFA, exonérations) et conditions pour un Ivoirien de l'étranger
+- [ ] 🟠 Premier logement en CI : avantages fiscaux de l'annexe fiscale 2026 (crédit d'impôt de 5 %, plafond de 40 millions FCFA, exonérations) et conditions pour un Ivoirien de l'étranger — étudié le 28 déc. : note DGBF (projet) et presse (APA 12 janv., AIP 8 janv. 2026) concordent (5 % imputé sur l'impôt foncier pendant 5 ans, logement ≤ 40 M FCFA TTC), mais texte final et arrêté conjoint Budget/Logement non trouvés, aucune règle pour les non-résidents : attendre le texte officiel
 - [ ] 🟠 Prix des terrains par commune du Grand Abidjan (Bingerville, Songon, Anyama…) — sources fiables uniquement
 - [ ] 🟢 Lotissement approuvé : comment le vérifier
 - [ ] 🟠 Contrat de construction de maison individuelle (Code, art. 185 à 204) : modèle de clauses à exiger, garantie de livraison (art. 218) — chercher le décret d'application et savoir si banques/assureurs la proposent réellement
@@ -98,7 +98,9 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟠 Visa de retour à Abidjan : lire la grille « frais de visa français » (PDF France-Visas) et la liste des pièces VFS pour savoir si le visa de retour est payant, et obtenir un délai réel ; suivre la réponse à la question écrite AN n° 17118 (voyage avec attestation de prolongation)
 - [ ] 🟢 Titre de séjour : guide « renouveler sa carte de séjour avant de partir en vacances » (calendrier ANEF, attestations, délais de traitement)
 - [ ] 🟢 Titre de séjour et nouveau passeport (numéro différent) : faut-il déclarer le changement sur l'ANEF ? Source officielle à trouver
-- [ ] 🟢 Visa court séjour pour un parent qui vient de Côte d'Ivoire voir sa famille en France (VFS Abidjan, pièces, attestation d'accueil, délais)
+- [x] Visa court séjour pour un parent qui vient de Côte d'Ivoire voir sa famille en France (VFS Abidjan, pièces, attestation d'accueil, délais) → visa-visite-famille-france-parents-cote-ivoire
+- [ ] 🟠 Visa visite familiale : lire sur France-Visas les pages « famille de Français », « motif familial » et « la démarche » (non accessibles le 28 déc.) : visa des ascendants de Français (gratuité ? pièces de prise en charge), liste des pièces, montant des ressources exigées ; puis compléter le guide visa
+- [ ] 🟢 Visa de circulation pour les parents qui viennent souvent (conditions, durée) : source officielle à trouver
 - [x] Rapatriement de corps France → Côte d'Ivoire : démarches et coûts → rapatriement-corps-france-cote-ivoire
 - [ ] 🟠 Rapatriement de corps : faire confirmer par le consulat général de Paris (et celui de Lyon) la liste actuelle des pièces de l'autorisation de transfert de corps, le tarif (10 € sur une page de 2022), le délai et la solution quand le défunt n'a pas de pièce d'identité ivoirienne valide ; savoir si la Côte d'Ivoire applique l'accord de Berlin ou de Strasbourg (laissez-passer mortuaire)
 - [ ] 🟢 Rapatriement : existe-t-il une aide publique ivoirienne (ministère chargé de la diaspora, consulat) ou des assurances rapatriement proposées aux Ivoiriens de France ? Sources officielles à trouver

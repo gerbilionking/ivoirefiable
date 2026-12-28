@@ -170,4 +170,4 @@ Avant de souscrire pour vos parents, demandez par écrit : le **nom de l'assureu
 2. Elle rembourse **70 %** dans le public ; dans le privé, le reste à charge est plus élevé.
 3. Vérifiez la **carte** de vos parents et payez avec leur **numéro de sécurité sociale** : **#9160#** (Orange, MTN), **\*155\*3\*8\*2#** (Moov), Wave, La Poste ; jusqu'à 12 mois d'avance. Comptez environ **37 € par an** pour deux.
 4. Une **complémentaire** peut couvrir le reste : exigez le nom de l'assureur et les garanties par écrit.
-5. Pour une **visite en France**, une **assurance santé souscrite avant le départ** est indispensable : la Sécurité sociale française ne prend rien en charge.
+5. Pour une **visite en France**, une **assurance santé souscrite avant le départ** est indispensable : la Sécurité sociale française ne prend rien en charge. Les étapes du visa sont détaillées dans notre guide [faire venir ses parents en France](../visa-visite-famille-france-parents-cote-ivoire/).
