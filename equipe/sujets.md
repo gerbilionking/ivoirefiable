@@ -112,7 +112,10 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [x] Envoyer un colis en Côte d'Ivoire depuis la France : prix Colissimo, douane, objets interdits → envoyer-colis-cote-ivoire-depuis-france
 - [ ] 🟠 Colis : trouver le texte réglementaire ivoirien fixant le seuil de franchise des « cadeaux personnels » (Code des douanes, art. 307 i et t) et la procédure de retrait d'un colis à La Poste de Côte d'Ivoire (frais de présentation, pièces), puis compléter le guide colis
 - [ ] 🟢 Liste ARTCI des opérateurs postaux habilités : trouver la version officielle sur artci.ci (non lue le 20 déc.) et expliquer comment vérifier un transitaire
-- [ ] 🟢 Bagages en avion Paris–Abidjan : franchise bagage et excédent des compagnies (pages officielles), comparé au Colissimo
+- [x] Bagages Paris–Abidjan et douane au retour en France (nourriture, franchise 430 €, alcool, Corsair, Air Côte d'Ivoire) → valise-retour-cote-ivoire-france-douane-bagages
+- [ ] 🟠 Bagages : lire les pages bagages d'Air France (non accessibles le 31 déc.) et les pages Corsair « bagage supplémentaire » et « bagages spéciaux », obtenir d'Air Côte d'Ivoire la franchise exacte sur Paris–Abidjan et le prix de l'option bagage, puis compléter le guide valise
+- [ ] 🟢 Certificat phytosanitaire en Côte d'Ivoire pour rapporter igname ou manioc : service compétent (ministère de l'Agriculture), coût, délai ; règle douanière pour les produits transformés (attiéké, farines, condiments séchés)
+- [ ] 🟢 Entrer en Côte d'Ivoire avec des cadeaux dans sa valise : franchise de la douane ivoirienne pour les voyageurs (texte officiel à trouver)
 - [x] Assurance santé pour ses parents en Côte d'Ivoire → assurance-sante-parents-cote-ivoire-cmu
 - [x] CMU : canaux officiels de paiement (codes #9160#, *155*3*8*2#, Wave, La Poste, banque), 12 mois d'avance, MyCMU, pièces d'enrôlement DGCMU → mise à jour de assurance-sante-parents-cote-ivoire-cmu (23 déc. 2026)
 - [ ] 🟠 CMU : arriérés depuis la fin de la gratuité (1er janv. 2026) : ce qu'il faut régler pour retrouver ses droits (article AIP du 8 nov. 2026 lu seulement en résumé ; article gouv.ci de clôture de la caravane non lisible) ; lire ecmu.ipscnam.ci et ipscnam.ci/devenir-assure/
