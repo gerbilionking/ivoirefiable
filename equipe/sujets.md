@@ -15,7 +15,7 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [ ] 🟢 PI-SPI : lire l'avis BCEAO n° 0019 et le communiqué du 4 décembre 2026 (pages BCEAO non accessibles le 13 déc.), confirmer la règle de calcul des frais au-delà de 8 000 FCFA (totalité ou excédent)
 - [ ] 🟢 Virement bancaire vers mobile money (« bank to wallet ») depuis novembre 2026 : ce qui a changé pour les comptes bancaires ivoiriens
 - [x] Orange Money Côte d'Ivoire : recevoir de l'argent de France, plafonds et frais de retrait → orange-money-cote-ivoire-recevoir-argent-france
-- [ ] 🟠 Orange Money : obtenir le contenu du communiqué du 23 novembre 2026 (plafonds) et clarifier les plafonds du compte « Full » (1,5 M ou 4,5 M FCFA ?), puis mettre à jour le guide
+- [ ] 🟠 Orange Money : obtenir le contenu du communiqué du 23 novembre 2026 (plafonds ; publié sur business.abidjan.net n° 9059, mais le texte n'est qu'une image, illisible le 1er janv. 2027) et clarifier les plafonds du compte « Full » (1,5 M ou 4,5 M FCFA ?), puis mettre à jour le guide
 - [x] MTN MoMo et Moov Money : recevoir de l'argent de France → mtn-momo-moov-money-recevoir-argent-france
 - [ ] 🟠 MTN MoMo : obtenir la grille officielle actuelle des frais de retrait (promo 0 % annoncée jusqu'à fin 2025 : prolongée ou non ?) et la « fiche tarifaire » citée dans les conditions générales, puis mettre à jour le guide
 - [ ] 🟢 Moov Money : vérifier quels services européens créditent réellement Moov Money CI (Ria, autres) et lire le PDF « Tarifs de transactions » de Moov
@@ -101,6 +101,9 @@ Priorité : 🔴 haute · 🟠 moyenne · 🟢 basse. Cocher [x] quand publié (
 - [x] Visa court séjour pour un parent qui vient de Côte d'Ivoire voir sa famille en France (VFS Abidjan, pièces, attestation d'accueil, délais) → visa-visite-famille-france-parents-cote-ivoire
 - [ ] 🟠 Visa visite familiale : lire sur France-Visas les pages « famille de Français », « motif familial » et « la démarche » (non accessibles le 28 déc.) : visa des ascendants de Français (gratuité ? pièces de prise en charge), liste des pièces, montant des ressources exigées ; puis compléter le guide visa
 - [ ] 🟢 Visa de circulation pour les parents qui viennent souvent (conditions, durée) : source officielle à trouver
+- [x] Retraite française en vivant en Côte d'Ivoire : certificat de vie (application, papier, 2 mois), santé (aucun remboursement des soins en CI), cotisation maladie, CNPS/APEX → retraite-francaise-vivre-cote-ivoire-certificat-de-vie
+- [ ] 🟠 Retraite au pays : lire Service-Public F2543 (non accessible le 1er janv. 2027) et la page « Je vais vivre ou j'ai vécu à l'étranger » de l'Assurance retraite ; imposition d'une pension française pour un résident ivoirien (convention fiscale France–CI, impots.gouv.fr non-résidents) ; autorité qui signe le certificat de vie en CI ; puis compléter le guide retraite
+- [ ] 🟢 Retraite : droit d'option de la convention de 1985 (transfert des cotisations vers la CNPS) et demande de pension CNPS depuis la France (APEX, pièces, délais)
 - [x] Rapatriement de corps France → Côte d'Ivoire : démarches et coûts → rapatriement-corps-france-cote-ivoire
 - [ ] 🟠 Rapatriement de corps : faire confirmer par le consulat général de Paris (et celui de Lyon) la liste actuelle des pièces de l'autorisation de transfert de corps, le tarif (10 € sur une page de 2022), le délai et la solution quand le défunt n'a pas de pièce d'identité ivoirienne valide ; savoir si la Côte d'Ivoire applique l'accord de Berlin ou de Strasbourg (laissez-passer mortuaire)
 - [ ] 🟢 Rapatriement : existe-t-il une aide publique ivoirienne (ministère chargé de la diaspora, consulat) ou des assurances rapatriement proposées aux Ivoiriens de France ? Sources officielles à trouver
